@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookTix :: About</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="style.css" rel="stylesheet" type="text/tailwindcss" />
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+    <link rel="icon" href="./assets/image/faveicon.ico">
+  </head>
+    <body>
+        <!-- Header Start -->
+        <header class="flex items-center sticky top-0 h-20 z-50 justify-between px-8 lg:px-13 xl:px-16 border-b border-b-[#0065CC] py-4 lg:py-6 bg-white shadow-md">
+            <div class="text-xl xl:text-2xl font-bold text-primary-600">
+                <a href="index.html" aria-label="BookTix Home" class="w-full block">
+                    <img src="./assets/images/logo.svg" class="w-full" alt="BookTix Logo">
+                </a>
+            </div>
+        
+            <!-- Desktop Nav -->
+            <nav class="space-x-[6px] xl:space-x-5 hidden 2xl:ml-[202px] lg:inline-flex">
+              <a href="about.html" class="text-sm xl:text-base text-nowrap text-clifford hover:bg-[#E9F3FF] border border-transparent hover:border-[#BDD6F4] hover:rounded-full font-semibold py-2 px-3 xl:px-4 xl:py-2 transition-all duration-200">About Us</a>
+                
+                <div class="relative inline-block">
+                    <div id="dropdownOverlay" class="fixed inset-0 bg-black opacity-80 z-40 hidden transition-opacity duration-200 pointer-events-auto top-20"></div>
+                    <button id="aboutusBtn" class="text-sm xl:text-base text-nowrap text-gray-900 cursor-pointer hover:bg-[#E9F3FF] border border-transparent hover:border-[#BDD6F4] hover:rounded-full font-semibold py-2 px-3 xl:px-4 xl:py-2 flex items-center gap-1 transition-all duration-200">
+                      <span>Why BookTix</span>
+                      <img src="./assets/images/chevron-menu-down.svg" alt="chevron-menu" class="w-4 xl:w-6 chevron-aboutus transition-transform duration-200" />
+                    </button>
+            
+                    <!-- Dropdown -->
+                    <div id="aboutusDropdown" class="hidden absolute top-[53px] left-1/2 -translate-x-1/2 mt-2 w-[677px] bg-white shadow-lg rounded-2xl p-12 z-50 transition-all duration-300 opacity-0 translate-y-4">
+                      <div class="mb-[18px]">
+                        <h3 class="text-xs text-[#97A3B7] font-normal uppercase">Why BookTix</h3>
+                      </div>
+            
+                      <div class="grid grid-cols-2 gap-x-[60px] gap-y-[30px]">
+                        <a href="why.html" class="flex items-start gap-4 dropdown-icon group">
+                          <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                            <span class="relative inline-block">
+                              <img src="./assets/images/school-theatre-gradient.svg" alt="Core Differentiators icon"  class="block group-hover:hidden" />
+                              <img src="./assets/images/school-theatre-white.svg" alt="Core Differentiators icon" class="hidden group-hover:block" />
+                            </span>
+                          </div>
+            
+                          <div>
+                            <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                              <span>Core Differentiators</span>
+                              <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                            </p>
+                            <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                          </div>
+                        </a>
+            
+                        <a href="why.html" class="flex items-start gap-4 dropdown-icon group">
+                          <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                            <span class="relative inline-block">
+                              <img src="./assets/images/school-athletics-gradient.svg" alt="Sell Out Shows icon" class="block group-hover:hidden" />
+                              <img src="./assets/images/school-athletics-white.svg" alt="Sell Out Shows icon" class="hidden group-hover:block" />
+                            </span>
+                          </div>
+                          <div>
+                            <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                              <span>Sell Out Shows</span>
+                              <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                            </p>
+                            <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                          </div>
+                        </a>
+            
+            
+            
+                        <a href="why.html" class="flex items-start gap-4 dropdown-icon group">
+                          <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                            <span class="relative inline-block">
+                              <img src="./assets/images/dance-studio-gradient.svg" alt="Increase Fundraising icon" class="block group-hover:hidden" />
+                              <img src="./assets/images/dance-studio-white.svg" alt="Increase Fundraising icon" class="hidden group-hover:block" />
+                            </span>
+                          </div>
+                          <div>
+                            <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                              <span>Increase Fundraising</span>
+                              <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                            </p>
+                            <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                          </div>
+                        </a>
+            
+                        <a href="why.html" class="flex items-start gap-4 dropdown-icon group">
+                          <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                            <span class="relative inline-block">
+                              <img src="./assets/images/mask-gradient.svg" alt="Grow Your Audience icon" class="block group-hover:hidden" />
+                              <img src="assets/images/mask-white.svg" alt="Grow Your Audience icon" class="hidden group-hover:block" />
+                            </span>
+                          </div>
+                          <div>
+                            <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                              <span>Grow Your Audience</span>
+                              <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                            </p>
+                            <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                          </div>
+                        </a>
+            
+            
+            
+                        <a href="why.html" class="flex items-start gap-4 dropdown-icon group">
+                          <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                            <span class="relative inline-block">
+                              <img src="./assets/images/more-gradient.svg" alt="Manage Your DB icon" class="block group-hover:hidden" />
+                              <img src="./assets/images/more-white.svg" alt="Manage Your DB icon" class="hidden group-hover:block" />
+                            </span>
+                          </div>
+                          <div>
+                            <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                              <span>Manage Your DB</span>
+                              <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                            </p>
+                            <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                          </div>
+                        </a>
+            
+            
+            
+                        <a href="why.html" class="flex items-start gap-4 dropdown-icon group">
+                          <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                            <span class="relative inline-block">
+                              <img src="./assets/images/more-gradient.svg" alt="More icon" class="block group-hover:hidden" />
+                              <img src="./assets/images/more-white.svg" alt="More icon" class="hidden group-hover:block" />
+                            </span>
+                          </div>
+                          <div>
+                            <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                              <span>More</span>
+                              <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                            </p>
+                            <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                          </div>
+                        </a>
+            
+                      </div>
+                    </div>
+            
+                </div>
+        
+                <div class="relative inline-block">
+                    <div id="dropdownOverlay" class="fixed inset-0 bg-black opacity-80 z-40 hidden transition-opacity duration-200 pointer-events-auto top-20"></div>
+                    <button id="customersBtn" class="text-sm xl:text-base text-nowrap text-gray-900 cursor-pointer hover:bg-[#E9F3FF] border border-transparent hover:border-[#BDD6F4] hover:rounded-full font-semibold py-2 px-3 xl:px-4 xl:py-2 flex items-center gap-1 transition-all duration-200">
+                        <span>Customers</span>
+                        <img src="./assets/images/chevron-menu-down.svg" alt="chevron-menu" class="w-4 xl:w-6 chevron-customers transition-transform duration-200" />
+                    </button>
+            
+                    <!-- Dropdown -->
+                    <div id="customersDropdown" class="hidden absolute top-[53px] left-1/2 -translate-x-1/2 mt-2 w-[677px] bg-white shadow-lg rounded-2xl p-12 z-50 transition-all duration-300 opacity-0 translate-y-4">
+                        <div class="mb-[18px]">
+                          <h3 class="text-xs text-[#97A3B7] font-normal uppercase">Customer</h3>
+                        </div>
+            
+                        <div class="grid grid-cols-2 gap-x-[60px] gap-y-[30px]">
+                            <a href="customer.html" class="flex items-start gap-4 dropdown-icon group">
+                                <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                    <span class="relative inline-block">
+                                        <img src="./assets/images/school-theatre-gradient.svg" alt="School Theatre icon" class="block group-hover:hidden" />
+                                        <img src="./assets/images/school-theatre-white.svg" alt="School Theatre icon"  class="hidden group-hover:block" />
+                                    </span>
+                                </div>
+                
+                                <div>
+                                    <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                        <span>School Theatre</span>
+                                        <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                    </p>
+                                    <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                                </div>
+                            </a>
+                
+                
+                
+                            <a href="customer.html" class="flex items-start gap-4 dropdown-icon group">
+                                <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                    <span class="relative inline-block">
+                                        <img src="./assets/images/mask-gradient.svg" alt="Community Theatre icon" class="block group-hover:hidden" />
+                                        <img src="./assets/images/mask-white.svg" alt="Community Theatre icon" class="hidden group-hover:block" />
+                                    </span>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                        <span>Community Theatre</span>
+                                        <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                    </p>
+                                    <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                                </div>
+                            </a>
+                
+                
+                
+                            <a href="customer.html" class="flex items-start gap-4 dropdown-icon group">
+                                <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                    <span class="relative inline-block">
+                                        <img src="./assets/images/dance-studio-gradient.svg" alt="Dance Studio icon" class="block group-hover:hidden" />
+                                        <img src="./assets/images/dance-studio-white.svg" alt="Dance Studio icon" class="hidden group-hover:block" />
+                                    </span>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                        <span>Dance Studio</span>
+                                        <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                    </p>
+                                    <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                                </div>
+                            </a>
+                
+                
+                
+                            <a href="customer.html" class="flex items-start gap-4 dropdown-icon group">
+                                <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                    <span class="relative inline-block">
+                                        <img src="./assets/images/school-athletics-gradient.svg" alt="School Athletics icon" class="block group-hover:hidden" />
+                                        <img src="./assets/images/school-athletics-white.svg" alt="School Athletics icon" class="hidden group-hover:block" />
+                                    </span>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                        <span>School Athletics</span>
+                                        <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                    </p>
+                                    <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                                </div>
+                            </a>
+                
+                
+                
+                            <a href="customer.html" class="flex items-start gap-4 dropdown-icon group">
+                                <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                    <span class="relative inline-block">
+                                        <img src="./assets/images/more-gradient.svg" alt="More icon" class="block group-hover:hidden" />
+                                        <img src="./assets/images/more-white.svg" alt="More icon" class="hidden group-hover:block" />
+                                    </span>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                        <span>More</span>
+                                        <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                    </p>
+                                    <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                                </div>
+                            </a>
+                
+                        </div>
+                    </div>
+                </div>
+        
+                <a href="pricing.html" class="text-sm xl:text-base text-nowrap text-gray-900 hover:bg-[#E9F3FF] border border-transparent hover:border-[#BDD6F4] hover:rounded-full font-semibold py-2 px-3 xl:px-4 xl:py-2 transition-all duration-200">Pricing</a>
+                <a href="resources.html" class="text-sm xl:text-base text-nowrap text-gray-900 hover:bg-[#E9F3FF] border border-transparent hover:border-[#BDD6F4] hover:rounded-full font-semibold py-2 px-3 xl:px-4 xl:py-2 transition-all duration-200">Resources</a>
+            </nav>
+        
+            <!-- Mobile Hamburger -->
+            <div>
+              <button id="openMobileNav" class="lg:hidden rounded hover:bg-gray-100 focus:outline-none inline-flex items-center justify-center"><img src="./assets/images/hamburger-menu.svg" alt="Menu" width="50" height="50"/><button>
+            </div>
+            
+            <div class="items-center hidden lg:flex space-x-2">
+                <div class="relative inline-block">
+                    <div id="dropdownHelpOverlay" class="fixed inset-0 bg-black opacity-80 z-40 hidden transition-opacity duration-200 pointer-events-auto top-20"></div>
+                    <button id="helpBtn" class="px-4 group xl:px-5 py-[11px] xl:py-3 cursor-pointer border-[#0065CC] items-center font-semibold inline-flex gap-2.5 border rounded-full hover:bg-[#E9F3FF]">
+                        <div class="text-sm xl:text-base inline-flex items-center gap-1 xl:gap-2 text-nowrap">
+                            <img src="./assets/images/get-help.svg" class="w-5 xl:w-6" alt="get-help" />
+                            <span>Get Help</span>
+                        </div>
+                        <img src="./assets/images/chevron-menu-down.svg"  alt="chevron-menu" class="chevron-help transition-transform duration-200 ms-2" />
+                    </button>
+            
+                    <!-- Dropdown -->
+                    <div id="helpDropdown" class="hidden absolute top-[57px] left-1/2 -translate-x-1/2 mt-2 w-[364px] bg-white shadow-lg rounded-xl p-12 z-50 transition-all duration-300 opacity-0 translate-y-4">
+                        <div class="mb-[18px]">
+                            <h3 class="text-xs text-[#97A3B7] font-normal uppercase">Get Help</h3>
+                        </div>
+            
+                        <div class="grid grid-cols-1 gap-y-[30px]">
+                
+                
+                            <a href="#" class="flex items-start gap-4 dropdown-icon group">
+                                <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                    <span class="relative inline-block">
+                                        <img src="./assets/images/ticket-buyers-gradient.svg" alt="Ticket Buyers Support icon" class="block group-hover:hidden" />
+                                        <img src="./assets/images/ticket-buyers-white.svg" alt="Ticket Buyers Support icon" class="hidden group-hover:block" />
+                                    </span>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                        <span>Ticket Buyers Support</span>
+                                        <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                    </p>
+                                    <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                                </div>
+                            </a>
+                
+                
+                
+                            <a href="#" class="flex items-start gap-4 dropdown-icon group">
+                                <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                    <span class="relative inline-block">
+                                        <img src="./assets/images/knowledge-center-gradient.svg" alt="Knowledge Center icon" class="block group-hover:hidden" />
+                                        <img src="./assets/images/knowledge-center-white.svg" alt="Knowledge Center icon" class="hidden group-hover:block" />
+                                    </span>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                        <span>Knowledge Center</span>
+                                        <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                    </p>
+                                    <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                                </div>
+                            </a>
+                
+                        </div>
+            
+                    </div>
+            
+                </div>
+        
+                <!-- JS moved to assets/main.js -->
+                <button class="text-sm group xl:text-base items-center transition duration-30000 linear inline-flex text-nowrap font-semibold gap-1 xl:gap-2.5 cursor-pointer ps-4 pe-3 xl:ps-5 xl:pe-4 py-3 btn-custom-gradient text-white rounded-full hover:opacity-90">
+                    <span>Let's Connect</span>
+                    <svg class="h-5 xl:h-6 transform transition-transform duration-300 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9.5 5L15.7929 11.2929C16.1834 11.6834 16.1834 12.3166 15.7929 12.7071L9.5 19" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+        
+            <div id="offCanvas" class="fixed inset-0 z-50 transform -translate-x-full transition-transform duration-300 bg-white w-full shadow-lg">
+                <div class="flex items-center justify-between p-6">
+                    <a href="index.html">
+                        <h2 class="text-2xl font-bold text-blue-700">
+                            <svg width="138" height="30" viewBox="0 0 138 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path
+                                d="M6.65413 25.6579H11.8421C12.7444 25.6579 13.4774 25.2632 14.0414 24.5301C14.6053 23.797 14.8872 22.782 14.8872 21.485C14.8872 20.188 14.6053 19.2293 14.0977 18.5526C13.5338 17.8759 12.8571 17.5376 12.0113 17.5376H6.65413V25.6579ZM6.65413 13.3647H10.9398C11.6165 13.3647 12.1241 12.9699 12.5752 12.2368C13.0263 11.5038 13.1955 10.6015 13.1955 9.58647C13.1955 8.57143 12.9699 7.66918 12.5752 6.99248C12.1805 6.31579 11.6165 5.97745 10.9398 5.97745H6.65413V13.3647ZM10.8271 1.8609C13.2519 1.8609 15.3383 2.48121 17.1429 3.7782C18.9474 5.07519 19.7932 6.8797 19.7932 9.30451C19.7932 10.4323 19.5113 11.4474 19.0038 12.3496C18.4962 13.1955 17.7632 13.985 16.8045 14.6617H16.2406C17.7632 14.8872 19.1165 15.5639 20.3007 16.6353C21.485 17.7068 22.0489 19.2857 22.0489 21.3158C22.0489 23.9098 21.0902 25.9962 19.2293 27.5188C17.3684 29.0414 14.6053 29.7744 10.9962 29.7744H0V1.8609H10.8271Z"
+                                fill="#0065CC" />
+                              <path
+                                d="M33.4398 12.1805C32.2556 12.1805 31.297 12.8008 30.6203 14.0977C29.9436 15.3947 29.6053 17.0301 29.6053 19.0602C29.6053 23.515 30.9022 25.7707 33.4398 25.7707C35.9774 25.7707 37.2744 23.515 37.2744 19.0602C37.2744 14.4925 35.9774 12.1805 33.4398 12.1805ZM33.4398 30C30.1128 30 27.5188 29.0414 25.7143 27.1241C23.9098 25.2068 23.0075 22.5 23.0075 19.0602C23.0075 17.5376 23.2895 16.0714 23.797 14.718C24.3045 13.3647 25.0376 12.1805 25.9398 11.1654C26.8421 10.1504 27.9135 9.4173 29.2105 8.85339C30.5075 8.28948 31.9173 8.00752 33.4962 8.00752C35.0188 8.00752 36.4286 8.28948 37.7255 8.85339C39.0225 9.4173 40.1504 10.1504 41.0526 11.1654C41.9549 12.1805 42.688 13.3083 43.1955 14.718C43.703 16.0714 43.985 17.5376 43.985 19.1165C43.985 22.4436 43.0827 25.094 41.2782 27.1241C39.3609 29.0414 36.7669 30 33.4398 30Z"
+                                fill="#0065CC" />
+                              <path
+                                d="M55.4887 12.1805C54.3045 12.1805 53.3459 12.8008 52.6692 14.0977C51.9925 15.3947 51.6541 17.0301 51.6541 19.0602C51.6541 23.515 52.9511 25.7707 55.4887 25.7707C58.0263 25.7707 59.3233 23.515 59.3233 19.0602C59.3233 14.4925 58.0263 12.1805 55.4887 12.1805ZM55.4887 30C52.1617 30 49.5677 29.0414 47.7632 27.1241C45.9587 25.2068 45.0564 22.5 45.0564 19.0602C45.0564 17.5376 45.282 16.0714 45.8459 14.718C46.3534 13.3647 47.0865 12.1805 47.9887 11.1654C48.891 10.1504 49.9624 9.4173 51.2594 8.85339C52.5564 8.28948 53.9662 8.00752 55.5451 8.00752C57.0677 8.00752 58.4775 8.28948 59.7744 8.85339C61.0714 9.4173 62.1993 10.1504 63.1015 11.1654C64.0038 12.1805 64.7368 13.3083 65.2444 14.718C65.7519 16.0714 66.0338 17.5376 66.0338 19.1165C66.0338 22.4436 65.1316 25.094 63.3271 27.1241C61.4098 29.0414 58.8158 30 55.4887 30Z"
+                                fill="#0065CC" />
+                              <path
+                                d="M75.282 21.1466L74.0977 22.4436V29.7744H67.5564V3.66541L74.2105 0V13.8722L78.3835 9.19173H86.109L79.8496 16.4662L87.0113 29.7744H80.0188L75.282 21.1466Z"
+                                fill="#0065CC" />
+                              <path d="M98.8534 29.7744H91.6917V5.97745H83.797V1.8609H106.635V5.97745H98.8534V29.7744Z"
+                                fill="#0065CC" />
+                              <path
+                                d="M108.553 8.23308H115.15V29.7744H108.553V8.23308ZM111.88 6.03384C110.808 6.03384 109.906 5.75188 109.229 5.24436C108.553 4.68045 108.214 4.06015 108.214 3.27068C108.214 2.4812 108.496 1.80451 109.117 1.2406C109.737 0.676694 110.639 0.45113 111.823 0.45113C112.838 0.45113 113.684 0.733085 114.361 1.2406C115.038 1.80451 115.376 2.42481 115.376 3.27068C115.376 4.06015 115.038 4.68045 114.305 5.24436C113.628 5.75188 112.838 6.03384 111.88 6.03384Z"
+                                fill="#0065CC" />
+                              <path
+                                d="M131.109 19.0038L137.707 29.7744H130.658L127.613 24.812L124.624 29.7744H117.575L124.173 19.0038L117.462 8.23309H124.624L127.613 13.2519L130.658 8.23309H137.82L131.109 19.0038Z"
+                                fill="#0065CC" />
+                            </svg>
+                        </h2>
+                    </a>
+                    <button id="closeMenu" class="text-gray-500 text-2xl">
+                        <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <rect width="50" height="50" rx="25" fill="url(#paint0_linear_7742_389)" />
+                          <rect width="50" height="50" rx="25" fill="#E9F4FF" />
+                          <path d="M21 21L29 29" stroke="#0D2346" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                          <path d="M29 21L21 29" stroke="#0D2346" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                          <defs>
+                            <linearGradient id="paint0_linear_7742_389" x1="10.017" y1="78.7009" x2="60.4715" y2="68.2005"
+                              gradientUnits="userSpaceOnUse">
+                              <stop stop-color="#3097FF" />
+                              <stop offset="0.272078" stop-color="#0065CC" />
+                              <stop offset="1" stop-color="#5D00F3" />
+                            </linearGradient>
+                          </defs>
+                        </svg>
+                    </button>
+                </div>
+        
+                <nav class="p-6 pt-0 space-y-2">
+                    <a href="about.html" class="block text-lg font-semibold py-2 border-b border-b-[#0D2346]/20">About Us</a>
+                    <a href="why.html" class="flex justify-between items-center w-full py-2 border-b border-b-[#0D2346]/20">
+                        <span class="text-lg font-semibold">Why BookTix</span>
+                        <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg" class="transition-transform">
+                          <path d="M19 9.5L12.7071 15.7929C12.3166 16.1834 11.6834 16.1834 11.2929 15.7929L5 9.5" stroke="#0065CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+        
+                    
+                    <div class="border-b border-b-[#0D2346]/20">
+                        <button id="dropdownBtn" class="flex justify-between items-center w-full py-2 border-b border-b-[#0D2346]/20">
+                            <span class="text-lg font-semibold">Customers</span>
+                            <svg id="dropdownIcon" width="24" height="25" viewBox="0 0 24 25" fill="none"
+                              xmlns="http://www.w3.org/2000/svg" class="transition-transform">
+                              <path d="M19 9.5L12.7071 15.7929C12.3166 16.1834 11.6834 16.1834 11.2929 15.7929L5 9.5" stroke="#0065CC"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                        
+                        <div id="dropdownMenu" class="hidden mt-2 space-y-2 pl-2">
+                            <a href="customer.html" class="flex items-center gap-2">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                  <path
+                                    d="M12.5 4.16666V5.83332M12.5 9.16666V10.8333M12.5 14.1667V15.8333M4.16667 4.16666H15.8333C16.2754 4.16666 16.6993 4.34225 17.0118 4.65481C17.3244 4.96737 17.5 5.3913 17.5 5.83332V8.33332C17.058 8.33332 16.634 8.50892 16.3215 8.82148C16.0089 9.13404 15.8333 9.55796 15.8333 9.99999C15.8333 10.442 16.0089 10.8659 16.3215 11.1785C16.634 11.4911 17.058 11.6667 17.5 11.6667V14.1667C17.5 14.6087 17.3244 15.0326 17.0118 15.3452C16.6993 15.6577 16.2754 15.8333 15.8333 15.8333H4.16667C3.72464 15.8333 3.30072 15.6577 2.98816 15.3452C2.67559 15.0326 2.5 14.6087 2.5 14.1667V11.6667C2.94203 11.6667 3.36595 11.4911 3.67851 11.1785C3.99107 10.8659 4.16667 10.442 4.16667 9.99999C4.16667 9.55796 3.99107 9.13404 3.67851 8.82148C3.36595 8.50892 2.94203 8.33332 2.5 8.33332V5.83332C2.5 5.3913 2.67559 4.96737 2.98816 4.65481C3.30072 4.34225 3.72464 4.16666 4.16667 4.16666Z"
+                                    stroke="url(#paint0_linear_7742_411)" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                  <defs>
+                                    <linearGradient id="paint0_linear_7742_411" x1="5.5051" y1="22.5302" x2="20.2419" y2="18.587"
+                                      gradientUnits="userSpaceOnUse">
+                                      <stop stop-color="#3097FF" />
+                                      <stop offset="0.272078" stop-color="#0065CC" />
+                                      <stop offset="1" stop-color="#5D00F3" />
+                                    </linearGradient>
+                                  </defs>
+                                </svg>
+                                <span>School Theatre</span>
+                            </a>
+                
+                            <a href="customer.html" class="flex items-center gap-2">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                  <path
+                                    d="M2.5 10C2.5 10.9849 2.69399 11.9602 3.0709 12.8701C3.44781 13.7801 4.00026 14.6069 4.6967 15.3033C5.39314 15.9997 6.21993 16.5522 7.12987 16.9291C8.03982 17.306 9.01509 17.5 10 17.5C10.9849 17.5 11.9602 17.306 12.8701 16.9291C13.7801 16.5522 14.6069 15.9997 15.3033 15.3033C15.9997 14.6069 16.5522 13.7801 16.9291 12.8701C17.306 11.9602 17.5 10.9849 17.5 10C17.5 9.01509 17.306 8.03982 16.9291 7.12987C16.5522 6.21993 15.9997 5.39314 15.3033 4.6967C14.6069 4.00026 13.7801 3.44781 12.8701 3.0709C11.9602 2.69399 10.9849 2.5 10 2.5C9.01509 2.5 8.03982 2.69399 7.12987 3.0709C6.21993 3.44781 5.39314 4.00026 4.6967 4.6967C4.00026 5.39314 3.44781 6.21993 3.0709 7.12987C2.69399 8.03982 2.5 9.01509 2.5 10Z"
+                                    stroke="url(#paint0_linear_7742_415)" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                  <path
+                                    d="M9.99996 5.83333L13.9666 8.70833M9.99996 5.83333L6.03329 8.70833M9.99996 5.83333V2.5M13.9666 8.70833L12.5 13.3333M13.9666 8.70833L17.0833 7.5M12.5 13.3333H7.49996L6.03329 8.70833M12.5 13.3333L14.5833 15.8333M6.03329 8.70833L2.91663 7.5M7.54996 13.375L5.41663 15.8333"
+                                    stroke="url(#paint1_linear_7742_415)" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                  <defs>
+                                    <linearGradient id="paint0_linear_7742_415" x1="5.5051" y1="26.1103" x2="20.6415" y2="22.9602"
+                                      gradientUnits="userSpaceOnUse">
+                                      <stop stop-color="#3097FF" />
+                                      <stop offset="0.272078" stop-color="#0065CC" />
+                                      <stop offset="1" stop-color="#5D00F3" />
+                                    </linearGradient>
+                                    <linearGradient id="paint1_linear_7742_415" x1="5.75477" y1="23.4869" x2="19.9741" y2="20.3427"
+                                      gradientUnits="userSpaceOnUse">
+                                      <stop stop-color="#3097FF" />
+                                      <stop offset="0.272078" stop-color="#0065CC" />
+                                      <stop offset="1" stop-color="#5D00F3" />
+                                    </linearGradient>
+                                  </defs>
+                                </svg>
+                                <span>School Athletics</span>
+                            </a>
+                
+                            <a href="customer.html" class="flex items-center gap-2">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                  <path
+                                    d="M10.65 9.97499C10.225 7.11666 9.05003 1.66666 6.27502 1.66666C3.50002 1.66666 2.33336 7.11666 1.90002 9.97499C1.72502 11.1833 1.66669 12.4083 1.80002 13.625C2.08336 16.1583 2.95836 17.3667 3.55836 17.9167C3.86669 18.1917 4.25836 18.3333 4.66669 18.3333H7.89169C8.30003 18.3333 8.69169 18.1917 9.00003 17.9167C9.58336 17.3667 10.4584 16.1583 10.7584 13.625C10.9 12.4083 10.8334 11.1833 10.65 9.97499ZM6.27502 3.33332C6.57503 3.22499 7.15836 3.94166 7.72503 5.25832L3.81669 8.60832C4.50836 5.21666 5.78336 3.15832 6.27502 3.33332ZM8.12503 10.8333H4.42502C4.25955 10.8292 4.09941 10.7739 3.96669 10.675L8.33336 6.94166C8.57503 7.79166 8.80003 8.74999 8.95836 9.85832C9.03336 10.3667 8.64169 10.8333 8.12503 10.8333ZM18.15 9.97499C17.725 7.11666 16.55 1.66666 13.775 1.66666C12.5334 1.66666 11.6167 2.76666 10.9417 4.23332C11.25 5.03332 11.5334 5.94999 11.775 6.97499L16.0917 10.675C15.9584 10.7667 15.8084 10.8333 15.625 10.8333H12.4334C12.5334 11.8917 12.525 12.875 12.4084 13.825C12.1834 15.725 11.6667 17.0417 11.1 17.9417C11.4 18.2 11.775 18.3333 12.1667 18.3333H15.3917C15.8 18.3333 16.1917 18.1917 16.5 17.9167C17.0834 17.3667 17.9584 16.1583 18.2584 13.625C18.4 12.4083 18.3334 11.1833 18.15 9.97499ZM12.3334 5.25832C12.9167 3.94166 13.4834 3.22499 13.775 3.33332C14.275 3.15832 15.5417 5.21666 16.25 8.60832L12.3334 5.25832Z"
+                                    fill="url(#paint0_linear_7742_421)" />
+                                  <defs>
+                                    <linearGradient id="paint0_linear_7742_421" x1="5.05412" y1="27.9003" x2="21.8178" y2="24.4238"
+                                      gradientUnits="userSpaceOnUse">
+                                      <stop stop-color="#3097FF" />
+                                      <stop offset="0.272078" stop-color="#0065CC" />
+                                      <stop offset="1" stop-color="#5D00F3" />
+                                    </linearGradient>
+                                  </defs>
+                                </svg>
+                                <span>Dance Studios</span>
+                            </a>
+                
+                            <a href="customer.html" class="flex items-center gap-2">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                  <g clip-path="url(#clip0_7742_425)">
+                                    <path
+                                      d="M14.5 8.24999C13.8333 8.91666 12.8333 8.91666 12.1667 8.24999M8.41666 5.91666C7.5 5.99999 6.41666 6.41666 5 7.16666C2.08333 8.83332 1.08333 10.4167 1.91667 11.8333C5.66666 18.3333 9.83333 18.8333 11.25 18C12 17.5833 12.8333 16.25 12.8333 14.0833"
+                                      stroke="url(#paint0_linear_7742_425)" stroke-width="1.5" stroke-linecap="round"
+                                      stroke-linejoin="round" />
+                                    <path d="M7.58337 13.75C7.83337 12.8333 8.75004 12.3333 9.58337 12.5833"
+                                      stroke="url(#paint1_linear_7742_425)" stroke-width="1.5" stroke-linecap="round"
+                                      stroke-linejoin="round" />
+                                    <path
+                                      d="M8.33329 9.16666H8.34163M11.6666 4.99999H11.675M15 4.99999H15.0083M5.41663 10.9167H5.42496M18.3333 4.16666C18.3333 11.6667 15 14.1667 13.3333 14.1667C11.6666 14.1667 8.33329 11.6667 8.33329 4.16666C8.33329 2.49999 9.99996 1.66666 13.3333 1.66666C18.3333 1.66666 18.3333 2.49999 18.3333 4.16666Z"
+                                      stroke="url(#paint2_linear_7742_425)" stroke-width="1.5" stroke-linecap="round"
+                                      stroke-linejoin="round" />
+                                  </g>
+                                  <defs>
+                                    <linearGradient id="paint0_linear_7742_425" x1="4.21121" y1="25.419" x2="17.1525" y2="22.6222"
+                                      gradientUnits="userSpaceOnUse">
+                                      <stop stop-color="#3097FF" />
+                                      <stop offset="0.272078" stop-color="#0065CC" />
+                                      <stop offset="1" stop-color="#5D00F3" />
+                                    </linearGradient>
+                                    <linearGradient id="paint1_linear_7742_425" x1="7.98405" y1="14.4565" x2="9.87355" y2="13.8175"
+                                      gradientUnits="userSpaceOnUse">
+                                      <stop stop-color="#3097FF" />
+                                      <stop offset="0.272078" stop-color="#0065CC" />
+                                      <stop offset="1" stop-color="#5D00F3" />
+                                    </linearGradient>
+                                    <linearGradient id="paint2_linear_7742_425" x1="8.00435" y1="21.3419" x2="21.0019" y2="18.5467"
+                                      gradientUnits="userSpaceOnUse">
+                                      <stop stop-color="#3097FF" />
+                                      <stop offset="0.272078" stop-color="#0065CC" />
+                                      <stop offset="1" stop-color="#5D00F3" />
+                                    </linearGradient>
+                                    <clipPath id="clip0_7742_425">
+                                      <rect width="20" height="20" fill="white" />
+                                    </clipPath>
+                                  </defs>
+                                </svg>
+                                <span>Community Theatre</span>
+                            </a>
+                
+                
+                            <a href="customer.html" class="flex items-center gap-2 mb-6">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                  <path
+                                    d="M6.66671 5.83333C6.66671 6.71739 7.0179 7.56523 7.64302 8.19036C8.26814 8.81548 9.11599 9.16667 10 9.16667C10.8841 9.16667 11.7319 8.81548 12.3571 8.19036C12.9822 7.56523 13.3334 6.71739 13.3334 5.83333C13.3334 4.94928 12.9822 4.10143 12.3571 3.47631C11.7319 2.85119 10.8841 2.5 10 2.5C9.11599 2.5 8.26814 2.85119 7.64302 3.47631C7.0179 4.10143 6.66671 4.94928 6.66671 5.83333ZM2.08337 14.1667C2.08337 15.0507 2.43456 15.8986 3.05968 16.5237C3.68481 17.1488 4.53265 17.5 5.41671 17.5C6.30076 17.5 7.14861 17.1488 7.77373 16.5237C8.39885 15.8986 8.75004 15.0507 8.75004 14.1667C8.75004 13.2826 8.39885 12.4348 7.77373 11.8096C7.14861 11.1845 6.30076 10.8333 5.41671 10.8333C4.53265 10.8333 3.68481 11.1845 3.05968 11.8096C2.43456 12.4348 2.08337 13.2826 2.08337 14.1667ZM11.25 14.1667C11.25 15.0507 11.6012 15.8986 12.2264 16.5237C12.8515 17.1488 13.6993 17.5 14.5834 17.5C15.4674 17.5 16.3153 17.1488 16.9404 16.5237C17.5655 15.8986 17.9167 15.0507 17.9167 14.1667C17.9167 13.2826 17.5655 12.4348 16.9404 11.8096C16.3153 11.1845 15.4674 10.8333 14.5834 10.8333C13.6993 10.8333 12.8515 11.1845 12.2264 11.8096C11.6012 12.4348 11.25 13.2826 11.25 14.1667Z"
+                                    stroke="url(#paint0_linear_7742_432)" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                  <defs>
+                                    <linearGradient id="paint0_linear_7742_432" x1="5.25542" y1="26.1103" x2="21.1573" y2="22.617"
+                                      gradientUnits="userSpaceOnUse">
+                                      <stop stop-color="#3097FF" />
+                                      <stop offset="0.272078" stop-color="#0065CC" />
+                                      <stop offset="1" stop-color="#5D00F3" />
+                                    </linearGradient>
+                                  </defs>
+                                </svg>
+                                <span>More</span>
+                            </a>
+                        </div>
+                    </div>
+        
+                    <a href="pricing.html" class="block py-2 border-b border-b-[#0D2346]/20 text-lg font-semibold">Pricing</a>
+                    <a href="resources.html" class="block py-2 border-b border-b-[#0D2346]/20 text-lg font-semibold">Resources</a>
+        
+        
+                    <button id="btnmodalhelp" class="mt-8 cursor-pointer justify-center border-primary-600 items-center font-semibold px-7 py-4 flex w-full gap-2.5 border rounded-full hover:bg-gray-100">
+                        <div class="inline-flex items-center gap-1">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path
+                                d="M19 11H17C15.8954 11 15 11.8954 15 13V15C15 16.1046 15.8954 17 17 17H19M19 11V17M19 11V9.5C19 5.91015 16.0899 3 12.5 3H11.5C7.91015 3 5 5.91015 5 9.5V11M19 17L18.4558 18.6325C18.1836 19.4491 17.4193 20 16.5585 20H13M5 11H7C8.10457 11 9 11.8954 9 13V15C9 16.1046 8.10457 17 7 17H5V11Z"
+                                stroke="#0065CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            <span>Get Help</span>
+                        </div>
+                    </button>
+        
+                    
+                    <div id="modalHelpOverlay" class="hidden fixed inset-0 bg-black/60 bg-opacity-40 z-50 transition-all duration-300"></div>
+        
+                    
+                    <div id="modalHelp" class="hidden fixed inset-0 flex items-center justify-center z-50 transition-all duration-300 opacity-0 translate-y-4">
+                        <div class="relative w-[364px] bg-white shadow-lg rounded-xl p-12">
+                            <button id="closeModalHelp" class="absolute top-4 right-4 text-gray-400 hover:text-gray-700 text-2xl" aria-label="Close">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                  <path d="M6 6L18 18" stroke="#97A3B7" stroke-width="2" stroke-linecap="round" />
+                                  <path d="M18 6L6 18" stroke="#97A3B7" stroke-width="2" stroke-linecap="round" />
+                                </svg>
+                            </button>
+                
+                            <div class="mb-[18px]">
+                              <h3 class="text-xs text-[#97A3B7] font-normal uppercase">Get Help</h3>
+                            </div>
+                            <div class="grid grid-cols-1 gap-y-[30px]">
+                    
+                    
+                                <a href="#" class="flex items-start gap-4 dropdown-icon group">
+                                    <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                        <span class="relative inline-block">
+                                            <img src="./assets/images/ticket-buyers-gradient.svg" alt="Ticket Buyers Support icon" class="block group-hover:hidden" />
+                                            <img src="./assets/images/ticket-buyers-white.svg" alt="Ticket Buyers Support icon" class="hidden group-hover:block" />
+                                        </span>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                            <span>Ticket Buyers Support</span>
+                                            <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                        </p>
+                                        <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                </a>
+                    
+                    
+                    
+                                <a href="#" class="flex items-start gap-4 dropdown-icon group">
+                                    <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                        <span class="relative inline-block">
+                                            <img src="./assets/images/knowledge-center-gradient.svg" alt="Knowledge Center icon" class="block group-hover:hidden" />
+                                            <img src="./assets/images/knowledge-center-white.svg" alt="Knowledge Center icon" class="hidden group-hover:block" />
+                                        </span>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                            <span>Knowledge Center</span>
+                                            <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                        </p>
+                                        <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                </a>
+                    
+                            </div>
+                        </div>
+                    </div>
+            
+                    <button class="flex w-full justify-center font-semibold gap-2.5 cursor-pointer px-7 py-4 btn-custom-gradient text-white rounded-full hover:opacity-90">
+                        <span>Let's Connect</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M9.5 5L15.7929 11.2929C16.1834 11.6834 16.1834 12.3166 15.7929 12.7071L9.5 19" stroke="white"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+        
+                </nav>
+            </div>
+        
+        </header>
+        <!-- Header End -->
+
+
+        <!-- Main Start -->
+        <main>
+            <!-- Banner Start -->
+            <section class="relative text-white overflow-hidden bg-black">
+                <div class="absolute inset-0 z-0 overflow-hidden">
+                    <img class="w-full h-full object-cover" src="./assets/image/bg-hero.png" alt="Hero Background"/>
+                    <div class="absolute inset-0 bg-black opacity-60"></div>
+                </div>
+                <div class="absolute left-0 right-0 bottom-0 h-[272px] pointer-events-none hero-gradient z-10"></div>
+                <div class="absolute inset-0 hero-gradient-overlay pointer-events-none z-10 w-[50%] h-full"></div>
+                
+                <!-- content area -->
+                <div class="md:w-[90%] lg:w-[80%] mx-auto 2xl:max-w-[1280px]">
+                  <div class="relative mx-auto px-8 py-24 flex flex-col md:flex-row items-center z-20 min-h-[500px] sm:min-h-[700px]">
+                    <div class="max-w-[735px] space-y-6">
+                        <h1 class="text-4xl md:text-5xl lg:text-7xl pt-2 font-bold leading-[50px] md:leading-[70px] lg:leading-[88px] leading-16">Empowering School Theatre With <span class="bg-line">Seamless Ticketing</span>.</h1>
+                        <p class="text-md md:text-lg lg:text-xl mb-[37px] opacity-70 pt-1 lg:text-xl">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas vitae nibh a dui commodo laoreet. Vestibulum ante ipsum primis in faucibus.</p>
+                        <div class="space-x-4 space-y-4">
+                            <button class="text-md lg:text-lg px-9 py-4 w-full lg:w-auto cursor-pointer btn-custom-gradient text-white rounded-full font-semibold transition-all duration-200">Book A Demo</button>
+                        </div>
+                    </div>
+                  </div>
+                </div>
+            </section>
+            <!-- Banner End -->
+
+            <section class="bg-gradient-to-b from-blue-100 to-white py-16">
+                <div class="flex flex-col lg:flex-row gap-12 items-center">
+            
+                    <!-- Left content -->
+                    <div class="px-8 lg:px-0 lg:pl-14 lg:max-w-[569px]">
+                        <p class="text-xs sm:text-sm md:text-base text-[#0065CC] uppercase font-bold tracking-[5px] mb-3 sm:mb-5">
+                            Preheading
+                        </p>
+                        <h2 class="text-2xl sm:text-4xl md:text-4xl lg:text-5xl font-semibold text-gray-900 mb-3 sm:mb-5">
+                            Tailored Ticketing Solutions <br/> Designed Specifically for Theatre Programs
+                        </h2>
+                        <p class="text-sm sm:text-md lg:text-lg font-medium text-[#6E7B90] mb-20">
+                          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. 
+                          Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam libero vitae erat.
+                        </p>
+                    </div>
+            
+                    <!-- Right content (cards) -->
+                    <div id="customer-cards" class="flex w-full lg:w-auto px-8 lg:px-0 gap-6 items-center flex-col lg:flex-row lg:overflow-x-auto">
+                      <!-- Cards will be rendered here by JS -->
+                    </div>
+                </div>
+            </section>
+
+            <section class="relative pt-20 pb-0">
+                <div class="absolute left-0 right-0 top-0 h-full pointer-events-none bg-gradient-section2 hero-gradient -z-1"></div>
+                <div class="max-w-7xl mx-auto px-4 text-center">
+                    <!-- Heading -->
+                    <p class="text-xs sm:text-sm md:text-base text-[#0065CC] uppercase font-bold tracking-[5px] mb-3 sm:mb-5">Unique</p>
+                    <h2 class="text-2xl sm:text-4xl md:text-4xl lg:text-5xl font-semibold text-gray-900 mb-3 sm:mb-5">Why Choose BookTix For Your School Theatre</h2>
+                    <p class="text-sm sm:text-md lg:text-lg font-medium text-[#6E7B90] max-w-2xl mx-auto">
+                  BookTix stands out with its tailored features designed specifically for school theatre. 
+                  Our platform ensures you receive the support you need while keeping costs predictable.
+                </p>
+            
+                    <div class="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 text-left">
+                        
+                        <!-- Step 1 -->
+                        <div class="group h-[330px] hover:block relative flex flex-col bg-[#F1F6FC] p-6 z-1 rounded-xl border border-white hover:border-blue-500 transition-all cursor-pointer">
+                            <span class="absolute top-0 start-0 h-full w-full hidden btn-custom-gradient rounded-xl -z-1 group-hover:block"></span>
+                            <div class="text-blue-600 mb-4 ">
+                                <svg width="90" height="66" viewBox="0 0 90 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M28.8076 24.109H28.8656C29.6162 24.109 30.2385 23.5166 30.2701 22.7607C30.3176 21.6182 30.9715 20.683 31.8978 20.4352C32.8242 20.1873 33.8578 20.6689 34.4695 21.6357C34.8861 22.2914 35.7545 22.4865 36.4101 22.0717C37.0658 21.6568 37.2609 20.7867 36.8461 20.131C35.5717 18.1201 33.29 17.1498 31.1701 17.7193C29.0502 18.2871 27.5596 20.2682 27.4611 22.6465C27.4295 23.4217 28.0324 24.0773 28.8076 24.109Z" fill="url(#paint0_linear_11397_29)"/>
+                                    <path d="M16.2287 21.7219C14.1088 22.2896 12.6182 24.2707 12.5197 26.649C12.4881 27.4242 13.091 28.0799 13.8662 28.1115H13.9242C14.6748 28.1115 15.2971 27.5191 15.3287 26.7633C15.3762 25.6207 16.0301 24.6855 16.9564 24.4377C17.8828 24.1898 18.9164 24.6715 19.5281 25.6383C19.9447 26.2939 20.8131 26.4891 21.4687 26.0742C22.1244 25.6594 22.3195 24.7893 21.9047 24.1336C20.6303 22.1227 18.3486 21.1523 16.2287 21.7219Z" fill="url(#paint1_linear_11397_29)"/>
+                                    <path d="M20.4545 33.2848C19.9781 33.0738 19.6002 32.9068 19.2768 32.7978C18.6984 32.6027 18.0603 32.8014 17.6965 33.2918C17.3326 33.7822 17.3273 34.4502 17.6824 34.9477C17.7914 35.1006 17.9021 35.257 18.0164 35.4187C19.7619 37.8867 22.5182 41.7838 27.1307 41.7838C27.8777 41.7838 28.674 41.6818 29.523 41.4533C35.6086 39.8221 36.1482 33.9703 36.4699 30.4723C36.4875 30.2754 36.5051 30.0838 36.5244 29.8975C36.5842 29.2893 36.2432 28.7144 35.6842 28.4701C35.1234 28.2275 34.4713 28.3734 34.0687 28.8322C33.842 29.0889 33.5994 29.4228 33.2918 29.843C32.1633 31.3863 30.2754 33.9703 27.7037 34.6611C25.1303 35.3502 22.2035 34.0564 20.4545 33.283V33.2848ZM28.4314 37.3787C30.2367 36.8953 31.7309 35.8213 32.9279 34.6559C32.3021 36.6439 31.1525 38.1047 28.7953 38.7357C26.4381 39.3668 24.7119 38.6777 23.1756 37.268C24.7945 37.6775 26.6262 37.8603 28.4314 37.3769V37.3787Z" fill="url(#paint2_linear_11397_29)"/>
+                                    <path d="M56.6478 34.7684C57.0521 34.8773 57.4617 34.9283 57.8695 34.9283C59.601 34.9283 61.292 33.9826 62.3238 32.3549C62.7387 31.6992 62.5453 30.8309 61.8879 30.4143C61.2322 29.9976 60.3621 30.1945 59.9473 30.8502C59.3355 31.817 58.3019 32.3004 57.3756 32.0508C56.4492 31.8029 55.7953 30.8678 55.7496 29.7252C55.718 28.95 55.0623 28.3453 54.2871 28.3787C53.5119 28.4103 52.9072 29.066 52.9406 29.8412C53.0391 32.2195 54.5297 34.2006 56.6496 34.7684H56.6478Z" fill="url(#paint3_linear_11397_29)"/>
+                                    <path d="M72.8109 38.9326C74.5424 38.9326 76.2334 37.9869 77.2652 36.3592C77.6801 35.7035 77.4867 34.8352 76.8293 34.4185C76.1736 34.0037 75.3053 34.1971 74.8887 34.8545C74.2769 35.8213 73.2433 36.3047 72.317 36.0551C71.3906 35.8072 70.7367 34.8721 70.691 33.7295C70.6594 32.9543 70.0055 32.3496 69.2285 32.383C68.4533 32.4146 67.8486 33.0703 67.882 33.8455C67.9805 36.2238 69.4711 38.2049 71.591 38.7726C71.9953 38.8816 72.4049 38.9326 72.8127 38.9326H72.8109Z" fill="url(#paint4_linear_11397_29)"/>
+                                    <path d="M51.5484 45.9937C51.1933 46.4894 51.1986 47.1592 51.5625 47.6496C51.9264 48.14 52.5644 48.3404 53.1428 48.1435C54.7863 47.5881 58.0189 46.783 61.2058 47.6373C64.3928 48.4916 66.7904 50.8049 67.9348 52.1074C68.2072 52.4186 68.5957 52.5855 68.9912 52.5855C69.1793 52.5855 69.3691 52.5469 69.5502 52.4695C70.1109 52.2269 70.4502 51.6504 70.3904 51.0439C70.3728 50.8576 70.3553 50.666 70.3359 50.4691C70.0125 46.9728 69.4728 41.1193 63.3873 39.4881C57.3017 37.8586 53.9074 42.6557 51.8807 45.5227C51.7664 45.6844 51.6557 45.8408 51.5467 45.9937H51.5484ZM62.6631 42.2039C65.4861 42.9598 66.576 44.9039 67.1103 47.5213C65.7111 46.4666 63.9639 45.4646 61.9353 44.9215C60.6803 44.5857 59.4322 44.4557 58.2492 44.4557C57.5197 44.4557 56.8166 44.5049 56.1539 44.5857C57.924 42.5871 59.84 41.448 62.6631 42.2057V42.2039Z" fill="url(#paint5_linear_11397_29)"/>
+                                    <path d="M89.8125 20.7885C89.6262 20.465 89.3186 20.2295 88.9582 20.1328C88.8281 20.0977 75.8959 16.5715 72.252 10.2592C72.0656 9.93574 71.758 9.70019 71.3977 9.60351C71.0373 9.50683 70.6541 9.55781 70.3307 9.74413C64.0307 13.381 51.0545 9.97617 50.9244 9.94101C50.5641 9.84433 50.1809 9.89531 49.8574 10.0816C49.534 10.268 49.2984 10.5756 49.2018 10.9359L46.7742 19.9957C46.5738 20.7463 47.0186 21.5162 47.7691 21.7184C48.5197 21.9187 49.2896 21.474 49.4918 20.7234L51.5643 12.9873C55.0641 13.766 64.4086 15.443 70.5469 12.7764C74.5301 18.1553 83.4615 21.3756 86.8805 22.4496L79.9564 48.293C76.9189 59.6273 60.3445 62.1129 57.2279 62.4803C55.21 60.9738 46.3787 53.9689 44.526 45.4172C48.2209 39.8783 49.4496 34.3254 48.0768 29.2014L40.7976 2.03437C40.5973 1.28378 39.8256 0.839057 39.075 1.03945C38.9449 1.0746 25.9705 4.47949 19.6687 0.842573C18.9955 0.454096 18.1359 0.68437 17.7475 1.35761C14.1123 7.65937 1.17304 11.1978 1.04296 11.233C0.292377 11.4334 -0.15235 12.2051 0.0480409 12.9557L2.48788 22.0611C2.68828 22.8117 3.45996 23.2564 4.21054 23.056C4.96113 22.8557 5.40585 22.084 5.20546 21.3334L3.1207 13.5516C6.5414 12.4775 15.4711 9.25546 19.4543 3.87832C25.5926 6.54492 34.9371 4.86796 38.4369 4.08925L45.3609 29.9326C48.3984 41.267 35.2851 51.7084 32.7715 53.584C29.6531 53.2184 13.0875 50.7504 10.0447 39.3949L6.37968 25.7139C6.17929 24.9633 5.40761 24.5185 4.65703 24.7189C3.90644 24.9193 3.46171 25.691 3.6621 26.4416L7.32714 40.1227C8.9373 46.1344 13.94 50.8664 21.7957 53.809C27.5771 55.9746 32.8277 56.4211 33.0475 56.4404C33.0861 56.4439 33.123 56.4457 33.1617 56.4457C33.4465 56.4457 33.726 56.3596 33.9615 56.1961C34.1443 56.0695 38.4668 53.0584 42.3902 48.2912C42.3955 48.2842 42.4008 48.2771 42.4061 48.2701C45.6756 57.8379 55.5773 64.7777 56.0379 65.0959C56.2734 65.2594 56.5529 65.3455 56.8377 65.3455C56.8764 65.3455 56.9133 65.3455 56.9519 65.3402C57.1734 65.3227 62.4223 64.8762 68.2037 62.7088C76.0576 59.7662 81.0603 55.0342 82.6723 49.0225L89.9514 21.8555C90.048 21.4951 89.9971 21.1119 89.8107 20.7885H89.8125Z" fill="url(#paint6_linear_11397_29)"/>
+                                    <defs>
+                                        <linearGradient id="paint0_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint1_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint2_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint3_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint4_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint5_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint6_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="flex-1" >&nbsp;</div>
+                            <p class="text-xs font-semibold text-blue-600 uppercase mb-2 group-hover:text-white">Step 1</p>
+                            <h3 class="font-semibold text-lg text-gray-900 group-hover:text-white">Tell Us About Your Event</h3>
+                            <p class="hidden group-hover:block text-sm text-gray-500 mt-2 group-hover:text-white">
+                                We’ll set up your branded box office and seating chart. Just send us your colors, dates, and show information.
+                            </p>
+                        </div>
+            
+                        <!-- Step 2 (geser ke bawah tapi height tetap sama) -->
+                        <div class="group h-[330px] hover:block relative flex flex-col bg-[#F1F6FC] p-6 z-1 rounded-xl border border-white hover:border-blue-500 transition-all cursor-pointer md:translate-y-8">
+                            <span class="absolute top-0 start-0 h-full w-full hidden btn-custom-gradient rounded-xl -z-1 group-hover:block"></span>
+                            <div class="text-blue-600 mb-4">
+                                <svg width="51" height="54" viewBox="0 0 51 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22.236 11.618H24.3596M28.6068 11.618L30.7304 11.618M34.9776 11.618H37.1012M41.3484 11.618H43.472M47.7192 11.618H49.8428M27.545 24.2837V16.8511M33.208 24.2837V16.8511M38.8708 24.2837V16.8511M44.5338 24.2837V16.8511M22.236 3.83448L21.4004 5.07562L16.4652 5.91348L13.6685 10.0651L8.7331 10.9029L5.93536 15.0545L1 15.8923L6.75708 24.8146M6.75708 24.8146L22.236 48.8007M6.75708 24.8146L8.54155 23.663M12.1103 21.3601L13.8946 20.2087M18.0854 32.5782L14.0555 26.3331M22.236 1L26.8376 2.97177L31.4392 1L36.0401 2.97177L40.6412 1L45.2421 2.97176L49.8428 1L49.8428 52.8764L45.2421 50.9046L40.6412 52.8764L36.0401 50.9046L31.4392 52.8764L26.8376 50.9046L22.236 52.8764L22.236 1ZM27.7043 38.0871L33.0696 35.4392L33.9298 29.5185L38.106 33.8027L44.0029 32.7914L41.2189 38.0871L44.0029 43.3828L38.106 42.3714L33.9298 46.6558L33.0696 40.7349L27.7043 38.0871Z" stroke="url(#paint0_linear_7812_1129)" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <defs>
+                                        <linearGradient id="paint0_linear_7812_1129" x1="10.7852" y1="82.6544" x2="60.3054" y2="72.9511" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="flex-1" >&nbsp;</div>
+                            <p class="text-xs font-semibold text-blue-600 uppercase mb-2 group-hover:text-white">Step 2</p>
+                            <h3 class="font-semibold text-lg text-gray-900 group-hover:text-white">Launch Ticket Sales</h3>
+                            <p class="hidden group-hover:block text-sm text-gray-500 mt-2 group-hover:text-white">
+                                Open sales instantly with your custom ticketing page — fully branded and mobile-friendly.
+                            </p>
+                        </div>
+            
+                        <!-- Step 3 -->
+                        <div class="group h-[330px] hover:block relative flex flex-col bg-[#F1F6FC] p-6 z-1 rounded-xl border border-white hover:border-blue-500 transition-all cursor-pointer">
+                            <span class="absolute top-0 start-0 h-full w-full hidden btn-custom-gradient rounded-xl -z-1 group-hover:block"></span>
+                            <div class="text-blue-600 mb-4">
+                                <svg width="63" height="63" viewBox="0 0 63 63" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <mask id="mask0_7812_1089" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="63" height="63">
+                                        <path d="M0 -7.62939e-06H63V63H0V-7.62939e-06Z" fill="white"/>
+                                    </mask>
+                                    <g mask="url(#mask0_7812_1089)">
+                                        <path d="M61.7695 63.0195C62.4599 63.0195 63.0195 62.4599 63.0195 61.7695V56.8477C63.0195 56.1573 62.4599 55.5977 61.7695 55.5977H1.23047C0.540113 55.5977 -0.0195312 56.1573 -0.0195312 56.8477V61.7695C-0.0195312 62.4599 0.540113 63.0195 1.23047 63.0195H61.7695ZM2.48047 58.0977H60.5195V60.5195H2.48047V58.0977Z" fill="url(#paint0_linear_7812_1089)"/>
+                                    </g>
+                                    <path d="M4.41016 55.6172C4.41016 56.3075 4.9698 56.8672 5.66016 56.8672C6.35051 56.8672 6.91016 56.3075 6.91016 55.6172V53.1758H25.9629C26.6532 53.1758 27.2129 52.6161 27.2129 51.9258C27.2129 51.2354 26.6532 50.6758 25.9629 50.6758H5.66016C4.9698 50.6758 4.41016 51.2354 4.41016 51.9258V55.6172ZM56.0898 55.6172C56.0898 56.3075 56.6495 56.8672 57.3398 56.8672C58.0302 56.8672 58.5898 56.3075 58.5898 55.6172V51.9258C58.5898 51.2354 58.0302 50.6758 57.3398 50.6758H37.0371C36.3468 50.6758 35.7871 51.2354 35.7871 51.9258C35.7871 52.6161 36.3468 53.1758 37.0371 53.1758H56.0898V55.6172Z" fill="url(#paint1_linear_7812_1089)"/>
+                                    <path d="M10.5625 50.6953C10.5625 51.3857 11.1221 51.9453 11.8125 51.9453C12.5029 51.9453 13.0625 51.3857 13.0625 50.6953V47.0234H49.9375V50.6953C49.9375 51.3857 50.4971 51.9453 51.1875 51.9453C51.8779 51.9453 52.4375 51.3857 52.4375 50.6953V45.7734C52.4375 45.0831 51.8779 44.5234 51.1875 44.5234H11.8125C11.1221 44.5234 10.5625 45.0831 10.5625 45.7734V50.6953Z" fill="url(#paint2_linear_7812_1089)"/>
+                                    <mask id="mask1_7812_1089" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="63" height="63">
+                                        <path d="M0 -7.62939e-06H63V63H0V-7.62939e-06Z" fill="white"/>
+                                    </mask>
+                                    <g mask="url(#mask1_7812_1089)">
+                                        <path d="M22.652 40.7972C23.4398 42.4144 25.39 43.0875 27.0075 42.3001L31.4489 40.139L36.0114 42.3128V42.3118C36.5734 42.5799 37.2129 42.6841 37.8581 42.595C39.6388 42.3489 40.8824 40.7052 40.6364 38.9251V38.9231L40.3825 37.1087L43.9176 40.511L44.0143 40.595C44.5127 40.9858 45.2364 40.9439 45.6852 40.4778C46.1639 39.9805 46.1482 39.189 45.651 38.7102L40.3493 33.6067L43.3463 30.4456C43.8174 29.985 44.1562 29.3767 44.278 28.679L44.3024 28.513C44.5124 26.8026 43.3456 25.2092 41.6286 24.9095L41.6276 24.9104L36.7653 24.0481L36.5641 23.68L52.027 8.79325L54.6354 11.4017L51.2624 36.0188L51.2516 36.1468C51.2298 36.7795 51.69 37.3389 52.3307 37.427C52.9716 37.5148 53.5662 37.1 53.7155 36.4847L53.7389 36.3587L57.1393 11.5452L61.8463 6.83818C63.411 5.27341 63.4109 2.72034 61.8463 1.15556C60.2815 -0.409302 57.7286 -0.409161 56.1637 1.15556L51.1774 6.14189L35.3268 21.4026L34.3532 19.6097C34.0595 19.0702 33.6083 18.6054 33.027 18.2952C31.4427 17.4506 29.4738 18.05 28.6286 19.6341L28.6276 19.6351L27.6813 21.4104L11.8415 6.16044C11.8408 6.15975 11.8402 6.15828 11.8395 6.15751L6.83658 1.15458C5.27181 -0.41008 2.71872 -0.410091 1.15396 1.15458C-0.410695 2.71935 -0.410695 5.27244 1.15396 6.8372L5.85904 11.5433L9.26041 36.3577C9.35436 37.0414 9.98481 37.5198 10.6686 37.4261C11.3523 37.3321 11.8305 36.7016 11.737 36.0179L8.36294 11.4017L10.9713 8.79325L26.4586 23.7044L26.3034 23.9964L21.3971 24.9085V24.9104C20.7688 25.0136 20.1621 25.3 19.6696 25.7737C18.3747 27.0194 18.3345 29.0793 19.5797 30.3743L19.5817 30.3753L22.6725 33.5843L17.3473 38.7112L17.2604 38.804C16.8505 39.2873 16.8651 40.0125 17.3141 40.4788C17.763 40.9445 18.4867 40.9869 18.985 40.596L19.0817 40.512L22.5944 37.1292L22.3756 38.805H22.3747C22.2591 39.4585 22.3396 40.1555 22.652 40.7972ZM2.92154 5.06962C2.33328 4.48116 2.33322 3.51059 2.92154 2.92216C3.50997 2.33393 4.48056 2.33393 5.069 2.92216L9.18814 7.0413L7.04068 9.18876L2.92154 5.06962ZM53.8122 7.04228L57.9313 2.92314C58.52 2.33465 59.4903 2.33472 60.0788 2.92314C60.667 3.51161 60.6671 4.48214 60.0788 5.0706L55.9596 9.18974L53.8122 7.04228ZM25.9127 40.052C25.5367 40.2349 25.0834 40.0785 24.9001 39.7024C24.8429 39.5849 24.8187 39.4613 24.8239 39.3401L24.8385 39.219L24.8542 39.1302L25.571 33.6643C25.6204 33.2873 25.495 32.9079 25.2311 32.6341L21.3815 28.6429L21.3825 28.6419C21.0939 28.3418 21.1032 27.8639 21.403 27.5755C21.4914 27.4904 21.5935 27.4321 21.7018 27.3987L21.8122 27.3733L21.8542 27.3665L27.3532 26.344L27.4909 26.3108C27.8053 26.2145 28.0717 25.997 28.2282 25.7034L30.8336 20.8108L30.8737 20.7454C31.0858 20.4292 31.5068 20.3185 31.8502 20.5013L31.946 20.5618C32.0354 20.6281 32.1059 20.7113 32.1569 20.805L34.8571 25.7708L34.9313 25.8909C35.1201 26.1604 35.4092 26.3465 35.737 26.4046L41.196 27.3714L41.1989 27.3724C41.5851 27.4398 41.8524 27.789 41.8249 28.1722L41.8151 28.2493C41.7854 28.419 41.7029 28.5636 41.5866 28.6722C41.5681 28.6894 41.5503 28.7075 41.5329 28.7259L37.7233 32.7435C37.4618 33.0195 37.3406 33.4001 37.3932 33.7767L38.1598 39.2679C38.2166 39.6804 37.9287 40.0613 37.5163 40.1185C37.3557 40.1406 37.2089 40.1138 37.0876 40.056H37.0866L31.9801 37.6224C31.6367 37.4588 31.2372 37.4608 30.8952 37.6272L25.9137 40.052H25.9127Z" fill="url(#paint3_linear_7812_1089)"/>
+                                        <path d="M31.5 53.1758L31.6279 53.1689C32.2581 53.1048 32.75 52.5729 32.75 51.9258C32.75 51.2787 32.2581 50.7468 31.6279 50.6826L31.5 50.6758H31.498C30.8077 50.6758 30.248 51.2354 30.248 51.9258C30.248 52.6161 30.8077 53.1758 31.498 53.1758H31.5Z" fill="url(#paint4_linear_7812_1089)"/>
+                                    </g>
+                                    <defs>
+                                        <linearGradient id="paint0_linear_7812_1089" x1="12.6097" y1="51.3374" x2="28.7001" y2="79.7799" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint1_linear_7812_1089" x1="15.2645" y1="47.1218" x2="28.4784" y2="71.1866" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint2_linear_7812_1089" x1="18.9517" y1="40.2631" x2="37.4848" y2="62.0248" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint3_linear_7812_1089" x1="12.6098" y1="-24.4996" x2="73.2399" y2="-5.84856" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint4_linear_7812_1089" x1="30.7493" y1="49.2407" x2="33.2738" y2="49.7665" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="flex-1" >&nbsp;</div>
+                            <p class="text-xs font-semibold text-blue-600 uppercase mb-2 group-hover:text-white">Step 3</p>
+                            <h3 class="font-semibold text-lg text-gray-900 group-hover:text-white">Promote Your Event</h3>
+                            <p class="hidden group-hover:block text-sm text-gray-500 mt-2 group-hover:text-white">
+                                Share your event easily with built-in tools for social media, email, and website embeds.
+                            </p>
+                        </div>
+            
+                        <!-- Step 4 (geser ke bawah juga) -->
+                        <div class="group h-[330px] hover:block relative flex flex-col bg-[#F1F6FC] p-6 z-1 rounded-xl border border-white hover:border-blue-500 transition-all cursor-pointer md:translate-y-8">
+                            <span class="absolute top-0 start-0 h-full w-full hidden btn-custom-gradient rounded-xl -z-1 group-hover:block"></span>
+                            <div class="text-blue-600 mb-4">
+                                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13.3327 62.6668H39.9994C40.3528 62.6661 40.6917 62.5257 40.942 62.2762L56.942 46.2762C57.1014 46.107 57.2129 45.8986 57.2652 45.6722C57.2802 45.6173 57.2913 45.5614 57.2985 45.505C57.3138 45.4486 57.3252 45.3914 57.3327 45.3335V8.00016C57.3306 6.2327 56.6275 4.53824 55.3777 3.28846C54.1279 2.03867 52.4335 1.33561 50.666 1.3335H13.3327C11.5652 1.33561 9.87076 2.03867 8.62098 3.28846C7.37119 4.53824 6.66813 6.2327 6.66602 8.00016V56.0002C6.66813 57.7676 7.37119 59.4621 8.62098 60.7119C9.87076 61.9617 11.5652 62.6647 13.3327 62.6668ZM41.3327 58.1148V50.6668C41.3339 49.6063 41.7557 48.5896 42.5056 47.8397C43.2555 47.0898 44.2722 46.668 45.3327 46.6668H52.7807L41.3327 58.1148ZM9.33268 8.00016C9.33388 6.93967 9.75569 5.92295 10.5056 5.17306C11.2555 4.42318 12.2722 4.00136 13.3327 4.00016H50.666C51.7265 4.00136 52.7432 4.42318 53.4931 5.17306C54.243 5.92295 54.6648 6.93967 54.666 8.00016V44.0002H45.3327C43.5652 44.0023 41.8708 44.7053 40.621 45.9551C39.3712 47.2049 38.6681 48.8994 38.666 50.6668V60.0002H13.3327C12.2722 59.999 11.2555 59.5772 10.5056 58.8273C9.75569 58.0774 9.33388 57.0607 9.33268 56.0002V8.00016Z" fill="url(#paint0_linear_7812_1135)"/>
+                                    <path d="M19.9993 33.3335H43.9994C44.353 33.3335 44.6921 33.193 44.9422 32.943C45.1922 32.6929 45.3327 32.3538 45.3327 32.0002V18.6668C45.3327 18.3132 45.1922 17.9741 44.9422 17.724C44.6921 17.474 44.353 17.3335 43.9994 17.3335H37.3327V10.6668C37.3327 10.3132 37.1922 9.97407 36.9422 9.72402C36.6921 9.47397 36.353 9.3335 35.9994 9.3335H27.9993C27.6457 9.3335 27.3066 9.47397 27.0565 9.72402C26.8065 9.97407 26.666 10.3132 26.666 10.6668V17.3335H19.9993C19.6457 17.3335 19.3066 17.474 19.0565 17.724C18.8065 17.9741 18.666 18.3132 18.666 18.6668V32.0002C18.666 32.3538 18.8065 32.6929 19.0565 32.943C19.3066 33.193 19.6457 33.3335 19.9993 33.3335ZM42.666 20.0002V30.6668H37.3327V20.0002H42.666ZM29.3327 12.0002H34.666V30.6668H29.3327V12.0002ZM21.3327 20.0002H26.666V30.6668H21.3327V20.0002Z" fill="url(#paint1_linear_7812_1135)"/>
+                                    <path d="M18.6673 41.3332H45.334C45.6876 41.3332 46.0267 41.1927 46.2768 40.9426C46.5268 40.6926 46.6673 40.3535 46.6673 39.9998C46.6673 39.6462 46.5268 39.3071 46.2768 39.057C46.0267 38.807 45.6876 38.6665 45.334 38.6665H18.6673C18.3137 38.6665 17.9746 38.807 17.7245 39.057C17.4745 39.3071 17.334 39.6462 17.334 39.9998C17.334 40.3535 17.4745 40.6926 17.7245 40.9426C17.9746 41.1927 18.3137 41.3332 18.6673 41.3332Z" fill="url(#paint2_linear_7812_1135)"/>
+                                    <path d="M18.6673 49.3332H34.6673C35.0209 49.3332 35.3601 49.1927 35.6101 48.9426C35.8602 48.6926 36.0007 48.3535 36.0007 47.9998C36.0007 47.6462 35.8602 47.3071 35.6101 47.057C35.3601 46.807 35.0209 46.6665 34.6673 46.6665H18.6673C18.3137 46.6665 17.9746 46.807 17.7245 47.057C17.4745 47.3071 17.334 47.6462 17.334 47.9998C17.334 48.3535 17.4745 48.6926 17.7245 48.9426C17.9746 49.1927 18.3137 49.3332 18.6673 49.3332Z" fill="url(#paint3_linear_7812_1135)"/>
+                                    <defs>
+                                        <linearGradient id="paint0_linear_7812_1135" x1="16.8166" y1="97.8733" x2="68.6269" y2="88.966" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint1_linear_7812_1135" x1="24.0084" y1="47.1099" x2="50.658" y2="40.9475" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint2_linear_7812_1135" x1="23.2106" y1="42.8639" x2="28.1591" y2="31.5356" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint3_linear_7812_1135" x1="21.0737" y1="50.8639" x2="27.3678" y2="41.6945" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="flex-1" >&nbsp;</div>
+                            <p class="text-xs font-semibold text-blue-600 uppercase mb-2 group-hover:text-white">Step 4</p>
+                            <h3 class="font-semibold text-lg text-gray-900 group-hover:text-white">Showtime Simplified</h3>
+                            <p class="hidden group-hover:block text-sm text-gray-500 mt-2 group-hover:text-white">
+                                Manage check-ins, scan QR codes, and track attendance seamlessly on event day.
+                            </p>
+                        </div>
+            
+                        <!-- Step 5-12 (duplicate Step 5 as template, update step number and title) -->
+                        
+                        
+                        
+                        <!-- Step 1 -->
+                        <div class="group h-[330px] hover:block relative flex flex-col bg-[#F1F6FC] p-6 z-1 rounded-xl border border-white hover:border-blue-500 transition-all cursor-pointer">
+                            <span class="absolute top-0 start-0 h-full w-full hidden btn-custom-gradient rounded-xl -z-1 group-hover:block"></span>
+                            <div class="text-blue-600 mb-4 ">
+                                <svg width="90" height="66" viewBox="0 0 90 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M28.8076 24.109H28.8656C29.6162 24.109 30.2385 23.5166 30.2701 22.7607C30.3176 21.6182 30.9715 20.683 31.8978 20.4352C32.8242 20.1873 33.8578 20.6689 34.4695 21.6357C34.8861 22.2914 35.7545 22.4865 36.4101 22.0717C37.0658 21.6568 37.2609 20.7867 36.8461 20.131C35.5717 18.1201 33.29 17.1498 31.1701 17.7193C29.0502 18.2871 27.5596 20.2682 27.4611 22.6465C27.4295 23.4217 28.0324 24.0773 28.8076 24.109Z" fill="url(#paint0_linear_11397_29)"/>
+                                    <path d="M16.2287 21.7219C14.1088 22.2896 12.6182 24.2707 12.5197 26.649C12.4881 27.4242 13.091 28.0799 13.8662 28.1115H13.9242C14.6748 28.1115 15.2971 27.5191 15.3287 26.7633C15.3762 25.6207 16.0301 24.6855 16.9564 24.4377C17.8828 24.1898 18.9164 24.6715 19.5281 25.6383C19.9447 26.2939 20.8131 26.4891 21.4687 26.0742C22.1244 25.6594 22.3195 24.7893 21.9047 24.1336C20.6303 22.1227 18.3486 21.1523 16.2287 21.7219Z" fill="url(#paint1_linear_11397_29)"/>
+                                    <path d="M20.4545 33.2848C19.9781 33.0738 19.6002 32.9068 19.2768 32.7978C18.6984 32.6027 18.0603 32.8014 17.6965 33.2918C17.3326 33.7822 17.3273 34.4502 17.6824 34.9477C17.7914 35.1006 17.9021 35.257 18.0164 35.4187C19.7619 37.8867 22.5182 41.7838 27.1307 41.7838C27.8777 41.7838 28.674 41.6818 29.523 41.4533C35.6086 39.8221 36.1482 33.9703 36.4699 30.4723C36.4875 30.2754 36.5051 30.0838 36.5244 29.8975C36.5842 29.2893 36.2432 28.7144 35.6842 28.4701C35.1234 28.2275 34.4713 28.3734 34.0687 28.8322C33.842 29.0889 33.5994 29.4228 33.2918 29.843C32.1633 31.3863 30.2754 33.9703 27.7037 34.6611C25.1303 35.3502 22.2035 34.0564 20.4545 33.283V33.2848ZM28.4314 37.3787C30.2367 36.8953 31.7309 35.8213 32.9279 34.6559C32.3021 36.6439 31.1525 38.1047 28.7953 38.7357C26.4381 39.3668 24.7119 38.6777 23.1756 37.268C24.7945 37.6775 26.6262 37.8603 28.4314 37.3769V37.3787Z" fill="url(#paint2_linear_11397_29)"/>
+                                    <path d="M56.6478 34.7684C57.0521 34.8773 57.4617 34.9283 57.8695 34.9283C59.601 34.9283 61.292 33.9826 62.3238 32.3549C62.7387 31.6992 62.5453 30.8309 61.8879 30.4143C61.2322 29.9976 60.3621 30.1945 59.9473 30.8502C59.3355 31.817 58.3019 32.3004 57.3756 32.0508C56.4492 31.8029 55.7953 30.8678 55.7496 29.7252C55.718 28.95 55.0623 28.3453 54.2871 28.3787C53.5119 28.4103 52.9072 29.066 52.9406 29.8412C53.0391 32.2195 54.5297 34.2006 56.6496 34.7684H56.6478Z" fill="url(#paint3_linear_11397_29)"/>
+                                    <path d="M72.8109 38.9326C74.5424 38.9326 76.2334 37.9869 77.2652 36.3592C77.6801 35.7035 77.4867 34.8352 76.8293 34.4185C76.1736 34.0037 75.3053 34.1971 74.8887 34.8545C74.2769 35.8213 73.2433 36.3047 72.317 36.0551C71.3906 35.8072 70.7367 34.8721 70.691 33.7295C70.6594 32.9543 70.0055 32.3496 69.2285 32.383C68.4533 32.4146 67.8486 33.0703 67.882 33.8455C67.9805 36.2238 69.4711 38.2049 71.591 38.7726C71.9953 38.8816 72.4049 38.9326 72.8127 38.9326H72.8109Z" fill="url(#paint4_linear_11397_29)"/>
+                                    <path d="M51.5484 45.9937C51.1933 46.4894 51.1986 47.1592 51.5625 47.6496C51.9264 48.14 52.5644 48.3404 53.1428 48.1435C54.7863 47.5881 58.0189 46.783 61.2058 47.6373C64.3928 48.4916 66.7904 50.8049 67.9348 52.1074C68.2072 52.4186 68.5957 52.5855 68.9912 52.5855C69.1793 52.5855 69.3691 52.5469 69.5502 52.4695C70.1109 52.2269 70.4502 51.6504 70.3904 51.0439C70.3728 50.8576 70.3553 50.666 70.3359 50.4691C70.0125 46.9728 69.4728 41.1193 63.3873 39.4881C57.3017 37.8586 53.9074 42.6557 51.8807 45.5227C51.7664 45.6844 51.6557 45.8408 51.5467 45.9937H51.5484ZM62.6631 42.2039C65.4861 42.9598 66.576 44.9039 67.1103 47.5213C65.7111 46.4666 63.9639 45.4646 61.9353 44.9215C60.6803 44.5857 59.4322 44.4557 58.2492 44.4557C57.5197 44.4557 56.8166 44.5049 56.1539 44.5857C57.924 42.5871 59.84 41.448 62.6631 42.2057V42.2039Z" fill="url(#paint5_linear_11397_29)"/>
+                                    <path d="M89.8125 20.7885C89.6262 20.465 89.3186 20.2295 88.9582 20.1328C88.8281 20.0977 75.8959 16.5715 72.252 10.2592C72.0656 9.93574 71.758 9.70019 71.3977 9.60351C71.0373 9.50683 70.6541 9.55781 70.3307 9.74413C64.0307 13.381 51.0545 9.97617 50.9244 9.94101C50.5641 9.84433 50.1809 9.89531 49.8574 10.0816C49.534 10.268 49.2984 10.5756 49.2018 10.9359L46.7742 19.9957C46.5738 20.7463 47.0186 21.5162 47.7691 21.7184C48.5197 21.9187 49.2896 21.474 49.4918 20.7234L51.5643 12.9873C55.0641 13.766 64.4086 15.443 70.5469 12.7764C74.5301 18.1553 83.4615 21.3756 86.8805 22.4496L79.9564 48.293C76.9189 59.6273 60.3445 62.1129 57.2279 62.4803C55.21 60.9738 46.3787 53.9689 44.526 45.4172C48.2209 39.8783 49.4496 34.3254 48.0768 29.2014L40.7976 2.03437C40.5973 1.28378 39.8256 0.839057 39.075 1.03945C38.9449 1.0746 25.9705 4.47949 19.6687 0.842573C18.9955 0.454096 18.1359 0.68437 17.7475 1.35761C14.1123 7.65937 1.17304 11.1978 1.04296 11.233C0.292377 11.4334 -0.15235 12.2051 0.0480409 12.9557L2.48788 22.0611C2.68828 22.8117 3.45996 23.2564 4.21054 23.056C4.96113 22.8557 5.40585 22.084 5.20546 21.3334L3.1207 13.5516C6.5414 12.4775 15.4711 9.25546 19.4543 3.87832C25.5926 6.54492 34.9371 4.86796 38.4369 4.08925L45.3609 29.9326C48.3984 41.267 35.2851 51.7084 32.7715 53.584C29.6531 53.2184 13.0875 50.7504 10.0447 39.3949L6.37968 25.7139C6.17929 24.9633 5.40761 24.5185 4.65703 24.7189C3.90644 24.9193 3.46171 25.691 3.6621 26.4416L7.32714 40.1227C8.9373 46.1344 13.94 50.8664 21.7957 53.809C27.5771 55.9746 32.8277 56.4211 33.0475 56.4404C33.0861 56.4439 33.123 56.4457 33.1617 56.4457C33.4465 56.4457 33.726 56.3596 33.9615 56.1961C34.1443 56.0695 38.4668 53.0584 42.3902 48.2912C42.3955 48.2842 42.4008 48.2771 42.4061 48.2701C45.6756 57.8379 55.5773 64.7777 56.0379 65.0959C56.2734 65.2594 56.5529 65.3455 56.8377 65.3455C56.8764 65.3455 56.9133 65.3455 56.9519 65.3402C57.1734 65.3227 62.4223 64.8762 68.2037 62.7088C76.0576 59.7662 81.0603 55.0342 82.6723 49.0225L89.9514 21.8555C90.048 21.4951 89.9971 21.1119 89.8107 20.7885H89.8125Z" fill="url(#paint6_linear_11397_29)"/>
+                                    <defs>
+                                        <linearGradient id="paint0_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint1_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint2_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint3_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint4_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint5_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint6_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="flex-1" >&nbsp;</div>
+                            <p class="text-xs font-semibold text-blue-600 uppercase mb-2 group-hover:text-white">Step 1</p>
+                            <h3 class="font-semibold text-lg text-gray-900 group-hover:text-white">Tell Us About Your Event</h3>
+                            <p class="hidden group-hover:block text-sm text-gray-500 mt-2 group-hover:text-white">
+                                We’ll set up your branded box office and seating chart. Just send us your colors, dates, and show information.
+                            </p>
+                        </div>
+            
+                        <!-- Step 2 (geser ke bawah tapi height tetap sama) -->
+                        <div class="group h-[330px] hover:block relative flex flex-col bg-[#F1F6FC] p-6 z-1 rounded-xl border border-white hover:border-blue-500 transition-all cursor-pointer md:translate-y-8">
+                            <span class="absolute top-0 start-0 h-full w-full hidden btn-custom-gradient rounded-xl -z-1 group-hover:block"></span>
+                            <div class="text-blue-600 mb-4">
+                                <svg width="51" height="54" viewBox="0 0 51 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22.236 11.618H24.3596M28.6068 11.618L30.7304 11.618M34.9776 11.618H37.1012M41.3484 11.618H43.472M47.7192 11.618H49.8428M27.545 24.2837V16.8511M33.208 24.2837V16.8511M38.8708 24.2837V16.8511M44.5338 24.2837V16.8511M22.236 3.83448L21.4004 5.07562L16.4652 5.91348L13.6685 10.0651L8.7331 10.9029L5.93536 15.0545L1 15.8923L6.75708 24.8146M6.75708 24.8146L22.236 48.8007M6.75708 24.8146L8.54155 23.663M12.1103 21.3601L13.8946 20.2087M18.0854 32.5782L14.0555 26.3331M22.236 1L26.8376 2.97177L31.4392 1L36.0401 2.97177L40.6412 1L45.2421 2.97176L49.8428 1L49.8428 52.8764L45.2421 50.9046L40.6412 52.8764L36.0401 50.9046L31.4392 52.8764L26.8376 50.9046L22.236 52.8764L22.236 1ZM27.7043 38.0871L33.0696 35.4392L33.9298 29.5185L38.106 33.8027L44.0029 32.7914L41.2189 38.0871L44.0029 43.3828L38.106 42.3714L33.9298 46.6558L33.0696 40.7349L27.7043 38.0871Z" stroke="url(#paint0_linear_7812_1129)" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <defs>
+                                        <linearGradient id="paint0_linear_7812_1129" x1="10.7852" y1="82.6544" x2="60.3054" y2="72.9511" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="flex-1" >&nbsp;</div>
+                            <p class="text-xs font-semibold text-blue-600 uppercase mb-2 group-hover:text-white">Step 2</p>
+                            <h3 class="font-semibold text-lg text-gray-900 group-hover:text-white">Launch Ticket Sales</h3>
+                            <p class="hidden group-hover:block text-sm text-gray-500 mt-2 group-hover:text-white">
+                                Open sales instantly with your custom ticketing page — fully branded and mobile-friendly.
+                            </p>
+                        </div>
+            
+                        <!-- Step 3 -->
+                        <div class="group h-[330px] hover:block relative flex flex-col bg-[#F1F6FC] p-6 z-1 rounded-xl border border-white hover:border-blue-500 transition-all cursor-pointer">
+                            <span class="absolute top-0 start-0 h-full w-full hidden btn-custom-gradient rounded-xl -z-1 group-hover:block"></span>
+                            <div class="text-blue-600 mb-4">
+                                <svg width="63" height="63" viewBox="0 0 63 63" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <mask id="mask0_7812_1089" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="63" height="63">
+                                        <path d="M0 -7.62939e-06H63V63H0V-7.62939e-06Z" fill="white"/>
+                                    </mask>
+                                    <g mask="url(#mask0_7812_1089)">
+                                        <path d="M61.7695 63.0195C62.4599 63.0195 63.0195 62.4599 63.0195 61.7695V56.8477C63.0195 56.1573 62.4599 55.5977 61.7695 55.5977H1.23047C0.540113 55.5977 -0.0195312 56.1573 -0.0195312 56.8477V61.7695C-0.0195312 62.4599 0.540113 63.0195 1.23047 63.0195H61.7695ZM2.48047 58.0977H60.5195V60.5195H2.48047V58.0977Z" fill="url(#paint0_linear_7812_1089)"/>
+                                    </g>
+                                    <path d="M4.41016 55.6172C4.41016 56.3075 4.9698 56.8672 5.66016 56.8672C6.35051 56.8672 6.91016 56.3075 6.91016 55.6172V53.1758H25.9629C26.6532 53.1758 27.2129 52.6161 27.2129 51.9258C27.2129 51.2354 26.6532 50.6758 25.9629 50.6758H5.66016C4.9698 50.6758 4.41016 51.2354 4.41016 51.9258V55.6172ZM56.0898 55.6172C56.0898 56.3075 56.6495 56.8672 57.3398 56.8672C58.0302 56.8672 58.5898 56.3075 58.5898 55.6172V51.9258C58.5898 51.2354 58.0302 50.6758 57.3398 50.6758H37.0371C36.3468 50.6758 35.7871 51.2354 35.7871 51.9258C35.7871 52.6161 36.3468 53.1758 37.0371 53.1758H56.0898V55.6172Z" fill="url(#paint1_linear_7812_1089)"/>
+                                    <path d="M10.5625 50.6953C10.5625 51.3857 11.1221 51.9453 11.8125 51.9453C12.5029 51.9453 13.0625 51.3857 13.0625 50.6953V47.0234H49.9375V50.6953C49.9375 51.3857 50.4971 51.9453 51.1875 51.9453C51.8779 51.9453 52.4375 51.3857 52.4375 50.6953V45.7734C52.4375 45.0831 51.8779 44.5234 51.1875 44.5234H11.8125C11.1221 44.5234 10.5625 45.0831 10.5625 45.7734V50.6953Z" fill="url(#paint2_linear_7812_1089)"/>
+                                    <mask id="mask1_7812_1089" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="63" height="63">
+                                        <path d="M0 -7.62939e-06H63V63H0V-7.62939e-06Z" fill="white"/>
+                                    </mask>
+                                    <g mask="url(#mask1_7812_1089)">
+                                        <path d="M22.652 40.7972C23.4398 42.4144 25.39 43.0875 27.0075 42.3001L31.4489 40.139L36.0114 42.3128V42.3118C36.5734 42.5799 37.2129 42.6841 37.8581 42.595C39.6388 42.3489 40.8824 40.7052 40.6364 38.9251V38.9231L40.3825 37.1087L43.9176 40.511L44.0143 40.595C44.5127 40.9858 45.2364 40.9439 45.6852 40.4778C46.1639 39.9805 46.1482 39.189 45.651 38.7102L40.3493 33.6067L43.3463 30.4456C43.8174 29.985 44.1562 29.3767 44.278 28.679L44.3024 28.513C44.5124 26.8026 43.3456 25.2092 41.6286 24.9095L41.6276 24.9104L36.7653 24.0481L36.5641 23.68L52.027 8.79325L54.6354 11.4017L51.2624 36.0188L51.2516 36.1468C51.2298 36.7795 51.69 37.3389 52.3307 37.427C52.9716 37.5148 53.5662 37.1 53.7155 36.4847L53.7389 36.3587L57.1393 11.5452L61.8463 6.83818C63.411 5.27341 63.4109 2.72034 61.8463 1.15556C60.2815 -0.409302 57.7286 -0.409161 56.1637 1.15556L51.1774 6.14189L35.3268 21.4026L34.3532 19.6097C34.0595 19.0702 33.6083 18.6054 33.027 18.2952C31.4427 17.4506 29.4738 18.05 28.6286 19.6341L28.6276 19.6351L27.6813 21.4104L11.8415 6.16044C11.8408 6.15975 11.8402 6.15828 11.8395 6.15751L6.83658 1.15458C5.27181 -0.41008 2.71872 -0.410091 1.15396 1.15458C-0.410695 2.71935 -0.410695 5.27244 1.15396 6.8372L5.85904 11.5433L9.26041 36.3577C9.35436 37.0414 9.98481 37.5198 10.6686 37.4261C11.3523 37.3321 11.8305 36.7016 11.737 36.0179L8.36294 11.4017L10.9713 8.79325L26.4586 23.7044L26.3034 23.9964L21.3971 24.9085V24.9104C20.7688 25.0136 20.1621 25.3 19.6696 25.7737C18.3747 27.0194 18.3345 29.0793 19.5797 30.3743L19.5817 30.3753L22.6725 33.5843L17.3473 38.7112L17.2604 38.804C16.8505 39.2873 16.8651 40.0125 17.3141 40.4788C17.763 40.9445 18.4867 40.9869 18.985 40.596L19.0817 40.512L22.5944 37.1292L22.3756 38.805H22.3747C22.2591 39.4585 22.3396 40.1555 22.652 40.7972ZM2.92154 5.06962C2.33328 4.48116 2.33322 3.51059 2.92154 2.92216C3.50997 2.33393 4.48056 2.33393 5.069 2.92216L9.18814 7.0413L7.04068 9.18876L2.92154 5.06962ZM53.8122 7.04228L57.9313 2.92314C58.52 2.33465 59.4903 2.33472 60.0788 2.92314C60.667 3.51161 60.6671 4.48214 60.0788 5.0706L55.9596 9.18974L53.8122 7.04228ZM25.9127 40.052C25.5367 40.2349 25.0834 40.0785 24.9001 39.7024C24.8429 39.5849 24.8187 39.4613 24.8239 39.3401L24.8385 39.219L24.8542 39.1302L25.571 33.6643C25.6204 33.2873 25.495 32.9079 25.2311 32.6341L21.3815 28.6429L21.3825 28.6419C21.0939 28.3418 21.1032 27.8639 21.403 27.5755C21.4914 27.4904 21.5935 27.4321 21.7018 27.3987L21.8122 27.3733L21.8542 27.3665L27.3532 26.344L27.4909 26.3108C27.8053 26.2145 28.0717 25.997 28.2282 25.7034L30.8336 20.8108L30.8737 20.7454C31.0858 20.4292 31.5068 20.3185 31.8502 20.5013L31.946 20.5618C32.0354 20.6281 32.1059 20.7113 32.1569 20.805L34.8571 25.7708L34.9313 25.8909C35.1201 26.1604 35.4092 26.3465 35.737 26.4046L41.196 27.3714L41.1989 27.3724C41.5851 27.4398 41.8524 27.789 41.8249 28.1722L41.8151 28.2493C41.7854 28.419 41.7029 28.5636 41.5866 28.6722C41.5681 28.6894 41.5503 28.7075 41.5329 28.7259L37.7233 32.7435C37.4618 33.0195 37.3406 33.4001 37.3932 33.7767L38.1598 39.2679C38.2166 39.6804 37.9287 40.0613 37.5163 40.1185C37.3557 40.1406 37.2089 40.1138 37.0876 40.056H37.0866L31.9801 37.6224C31.6367 37.4588 31.2372 37.4608 30.8952 37.6272L25.9137 40.052H25.9127Z" fill="url(#paint3_linear_7812_1089)"/>
+                                        <path d="M31.5 53.1758L31.6279 53.1689C32.2581 53.1048 32.75 52.5729 32.75 51.9258C32.75 51.2787 32.2581 50.7468 31.6279 50.6826L31.5 50.6758H31.498C30.8077 50.6758 30.248 51.2354 30.248 51.9258C30.248 52.6161 30.8077 53.1758 31.498 53.1758H31.5Z" fill="url(#paint4_linear_7812_1089)"/>
+                                    </g>
+                                    <defs>
+                                        <linearGradient id="paint0_linear_7812_1089" x1="12.6097" y1="51.3374" x2="28.7001" y2="79.7799" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint1_linear_7812_1089" x1="15.2645" y1="47.1218" x2="28.4784" y2="71.1866" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint2_linear_7812_1089" x1="18.9517" y1="40.2631" x2="37.4848" y2="62.0248" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint3_linear_7812_1089" x1="12.6098" y1="-24.4996" x2="73.2399" y2="-5.84856" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint4_linear_7812_1089" x1="30.7493" y1="49.2407" x2="33.2738" y2="49.7665" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="flex-1" >&nbsp;</div>
+                            <p class="text-xs font-semibold text-blue-600 uppercase mb-2 group-hover:text-white">Step 3</p>
+                            <h3 class="font-semibold text-lg text-gray-900 group-hover:text-white">Promote Your Event</h3>
+                            <p class="hidden group-hover:block text-sm text-gray-500 mt-2 group-hover:text-white">
+                                Share your event easily with built-in tools for social media, email, and website embeds.
+                            </p>
+                        </div>
+            
+                        <!-- Step 4 (geser ke bawah juga) -->
+                        <div class="group h-[330px] hover:block relative flex flex-col bg-[#F1F6FC] p-6 z-1 rounded-xl border border-white hover:border-blue-500 transition-all cursor-pointer md:translate-y-8">
+                            <span class="absolute top-0 start-0 h-full w-full hidden btn-custom-gradient rounded-xl -z-1 group-hover:block"></span>
+                            <div class="text-blue-600 mb-4">
+                                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13.3327 62.6668H39.9994C40.3528 62.6661 40.6917 62.5257 40.942 62.2762L56.942 46.2762C57.1014 46.107 57.2129 45.8986 57.2652 45.6722C57.2802 45.6173 57.2913 45.5614 57.2985 45.505C57.3138 45.4486 57.3252 45.3914 57.3327 45.3335V8.00016C57.3306 6.2327 56.6275 4.53824 55.3777 3.28846C54.1279 2.03867 52.4335 1.33561 50.666 1.3335H13.3327C11.5652 1.33561 9.87076 2.03867 8.62098 3.28846C7.37119 4.53824 6.66813 6.2327 6.66602 8.00016V56.0002C6.66813 57.7676 7.37119 59.4621 8.62098 60.7119C9.87076 61.9617 11.5652 62.6647 13.3327 62.6668ZM41.3327 58.1148V50.6668C41.3339 49.6063 41.7557 48.5896 42.5056 47.8397C43.2555 47.0898 44.2722 46.668 45.3327 46.6668H52.7807L41.3327 58.1148ZM9.33268 8.00016C9.33388 6.93967 9.75569 5.92295 10.5056 5.17306C11.2555 4.42318 12.2722 4.00136 13.3327 4.00016H50.666C51.7265 4.00136 52.7432 4.42318 53.4931 5.17306C54.243 5.92295 54.6648 6.93967 54.666 8.00016V44.0002H45.3327C43.5652 44.0023 41.8708 44.7053 40.621 45.9551C39.3712 47.2049 38.6681 48.8994 38.666 50.6668V60.0002H13.3327C12.2722 59.999 11.2555 59.5772 10.5056 58.8273C9.75569 58.0774 9.33388 57.0607 9.33268 56.0002V8.00016Z" fill="url(#paint0_linear_7812_1135)"/>
+                                    <path d="M19.9993 33.3335H43.9994C44.353 33.3335 44.6921 33.193 44.9422 32.943C45.1922 32.6929 45.3327 32.3538 45.3327 32.0002V18.6668C45.3327 18.3132 45.1922 17.9741 44.9422 17.724C44.6921 17.474 44.353 17.3335 43.9994 17.3335H37.3327V10.6668C37.3327 10.3132 37.1922 9.97407 36.9422 9.72402C36.6921 9.47397 36.353 9.3335 35.9994 9.3335H27.9993C27.6457 9.3335 27.3066 9.47397 27.0565 9.72402C26.8065 9.97407 26.666 10.3132 26.666 10.6668V17.3335H19.9993C19.6457 17.3335 19.3066 17.474 19.0565 17.724C18.8065 17.9741 18.666 18.3132 18.666 18.6668V32.0002C18.666 32.3538 18.8065 32.6929 19.0565 32.943C19.3066 33.193 19.6457 33.3335 19.9993 33.3335ZM42.666 20.0002V30.6668H37.3327V20.0002H42.666ZM29.3327 12.0002H34.666V30.6668H29.3327V12.0002ZM21.3327 20.0002H26.666V30.6668H21.3327V20.0002Z" fill="url(#paint1_linear_7812_1135)"/>
+                                    <path d="M18.6673 41.3332H45.334C45.6876 41.3332 46.0267 41.1927 46.2768 40.9426C46.5268 40.6926 46.6673 40.3535 46.6673 39.9998C46.6673 39.6462 46.5268 39.3071 46.2768 39.057C46.0267 38.807 45.6876 38.6665 45.334 38.6665H18.6673C18.3137 38.6665 17.9746 38.807 17.7245 39.057C17.4745 39.3071 17.334 39.6462 17.334 39.9998C17.334 40.3535 17.4745 40.6926 17.7245 40.9426C17.9746 41.1927 18.3137 41.3332 18.6673 41.3332Z" fill="url(#paint2_linear_7812_1135)"/>
+                                    <path d="M18.6673 49.3332H34.6673C35.0209 49.3332 35.3601 49.1927 35.6101 48.9426C35.8602 48.6926 36.0007 48.3535 36.0007 47.9998C36.0007 47.6462 35.8602 47.3071 35.6101 47.057C35.3601 46.807 35.0209 46.6665 34.6673 46.6665H18.6673C18.3137 46.6665 17.9746 46.807 17.7245 47.057C17.4745 47.3071 17.334 47.6462 17.334 47.9998C17.334 48.3535 17.4745 48.6926 17.7245 48.9426C17.9746 49.1927 18.3137 49.3332 18.6673 49.3332Z" fill="url(#paint3_linear_7812_1135)"/>
+                                    <defs>
+                                        <linearGradient id="paint0_linear_7812_1135" x1="16.8166" y1="97.8733" x2="68.6269" y2="88.966" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint1_linear_7812_1135" x1="24.0084" y1="47.1099" x2="50.658" y2="40.9475" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint2_linear_7812_1135" x1="23.2106" y1="42.8639" x2="28.1591" y2="31.5356" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint3_linear_7812_1135" x1="21.0737" y1="50.8639" x2="27.3678" y2="41.6945" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="flex-1" >&nbsp;</div>
+                            <p class="text-xs font-semibold text-blue-600 uppercase mb-2 group-hover:text-white">Step 4</p>
+                            <h3 class="font-semibold text-lg text-gray-900 group-hover:text-white">Showtime Simplified</h3>
+                            <p class="hidden group-hover:block text-sm text-gray-500 mt-2 group-hover:text-white">
+                                Manage check-ins, scan QR codes, and track attendance seamlessly on event day.
+                            </p>
+                        </div>
+            
+                        <!-- Step 5-12 (duplicate Step 5 as template, update step number and title) -->
+                        
+                        
+                        
+                        <!-- Step 1 -->
+                        <div class="group h-[330px] hover:block relative flex flex-col bg-[#F1F6FC] p-6 z-1 rounded-xl border border-white hover:border-blue-500 transition-all cursor-pointer">
+                            <span class="absolute top-0 start-0 h-full w-full hidden btn-custom-gradient rounded-xl -z-1 group-hover:block"></span>
+                            <div class="text-blue-600 mb-4 ">
+                                <svg width="90" height="66" viewBox="0 0 90 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M28.8076 24.109H28.8656C29.6162 24.109 30.2385 23.5166 30.2701 22.7607C30.3176 21.6182 30.9715 20.683 31.8978 20.4352C32.8242 20.1873 33.8578 20.6689 34.4695 21.6357C34.8861 22.2914 35.7545 22.4865 36.4101 22.0717C37.0658 21.6568 37.2609 20.7867 36.8461 20.131C35.5717 18.1201 33.29 17.1498 31.1701 17.7193C29.0502 18.2871 27.5596 20.2682 27.4611 22.6465C27.4295 23.4217 28.0324 24.0773 28.8076 24.109Z" fill="url(#paint0_linear_11397_29)"/>
+                                    <path d="M16.2287 21.7219C14.1088 22.2896 12.6182 24.2707 12.5197 26.649C12.4881 27.4242 13.091 28.0799 13.8662 28.1115H13.9242C14.6748 28.1115 15.2971 27.5191 15.3287 26.7633C15.3762 25.6207 16.0301 24.6855 16.9564 24.4377C17.8828 24.1898 18.9164 24.6715 19.5281 25.6383C19.9447 26.2939 20.8131 26.4891 21.4687 26.0742C22.1244 25.6594 22.3195 24.7893 21.9047 24.1336C20.6303 22.1227 18.3486 21.1523 16.2287 21.7219Z" fill="url(#paint1_linear_11397_29)"/>
+                                    <path d="M20.4545 33.2848C19.9781 33.0738 19.6002 32.9068 19.2768 32.7978C18.6984 32.6027 18.0603 32.8014 17.6965 33.2918C17.3326 33.7822 17.3273 34.4502 17.6824 34.9477C17.7914 35.1006 17.9021 35.257 18.0164 35.4187C19.7619 37.8867 22.5182 41.7838 27.1307 41.7838C27.8777 41.7838 28.674 41.6818 29.523 41.4533C35.6086 39.8221 36.1482 33.9703 36.4699 30.4723C36.4875 30.2754 36.5051 30.0838 36.5244 29.8975C36.5842 29.2893 36.2432 28.7144 35.6842 28.4701C35.1234 28.2275 34.4713 28.3734 34.0687 28.8322C33.842 29.0889 33.5994 29.4228 33.2918 29.843C32.1633 31.3863 30.2754 33.9703 27.7037 34.6611C25.1303 35.3502 22.2035 34.0564 20.4545 33.283V33.2848ZM28.4314 37.3787C30.2367 36.8953 31.7309 35.8213 32.9279 34.6559C32.3021 36.6439 31.1525 38.1047 28.7953 38.7357C26.4381 39.3668 24.7119 38.6777 23.1756 37.268C24.7945 37.6775 26.6262 37.8603 28.4314 37.3769V37.3787Z" fill="url(#paint2_linear_11397_29)"/>
+                                    <path d="M56.6478 34.7684C57.0521 34.8773 57.4617 34.9283 57.8695 34.9283C59.601 34.9283 61.292 33.9826 62.3238 32.3549C62.7387 31.6992 62.5453 30.8309 61.8879 30.4143C61.2322 29.9976 60.3621 30.1945 59.9473 30.8502C59.3355 31.817 58.3019 32.3004 57.3756 32.0508C56.4492 31.8029 55.7953 30.8678 55.7496 29.7252C55.718 28.95 55.0623 28.3453 54.2871 28.3787C53.5119 28.4103 52.9072 29.066 52.9406 29.8412C53.0391 32.2195 54.5297 34.2006 56.6496 34.7684H56.6478Z" fill="url(#paint3_linear_11397_29)"/>
+                                    <path d="M72.8109 38.9326C74.5424 38.9326 76.2334 37.9869 77.2652 36.3592C77.6801 35.7035 77.4867 34.8352 76.8293 34.4185C76.1736 34.0037 75.3053 34.1971 74.8887 34.8545C74.2769 35.8213 73.2433 36.3047 72.317 36.0551C71.3906 35.8072 70.7367 34.8721 70.691 33.7295C70.6594 32.9543 70.0055 32.3496 69.2285 32.383C68.4533 32.4146 67.8486 33.0703 67.882 33.8455C67.9805 36.2238 69.4711 38.2049 71.591 38.7726C71.9953 38.8816 72.4049 38.9326 72.8127 38.9326H72.8109Z" fill="url(#paint4_linear_11397_29)"/>
+                                    <path d="M51.5484 45.9937C51.1933 46.4894 51.1986 47.1592 51.5625 47.6496C51.9264 48.14 52.5644 48.3404 53.1428 48.1435C54.7863 47.5881 58.0189 46.783 61.2058 47.6373C64.3928 48.4916 66.7904 50.8049 67.9348 52.1074C68.2072 52.4186 68.5957 52.5855 68.9912 52.5855C69.1793 52.5855 69.3691 52.5469 69.5502 52.4695C70.1109 52.2269 70.4502 51.6504 70.3904 51.0439C70.3728 50.8576 70.3553 50.666 70.3359 50.4691C70.0125 46.9728 69.4728 41.1193 63.3873 39.4881C57.3017 37.8586 53.9074 42.6557 51.8807 45.5227C51.7664 45.6844 51.6557 45.8408 51.5467 45.9937H51.5484ZM62.6631 42.2039C65.4861 42.9598 66.576 44.9039 67.1103 47.5213C65.7111 46.4666 63.9639 45.4646 61.9353 44.9215C60.6803 44.5857 59.4322 44.4557 58.2492 44.4557C57.5197 44.4557 56.8166 44.5049 56.1539 44.5857C57.924 42.5871 59.84 41.448 62.6631 42.2057V42.2039Z" fill="url(#paint5_linear_11397_29)"/>
+                                    <path d="M89.8125 20.7885C89.6262 20.465 89.3186 20.2295 88.9582 20.1328C88.8281 20.0977 75.8959 16.5715 72.252 10.2592C72.0656 9.93574 71.758 9.70019 71.3977 9.60351C71.0373 9.50683 70.6541 9.55781 70.3307 9.74413C64.0307 13.381 51.0545 9.97617 50.9244 9.94101C50.5641 9.84433 50.1809 9.89531 49.8574 10.0816C49.534 10.268 49.2984 10.5756 49.2018 10.9359L46.7742 19.9957C46.5738 20.7463 47.0186 21.5162 47.7691 21.7184C48.5197 21.9187 49.2896 21.474 49.4918 20.7234L51.5643 12.9873C55.0641 13.766 64.4086 15.443 70.5469 12.7764C74.5301 18.1553 83.4615 21.3756 86.8805 22.4496L79.9564 48.293C76.9189 59.6273 60.3445 62.1129 57.2279 62.4803C55.21 60.9738 46.3787 53.9689 44.526 45.4172C48.2209 39.8783 49.4496 34.3254 48.0768 29.2014L40.7976 2.03437C40.5973 1.28378 39.8256 0.839057 39.075 1.03945C38.9449 1.0746 25.9705 4.47949 19.6687 0.842573C18.9955 0.454096 18.1359 0.68437 17.7475 1.35761C14.1123 7.65937 1.17304 11.1978 1.04296 11.233C0.292377 11.4334 -0.15235 12.2051 0.0480409 12.9557L2.48788 22.0611C2.68828 22.8117 3.45996 23.2564 4.21054 23.056C4.96113 22.8557 5.40585 22.084 5.20546 21.3334L3.1207 13.5516C6.5414 12.4775 15.4711 9.25546 19.4543 3.87832C25.5926 6.54492 34.9371 4.86796 38.4369 4.08925L45.3609 29.9326C48.3984 41.267 35.2851 51.7084 32.7715 53.584C29.6531 53.2184 13.0875 50.7504 10.0447 39.3949L6.37968 25.7139C6.17929 24.9633 5.40761 24.5185 4.65703 24.7189C3.90644 24.9193 3.46171 25.691 3.6621 26.4416L7.32714 40.1227C8.9373 46.1344 13.94 50.8664 21.7957 53.809C27.5771 55.9746 32.8277 56.4211 33.0475 56.4404C33.0861 56.4439 33.123 56.4457 33.1617 56.4457C33.4465 56.4457 33.726 56.3596 33.9615 56.1961C34.1443 56.0695 38.4668 53.0584 42.3902 48.2912C42.3955 48.2842 42.4008 48.2771 42.4061 48.2701C45.6756 57.8379 55.5773 64.7777 56.0379 65.0959C56.2734 65.2594 56.5529 65.3455 56.8377 65.3455C56.8764 65.3455 56.9133 65.3455 56.9519 65.3402C57.1734 65.3227 62.4223 64.8762 68.2037 62.7088C76.0576 59.7662 81.0603 55.0342 82.6723 49.0225L89.9514 21.8555C90.048 21.4951 89.9971 21.1119 89.8107 20.7885H89.8125Z" fill="url(#paint6_linear_11397_29)"/>
+                                    <defs>
+                                        <linearGradient id="paint0_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint1_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint2_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint3_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint4_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint5_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint6_linear_11397_29" x1="18.0304" y1="102.48" x2="105.453" y2="77.1682" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="flex-1" >&nbsp;</div>
+                            <p class="text-xs font-semibold text-blue-600 uppercase mb-2 group-hover:text-white">Step 1</p>
+                            <h3 class="font-semibold text-lg text-gray-900 group-hover:text-white">Tell Us About Your Event</h3>
+                            <p class="hidden group-hover:block text-sm text-gray-500 mt-2 group-hover:text-white">
+                                We’ll set up your branded box office and seating chart. Just send us your colors, dates, and show information.
+                            </p>
+                        </div>
+            
+                        <!-- Step 2 (geser ke bawah tapi height tetap sama) -->
+                        <div class="group h-[330px] hover:block relative flex flex-col bg-[#F1F6FC] p-6 z-1 rounded-xl border border-white hover:border-blue-500 transition-all cursor-pointer md:translate-y-8">
+                            <span class="absolute top-0 start-0 h-full w-full hidden btn-custom-gradient rounded-xl -z-1 group-hover:block"></span>
+                            <div class="text-blue-600 mb-4">
+                                <svg width="51" height="54" viewBox="0 0 51 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M22.236 11.618H24.3596M28.6068 11.618L30.7304 11.618M34.9776 11.618H37.1012M41.3484 11.618H43.472M47.7192 11.618H49.8428M27.545 24.2837V16.8511M33.208 24.2837V16.8511M38.8708 24.2837V16.8511M44.5338 24.2837V16.8511M22.236 3.83448L21.4004 5.07562L16.4652 5.91348L13.6685 10.0651L8.7331 10.9029L5.93536 15.0545L1 15.8923L6.75708 24.8146M6.75708 24.8146L22.236 48.8007M6.75708 24.8146L8.54155 23.663M12.1103 21.3601L13.8946 20.2087M18.0854 32.5782L14.0555 26.3331M22.236 1L26.8376 2.97177L31.4392 1L36.0401 2.97177L40.6412 1L45.2421 2.97176L49.8428 1L49.8428 52.8764L45.2421 50.9046L40.6412 52.8764L36.0401 50.9046L31.4392 52.8764L26.8376 50.9046L22.236 52.8764L22.236 1ZM27.7043 38.0871L33.0696 35.4392L33.9298 29.5185L38.106 33.8027L44.0029 32.7914L41.2189 38.0871L44.0029 43.3828L38.106 42.3714L33.9298 46.6558L33.0696 40.7349L27.7043 38.0871Z" stroke="url(#paint0_linear_7812_1129)" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <defs>
+                                        <linearGradient id="paint0_linear_7812_1129" x1="10.7852" y1="82.6544" x2="60.3054" y2="72.9511" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="flex-1" >&nbsp;</div>
+                            <p class="text-xs font-semibold text-blue-600 uppercase mb-2 group-hover:text-white">Step 2</p>
+                            <h3 class="font-semibold text-lg text-gray-900 group-hover:text-white">Launch Ticket Sales</h3>
+                            <p class="hidden group-hover:block text-sm text-gray-500 mt-2 group-hover:text-white">
+                                Open sales instantly with your custom ticketing page — fully branded and mobile-friendly.
+                            </p>
+                        </div>
+            
+                        <!-- Step 3 -->
+                        <div class="group h-[330px] hover:block relative flex flex-col bg-[#F1F6FC] p-6 z-1 rounded-xl border border-white hover:border-blue-500 transition-all cursor-pointer">
+                            <span class="absolute top-0 start-0 h-full w-full hidden btn-custom-gradient rounded-xl -z-1 group-hover:block"></span>
+                            <div class="text-blue-600 mb-4">
+                                <svg width="63" height="63" viewBox="0 0 63 63" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <mask id="mask0_7812_1089" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="63" height="63">
+                                        <path d="M0 -7.62939e-06H63V63H0V-7.62939e-06Z" fill="white"/>
+                                    </mask>
+                                    <g mask="url(#mask0_7812_1089)">
+                                        <path d="M61.7695 63.0195C62.4599 63.0195 63.0195 62.4599 63.0195 61.7695V56.8477C63.0195 56.1573 62.4599 55.5977 61.7695 55.5977H1.23047C0.540113 55.5977 -0.0195312 56.1573 -0.0195312 56.8477V61.7695C-0.0195312 62.4599 0.540113 63.0195 1.23047 63.0195H61.7695ZM2.48047 58.0977H60.5195V60.5195H2.48047V58.0977Z" fill="url(#paint0_linear_7812_1089)"/>
+                                    </g>
+                                    <path d="M4.41016 55.6172C4.41016 56.3075 4.9698 56.8672 5.66016 56.8672C6.35051 56.8672 6.91016 56.3075 6.91016 55.6172V53.1758H25.9629C26.6532 53.1758 27.2129 52.6161 27.2129 51.9258C27.2129 51.2354 26.6532 50.6758 25.9629 50.6758H5.66016C4.9698 50.6758 4.41016 51.2354 4.41016 51.9258V55.6172ZM56.0898 55.6172C56.0898 56.3075 56.6495 56.8672 57.3398 56.8672C58.0302 56.8672 58.5898 56.3075 58.5898 55.6172V51.9258C58.5898 51.2354 58.0302 50.6758 57.3398 50.6758H37.0371C36.3468 50.6758 35.7871 51.2354 35.7871 51.9258C35.7871 52.6161 36.3468 53.1758 37.0371 53.1758H56.0898V55.6172Z" fill="url(#paint1_linear_7812_1089)"/>
+                                    <path d="M10.5625 50.6953C10.5625 51.3857 11.1221 51.9453 11.8125 51.9453C12.5029 51.9453 13.0625 51.3857 13.0625 50.6953V47.0234H49.9375V50.6953C49.9375 51.3857 50.4971 51.9453 51.1875 51.9453C51.8779 51.9453 52.4375 51.3857 52.4375 50.6953V45.7734C52.4375 45.0831 51.8779 44.5234 51.1875 44.5234H11.8125C11.1221 44.5234 10.5625 45.0831 10.5625 45.7734V50.6953Z" fill="url(#paint2_linear_7812_1089)"/>
+                                    <mask id="mask1_7812_1089" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="63" height="63">
+                                        <path d="M0 -7.62939e-06H63V63H0V-7.62939e-06Z" fill="white"/>
+                                    </mask>
+                                    <g mask="url(#mask1_7812_1089)">
+                                        <path d="M22.652 40.7972C23.4398 42.4144 25.39 43.0875 27.0075 42.3001L31.4489 40.139L36.0114 42.3128V42.3118C36.5734 42.5799 37.2129 42.6841 37.8581 42.595C39.6388 42.3489 40.8824 40.7052 40.6364 38.9251V38.9231L40.3825 37.1087L43.9176 40.511L44.0143 40.595C44.5127 40.9858 45.2364 40.9439 45.6852 40.4778C46.1639 39.9805 46.1482 39.189 45.651 38.7102L40.3493 33.6067L43.3463 30.4456C43.8174 29.985 44.1562 29.3767 44.278 28.679L44.3024 28.513C44.5124 26.8026 43.3456 25.2092 41.6286 24.9095L41.6276 24.9104L36.7653 24.0481L36.5641 23.68L52.027 8.79325L54.6354 11.4017L51.2624 36.0188L51.2516 36.1468C51.2298 36.7795 51.69 37.3389 52.3307 37.427C52.9716 37.5148 53.5662 37.1 53.7155 36.4847L53.7389 36.3587L57.1393 11.5452L61.8463 6.83818C63.411 5.27341 63.4109 2.72034 61.8463 1.15556C60.2815 -0.409302 57.7286 -0.409161 56.1637 1.15556L51.1774 6.14189L35.3268 21.4026L34.3532 19.6097C34.0595 19.0702 33.6083 18.6054 33.027 18.2952C31.4427 17.4506 29.4738 18.05 28.6286 19.6341L28.6276 19.6351L27.6813 21.4104L11.8415 6.16044C11.8408 6.15975 11.8402 6.15828 11.8395 6.15751L6.83658 1.15458C5.27181 -0.41008 2.71872 -0.410091 1.15396 1.15458C-0.410695 2.71935 -0.410695 5.27244 1.15396 6.8372L5.85904 11.5433L9.26041 36.3577C9.35436 37.0414 9.98481 37.5198 10.6686 37.4261C11.3523 37.3321 11.8305 36.7016 11.737 36.0179L8.36294 11.4017L10.9713 8.79325L26.4586 23.7044L26.3034 23.9964L21.3971 24.9085V24.9104C20.7688 25.0136 20.1621 25.3 19.6696 25.7737C18.3747 27.0194 18.3345 29.0793 19.5797 30.3743L19.5817 30.3753L22.6725 33.5843L17.3473 38.7112L17.2604 38.804C16.8505 39.2873 16.8651 40.0125 17.3141 40.4788C17.763 40.9445 18.4867 40.9869 18.985 40.596L19.0817 40.512L22.5944 37.1292L22.3756 38.805H22.3747C22.2591 39.4585 22.3396 40.1555 22.652 40.7972ZM2.92154 5.06962C2.33328 4.48116 2.33322 3.51059 2.92154 2.92216C3.50997 2.33393 4.48056 2.33393 5.069 2.92216L9.18814 7.0413L7.04068 9.18876L2.92154 5.06962ZM53.8122 7.04228L57.9313 2.92314C58.52 2.33465 59.4903 2.33472 60.0788 2.92314C60.667 3.51161 60.6671 4.48214 60.0788 5.0706L55.9596 9.18974L53.8122 7.04228ZM25.9127 40.052C25.5367 40.2349 25.0834 40.0785 24.9001 39.7024C24.8429 39.5849 24.8187 39.4613 24.8239 39.3401L24.8385 39.219L24.8542 39.1302L25.571 33.6643C25.6204 33.2873 25.495 32.9079 25.2311 32.6341L21.3815 28.6429L21.3825 28.6419C21.0939 28.3418 21.1032 27.8639 21.403 27.5755C21.4914 27.4904 21.5935 27.4321 21.7018 27.3987L21.8122 27.3733L21.8542 27.3665L27.3532 26.344L27.4909 26.3108C27.8053 26.2145 28.0717 25.997 28.2282 25.7034L30.8336 20.8108L30.8737 20.7454C31.0858 20.4292 31.5068 20.3185 31.8502 20.5013L31.946 20.5618C32.0354 20.6281 32.1059 20.7113 32.1569 20.805L34.8571 25.7708L34.9313 25.8909C35.1201 26.1604 35.4092 26.3465 35.737 26.4046L41.196 27.3714L41.1989 27.3724C41.5851 27.4398 41.8524 27.789 41.8249 28.1722L41.8151 28.2493C41.7854 28.419 41.7029 28.5636 41.5866 28.6722C41.5681 28.6894 41.5503 28.7075 41.5329 28.7259L37.7233 32.7435C37.4618 33.0195 37.3406 33.4001 37.3932 33.7767L38.1598 39.2679C38.2166 39.6804 37.9287 40.0613 37.5163 40.1185C37.3557 40.1406 37.2089 40.1138 37.0876 40.056H37.0866L31.9801 37.6224C31.6367 37.4588 31.2372 37.4608 30.8952 37.6272L25.9137 40.052H25.9127Z" fill="url(#paint3_linear_7812_1089)"/>
+                                        <path d="M31.5 53.1758L31.6279 53.1689C32.2581 53.1048 32.75 52.5729 32.75 51.9258C32.75 51.2787 32.2581 50.7468 31.6279 50.6826L31.5 50.6758H31.498C30.8077 50.6758 30.248 51.2354 30.248 51.9258C30.248 52.6161 30.8077 53.1758 31.498 53.1758H31.5Z" fill="url(#paint4_linear_7812_1089)"/>
+                                    </g>
+                                    <defs>
+                                        <linearGradient id="paint0_linear_7812_1089" x1="12.6097" y1="51.3374" x2="28.7001" y2="79.7799" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint1_linear_7812_1089" x1="15.2645" y1="47.1218" x2="28.4784" y2="71.1866" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint2_linear_7812_1089" x1="18.9517" y1="40.2631" x2="37.4848" y2="62.0248" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint3_linear_7812_1089" x1="12.6098" y1="-24.4996" x2="73.2399" y2="-5.84856" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint4_linear_7812_1089" x1="30.7493" y1="49.2407" x2="33.2738" y2="49.7665" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="flex-1" >&nbsp;</div>
+                            <p class="text-xs font-semibold text-blue-600 uppercase mb-2 group-hover:text-white">Step 3</p>
+                            <h3 class="font-semibold text-lg text-gray-900 group-hover:text-white">Promote Your Event</h3>
+                            <p class="hidden group-hover:block text-sm text-gray-500 mt-2 group-hover:text-white">
+                                Share your event easily with built-in tools for social media, email, and website embeds.
+                            </p>
+                        </div>
+            
+                        <!-- Step 4 (geser ke bawah juga) -->
+                        <div class="group h-[330px] hover:block relative flex flex-col bg-[#F1F6FC] p-6 z-1 rounded-xl border border-white hover:border-blue-500 transition-all cursor-pointer md:translate-y-8">
+                            <span class="absolute top-0 start-0 h-full w-full hidden btn-custom-gradient rounded-xl -z-1 group-hover:block"></span>
+                            <div class="text-blue-600 mb-4">
+                                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13.3327 62.6668H39.9994C40.3528 62.6661 40.6917 62.5257 40.942 62.2762L56.942 46.2762C57.1014 46.107 57.2129 45.8986 57.2652 45.6722C57.2802 45.6173 57.2913 45.5614 57.2985 45.505C57.3138 45.4486 57.3252 45.3914 57.3327 45.3335V8.00016C57.3306 6.2327 56.6275 4.53824 55.3777 3.28846C54.1279 2.03867 52.4335 1.33561 50.666 1.3335H13.3327C11.5652 1.33561 9.87076 2.03867 8.62098 3.28846C7.37119 4.53824 6.66813 6.2327 6.66602 8.00016V56.0002C6.66813 57.7676 7.37119 59.4621 8.62098 60.7119C9.87076 61.9617 11.5652 62.6647 13.3327 62.6668ZM41.3327 58.1148V50.6668C41.3339 49.6063 41.7557 48.5896 42.5056 47.8397C43.2555 47.0898 44.2722 46.668 45.3327 46.6668H52.7807L41.3327 58.1148ZM9.33268 8.00016C9.33388 6.93967 9.75569 5.92295 10.5056 5.17306C11.2555 4.42318 12.2722 4.00136 13.3327 4.00016H50.666C51.7265 4.00136 52.7432 4.42318 53.4931 5.17306C54.243 5.92295 54.6648 6.93967 54.666 8.00016V44.0002H45.3327C43.5652 44.0023 41.8708 44.7053 40.621 45.9551C39.3712 47.2049 38.6681 48.8994 38.666 50.6668V60.0002H13.3327C12.2722 59.999 11.2555 59.5772 10.5056 58.8273C9.75569 58.0774 9.33388 57.0607 9.33268 56.0002V8.00016Z" fill="url(#paint0_linear_7812_1135)"/>
+                                    <path d="M19.9993 33.3335H43.9994C44.353 33.3335 44.6921 33.193 44.9422 32.943C45.1922 32.6929 45.3327 32.3538 45.3327 32.0002V18.6668C45.3327 18.3132 45.1922 17.9741 44.9422 17.724C44.6921 17.474 44.353 17.3335 43.9994 17.3335H37.3327V10.6668C37.3327 10.3132 37.1922 9.97407 36.9422 9.72402C36.6921 9.47397 36.353 9.3335 35.9994 9.3335H27.9993C27.6457 9.3335 27.3066 9.47397 27.0565 9.72402C26.8065 9.97407 26.666 10.3132 26.666 10.6668V17.3335H19.9993C19.6457 17.3335 19.3066 17.474 19.0565 17.724C18.8065 17.9741 18.666 18.3132 18.666 18.6668V32.0002C18.666 32.3538 18.8065 32.6929 19.0565 32.943C19.3066 33.193 19.6457 33.3335 19.9993 33.3335ZM42.666 20.0002V30.6668H37.3327V20.0002H42.666ZM29.3327 12.0002H34.666V30.6668H29.3327V12.0002ZM21.3327 20.0002H26.666V30.6668H21.3327V20.0002Z" fill="url(#paint1_linear_7812_1135)"/>
+                                    <path d="M18.6673 41.3332H45.334C45.6876 41.3332 46.0267 41.1927 46.2768 40.9426C46.5268 40.6926 46.6673 40.3535 46.6673 39.9998C46.6673 39.6462 46.5268 39.3071 46.2768 39.057C46.0267 38.807 45.6876 38.6665 45.334 38.6665H18.6673C18.3137 38.6665 17.9746 38.807 17.7245 39.057C17.4745 39.3071 17.334 39.6462 17.334 39.9998C17.334 40.3535 17.4745 40.6926 17.7245 40.9426C17.9746 41.1927 18.3137 41.3332 18.6673 41.3332Z" fill="url(#paint2_linear_7812_1135)"/>
+                                    <path d="M18.6673 49.3332H34.6673C35.0209 49.3332 35.3601 49.1927 35.6101 48.9426C35.8602 48.6926 36.0007 48.3535 36.0007 47.9998C36.0007 47.6462 35.8602 47.3071 35.6101 47.057C35.3601 46.807 35.0209 46.6665 34.6673 46.6665H18.6673C18.3137 46.6665 17.9746 46.807 17.7245 47.057C17.4745 47.3071 17.334 47.6462 17.334 47.9998C17.334 48.3535 17.4745 48.6926 17.7245 48.9426C17.9746 49.1927 18.3137 49.3332 18.6673 49.3332Z" fill="url(#paint3_linear_7812_1135)"/>
+                                    <defs>
+                                        <linearGradient id="paint0_linear_7812_1135" x1="16.8166" y1="97.8733" x2="68.6269" y2="88.966" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint1_linear_7812_1135" x1="24.0084" y1="47.1099" x2="50.658" y2="40.9475" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint2_linear_7812_1135" x1="23.2106" y1="42.8639" x2="28.1591" y2="31.5356" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                        <linearGradient id="paint3_linear_7812_1135" x1="21.0737" y1="50.8639" x2="27.3678" y2="41.6945" gradientUnits="userSpaceOnUse">
+                                            <stop stop-color="#3097FF"/>
+                                            <stop offset="0.272078" stop-color="#0065CC"/>
+                                            <stop offset="1" stop-color="#5D00F3"/>
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="flex-1" >&nbsp;</div>
+                            <p class="text-xs font-semibold text-blue-600 uppercase mb-2 group-hover:text-white">Step 4</p>
+                            <h3 class="font-semibold text-lg text-gray-900 group-hover:text-white">Showtime Simplified</h3>
+                            <p class="hidden group-hover:block text-sm text-gray-500 mt-2 group-hover:text-white">
+                                Manage check-ins, scan QR codes, and track attendance seamlessly on event day.
+                            </p>
+                        </div>
+            
+                        <!-- Step 5-12 (duplicate Step 5 as template, update step number and title) -->
+                        
+                        
+                        
+                    </div>
+                    
+                    <div class="px-0">
+                        <img src="./assets/images/text.svg" class="w-full relative -top-8 sm:-top-13 -z-1 start-0 h-auto" alt="">
+                      </div>
+                </div>
+            </section>
+
+            <!-- Testimonials Start -->
+            <section class="bg-white px-6 lg:px-0 py-10 sm:py-20">
+              <div class="md:w-[90%] lg:w-[80%] mx-auto 2xl:max-w-[1280px]">
+                  <div class="flex flex-col lg:flex-row gap-8">
+                      <div class="flex-1 flex flex-col relative">
+                          <p class="text-xs sm:text-sm md:text-base text-[#0065CC] uppercase font-bold tracking-[5px] mb-3 sm:mb-5">The BookTix Difference, In Their Words</p>
+                          <div class="flex-1">&nbsp;</div>
+                          <div class="flex-1 relative lg:absolute text-lg font-semibold transform lg:-translate-y-1/2 lg:top-1/2 w-full lg:w-[531px] xl:w-[731px] -mt-[18px] bg-white p-6 pe-15 pl-0 rounded-2xl">
+                              <div class="flex items-center gap-2 mb-4">
+                                  <div class="flex text-[#6158DB] testi-stars">
+                                      <!-- bintang akan diisi JS -->
+                                  </div>
+                                  <span class="text-[#6158DB] font-medium testi-label italic">Dance Studio</span>
+                              </div>
+                              <p class="text-2xl sm:text-4xl lg:text-3xl xl:text-5xl font-semibold text-gray-900 mb-3 sm:mb-5">
+                              Feature rich and <span class="text-[#6158DB]">easy to use</span>. 
+                              They are super responsive whenever I have a question or request and are always happy to help.
+                          </p>
+                              <div class="flex items-center mt-6">
+                                  <img src="./assets/image/bg-testimoni.png" alt="Avatar" class="w-12 h-12 sm:w-16 sm:h-16 border border-primary-600 rounded-full testi-avatar">
+                                  <div class="ml-3">
+                                      <div class="flex gap-1 items-center">
+                                          <p class="font-semibold testi-name">Chris Satola</p>
+                                          <p class="testi-role">Events manager</p>
+                                      </div>
+                                      <p class="text-xs sm:text-sm text-gray-500 testi-org">Garfield Heights Center For The Performing Arts / OH</p>
+                                  </div>
+                              </div>
+                          </div>
+                          <div class="flex items-center justify-between mt-8">
+                              <div class="hidden lg:flex flex-1 items-center">
+                                  <span id="current-slide" class="text-5xl font-bold text-primary-600 inline-block mr-3 text-gradient">01</span>
+                                  <span class="text-5xl text-gray-400 opacity-20 font-semibold"> / <span id="total-slide">10</span></span>
+                              </div>
+                              <div class="flex-1 flex gap-3 justify-between lg:justify-end w-full">
+                                  <button id="prev-btn" class="h-12 w-12 sm:w-16 sm:h-16 flex items-center justify-center rounded-full text-gray-500">
+                                      <svg id="prev-svg" width="66" height="66" viewBox="0 0 66 66" fill="none" xmlns="http://www.w3.org/2000/svg" class="rotate-180">
+                                          <rect x="1" y="1" width="64" height="64" rx="32" fill="white" stroke="#D1D5DB" stroke-width="2"/>
+                                          <path fill-rule="evenodd" clip-rule="evenodd" d="M41.5635 33.1872C41.5635 33.7198 41.1317 34.1517 40.599 34.1517L23.2379 34.1517C22.7053 34.1517 22.2734 33.7198 22.2734 33.1872C22.2734 32.6545 22.7053 32.2227 23.2379 32.2227L40.599 32.2227C41.1317 32.2227 41.5635 32.6545 41.5635 33.1872Z" fill="#D1D5DB" stroke="#D1D5DB" stroke-width="0.99"/>
+                                          <path fill-rule="evenodd" clip-rule="evenodd" d="M37.086 36.4773C38.8458 34.6376 38.8458 31.7387 37.086 29.899L34.4636 27.1573C34.0954 26.7724 34.1089 26.1618 34.4939 25.7936C34.8788 25.4254 35.4893 25.439 35.8575 25.8239L39.1319 29.2471C41.2404 31.4515 41.2404 34.9249 39.1319 37.1292L35.8575 40.5524C35.4893 40.9373 34.8788 40.9509 34.4939 40.5827C34.1089 40.2145 34.0954 39.6039 34.4636 39.219L37.086 36.4773Z" fill="#D1D5DB" stroke="#D1D5DB" stroke-width="1.87975"/>
+                                      </svg>
+                                  </button>
+                                  <div class="flex-1 flex gap-2 justify-center items-center lg:hidden" id="testi-dots">
+                                      
+                                  </div>
+                                  <button id="next-btn" class="h-12 w-12 sm:w-16 sm:h-16 flex items-center justify-center rounded-full  text-white hover:bg-blue-700">
+                                      <svg id="next-svg" width="66" height="66" viewBox="0 0 66 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <rect x="1" y="1" width="64" height="64" rx="32" fill="white" stroke="#0065CC" stroke-width="2"/>
+                                          <path fill-rule="evenodd" clip-rule="evenodd" d="M41.5635 33.1872C41.5635 33.7198 41.1317 34.1517 40.599 34.1517L23.2379 34.1517C22.7053 34.1517 22.2734 33.7198 22.2734 33.1872C22.2734 32.6545 22.7053 32.2227 23.2379 32.2227L40.599 32.2227C41.1317 32.2227 41.5635 32.6545 41.5635 33.1872Z" fill="#0065CC" stroke="#0065CC" stroke-width="0.99"/>
+                                          <path fill-rule="evenodd" clip-rule="evenodd" d="M37.086 36.4773C38.8458 34.6376 38.8458 31.7387 37.086 29.899L34.4636 27.1573C34.0954 26.7724 34.1089 26.1618 34.4939 25.7936C34.8788 25.4254 35.4893 25.439 35.8575 25.8239L39.1319 29.2471C41.2404 31.4515 41.2404 34.9249 39.1319 37.1292L35.8575 40.5524C35.4893 40.9373 34.8788 40.9509 34.4939 40.5827C34.1089 40.2145 34.0954 39.6039 34.4636 39.219L37.086 36.4773Z" fill="#0065CC" stroke="#0065CC" stroke-width="1.87975"/>
+                                      </svg>
+                                  </button>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="flex-1 hidden lg:block">
+                          <img src="./assets/image/bg-testimoni.png" alt="Testimonial" class="w-full h-auto rounded-2xl object-cover">
+                      </div>
+                  </div>
+              </div>
+            </section>
+            <!-- Testimonials End -->
+    
+            <section class="bg-white py-20">
+              <div class="max-w-6xl mx-auto px-6">
+                <!-- Header -->
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-12 text-center md:text-left">
+                  <div>
+                    <p class="text-xs sm:text-sm md:text-base text-[#0065CC] uppercase font-bold tracking-[5px] mb-3 sm:mb-5">Comparison</p>
+                    <h2 class="text-2xl sm:text-4xl md:text-4xl lg:text-5xl font-semibold text-gray-900 mb-3 sm:mb-5">
+                      BookTix VS Competitors
+                    </h2>
+                    <p class="text-sm sm:text-md lg:text-lg font-medium text-[#6E7B90] max-w-xl">
+                      Discover why BookTix is the best choice.
+                    </p>
+                  </div>
+                  <div class="mt-6 md:mt-0">
+                    <a href="#"
+                      class="inline-block px-6 py-3 rounded-full btn-custom-gradient text-white font-medium shadow hover:opacity-90 transition">
+                      Get In Touch
+                    </a>
+                  </div>
+                </div>
+            
+                <!-- Table -->
+                <div class="overflow-x-auto">
+                  <div class="border border-solid border-purple-200 rounded-2xl  px-12 py-10 shadow-sm overflow-auto lg:overflow-hidden">
+                    <table class="min-w-[600px] w-full border-collapse text-left">
+                      <thead>
+                        <tr>
+                          <th class="py-8 px-6 text-gray-700 font-semibold text-xl ps-0">Pricing Model</th>
+                          <th class="py-8 px-6 text-center bg-purple-50 text-blue-700 font-bold text-lg">
+                            <div class="flex items-center justify-center">
+                              <svg width="138" height="30" viewBox="0 0 138 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6.74398 25.6578H11.9319C12.8342 25.6578 13.5673 25.2631 14.1312 24.53C14.6951 23.7969 14.9771 22.7819 14.9771 21.4849C14.9771 20.1879 14.6951 19.2293 14.1876 18.5526C13.6237 17.8759 12.947 17.5375 12.1011 17.5375H6.74398V25.6578ZM6.74398 13.3646H11.0297C11.7064 13.3646 12.2139 12.9699 12.665 12.2368C13.1162 11.5037 13.2853 10.6014 13.2853 9.5864C13.2853 8.57137 13.0598 7.66911 12.665 6.99242C12.2703 6.31573 11.7064 5.97738 11.0297 5.97738H6.74398V13.3646ZM10.9169 1.86084C13.3417 1.86084 15.4282 2.48114 17.2327 3.77813C19.0372 5.07513 19.8831 6.87964 19.8831 9.30445C19.8831 10.4323 19.6011 11.4473 19.0936 12.3496C18.5861 13.1954 17.853 13.9849 16.8944 14.6616H16.3304C17.853 14.8872 19.2064 15.5638 20.3906 16.6353C21.5748 17.7067 22.1387 19.2857 22.1387 21.3157C22.1387 23.9097 21.1801 25.9962 19.3192 27.5187C17.4583 29.0413 14.6951 29.7744 11.0861 29.7744H0.0898438V1.86084H10.9169Z" fill="#0065CC"/>
+                                <path d="M33.53 12.1803C32.3458 12.1803 31.3871 12.8006 30.7104 14.0975C30.0337 15.3945 29.6954 17.0299 29.6954 19.06C29.6954 23.5148 30.9924 25.7705 33.53 25.7705C36.0676 25.7705 37.3646 23.5148 37.3646 19.06C37.3646 14.4923 36.0676 12.1803 33.53 12.1803ZM33.53 29.9998C30.2029 29.9998 27.6089 29.0412 25.8044 27.1239C23.9999 25.2066 23.0977 22.4998 23.0977 19.06C23.0977 17.5374 23.3796 16.0712 23.8871 14.7178C24.3946 13.3645 25.1277 12.1803 26.03 11.1652C26.9322 10.1502 28.0037 9.4171 29.3007 8.85319C30.5977 8.28928 32.0074 8.00732 33.5864 8.00732C35.1089 8.00732 36.5187 8.28928 37.8157 8.85319C39.1127 9.4171 40.2405 10.1502 41.1428 11.1652C42.045 12.1803 42.7781 13.3081 43.2856 14.7178C43.7931 16.0712 44.0751 17.5374 44.0751 19.1163C44.0751 22.4434 43.1728 25.0938 41.3683 27.1239C39.451 29.0412 36.8571 29.9998 33.53 29.9998Z" fill="#0065CC"/>
+                                <path d="M55.5788 12.1803C54.3946 12.1803 53.436 12.8006 52.7593 14.0975C52.0826 15.3945 51.7442 17.0299 51.7442 19.06C51.7442 23.5148 53.0412 25.7705 55.5788 25.7705C58.1164 25.7705 59.4134 23.5148 59.4134 19.06C59.4134 14.4923 58.1164 12.1803 55.5788 12.1803ZM55.5788 29.9998C52.2517 29.9998 49.6578 29.0412 47.8533 27.1239C46.0487 25.2066 45.1465 22.4998 45.1465 19.06C45.1465 17.5374 45.372 16.0712 45.936 14.7178C46.4435 13.3645 47.1766 12.1803 48.0788 11.1652C48.9811 10.1502 50.0525 9.4171 51.3495 8.85319C52.6465 8.28928 54.0563 8.00732 55.6352 8.00732C57.1578 8.00732 58.5675 8.28928 59.8645 8.85319C61.1615 9.4171 62.2893 10.1502 63.1916 11.1652C64.0939 12.1803 64.8269 13.3081 65.3345 14.7178C65.842 16.0712 66.1239 17.5374 66.1239 19.1163C66.1239 22.4434 65.2217 25.0938 63.4172 27.1239C61.4999 29.0412 58.9059 29.9998 55.5788 29.9998Z" fill="#0065CC"/>
+                                <path d="M75.372 21.1466L74.1878 22.4436V29.7744H67.6465V3.66541L74.3006 0V13.8722L78.4736 9.19173H86.1991L79.9397 16.4662L87.1014 29.7744H80.1089L75.372 21.1466Z" fill="#0065CC"/>
+                                <path d="M98.9431 29.7744H91.7815V5.97738H83.8867V1.86084H106.725V5.97738H98.9431V29.7744Z" fill="#0065CC"/>
+                                <path d="M108.643 8.23313H115.241V29.7745H108.643V8.23313ZM111.97 6.03388C110.899 6.03388 109.996 5.75192 109.32 5.2444C108.643 4.68049 108.305 4.06019 108.305 3.27072C108.305 2.48125 108.587 1.80456 109.207 1.24065C109.827 0.676736 110.73 0.451172 111.914 0.451172C112.929 0.451172 113.775 0.733127 114.451 1.24065C115.128 1.80456 115.466 2.42486 115.466 3.27072C115.466 4.06019 115.128 4.68049 114.395 5.2444C113.718 5.75192 112.929 6.03388 111.97 6.03388Z" fill="#0065CC"/>
+                                <path d="M131.199 19.0036L137.797 29.7743H130.748L127.703 24.8119L124.714 29.7743H117.666L124.263 19.0036L117.553 8.23291H124.714L127.703 13.2517L130.748 8.23291H137.91L131.199 19.0036Z" fill="#0065CC"/>
+                              </svg>
+                            </div>
+                          </th>
+                          <th class="py-8 px-6 text-xl text-center text-gray-800 font-semibold">Competitors</th>
+                        </tr>
+                      </thead>
+                      <tbody class="text-gray-700 text-base">
+                        <tr class="border-t border-purple-100">
+                          <td class="py-4 px-6 ps-0">Real Support</td>
+                          <td class="py-4 px-6 text-center bg-purple-50 text-blue-700 font-medium">Yes</td>
+                          <td class="py-4 px-6 text-center text-orange-500 font-medium">No</td>
+                        </tr>
+                        <tr class="border-t border-purple-100">
+                          <td class="py-4 px-6 ps-0">Reserved Seating</td>
+                          <td class="py-4 px-6 text-center bg-purple-50">
+                            <div class="flex justify-center items-center">
+                              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9.99997 15.586L6.70697 12.293L5.29297 13.707L9.99997 18.414L19.707 8.70697L18.293 7.29297L9.99997 15.586Z" fill="#23539C"/>
+                              </svg>
+                            </div>
+                          </td>
+                          <td class="py-4 px-6 text-center">
+                            <div class="flex justify-center items-center">
+                              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9.99997 15.586L6.70697 12.293L5.29297 13.707L9.99997 18.414L19.707 8.70697L18.293 7.29297L9.99997 15.586Z" fill="#23539C"/>
+                              </svg>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr class="border-t border-purple-100">
+                          <td class="py-4 px-6 ps-0">Flexible Options</td>
+                          <td class="py-4 px-6 text-center bg-purple-50">
+                            <div class="flex justify-center items-center">
+                              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9.99997 15.586L6.70697 12.293L5.29297 13.707L9.99997 18.414L19.707 8.70697L18.293 7.29297L9.99997 15.586Z" fill="#23539C"/>
+                              </svg>
+                            </div>
+                          </td>
+                          <td class="py-4 px-6 text-center">
+                            <div class="flex justify-center items-center">
+                              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9.99997 15.586L6.70697 12.293L5.29297 13.707L9.99997 18.414L19.707 8.70697L18.293 7.29297L9.99997 15.586Z" fill="#23539C"/>
+                              </svg>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr class="border-t border-purple-100">
+                          <td class="py-4 px-6 ps-0">Data Ownership</td>
+                          <td class="py-4 px-6 text-center bg-purple-50">
+                            <div class="flex justify-center items-center">
+                              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9.99997 15.586L6.70697 12.293L5.29297 13.707L9.99997 18.414L19.707 8.70697L18.293 7.29297L9.99997 15.586Z" fill="#23539C"/>
+                              </svg>
+                            </div>
+                          </td>
+                          <td class="py-4 px-6 text-center text-orange-500">
+                            <div class="flex justify-center items-center">
+                              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16.192 6.34424L11.949 10.5862L7.70697 6.34424L6.29297 7.75824L10.535 12.0002L6.29297 16.2422L7.70697 17.6562L11.949 13.4142L16.192 17.6562L17.606 16.2422L13.364 12.0002L17.606 7.75824L16.192 6.34424Z" fill="#EC7F51"/>
+                              </svg>
+                            </div>
+                          </td>
+                        </tr>
+                        <tr class="border-t border-purple-100">
+                          <td class="py-4 px-6 ps-0">Limited Access</td>
+                          <td class="py-4 px-6 text-center bg-purple-50">
+                            <div class="flex justify-center items-center">
+                              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9.99997 15.586L6.70697 12.293L5.29297 13.707L9.99997 18.414L19.707 8.70697L18.293 7.29297L9.99997 15.586Z" fill="#23539C"/>
+                              </svg>
+                            </div>
+                          </td>
+                          <td class="py-4 px-6 text-center text-orange-500">
+                            <div class="flex justify-center items-center">
+                              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16.192 6.34424L11.949 10.5862L7.70697 6.34424L6.29297 7.75824L10.535 12.0002L6.29297 16.2422L7.70697 17.6562L11.949 13.4142L16.192 17.6562L17.606 16.2422L13.364 12.0002L17.606 7.75824L16.192 6.34424Z" fill="#EC7F51"/>
+                              </svg>
+                            </div>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </section>
+    
+            <!-- Organizations Start -->
+            <section class="pb-30 pt-20 bg-white">
+                <div class="md:w-[90%] lg:w-[80%] mx-auto 2xl:max-w-[1280px]">
+                  <h3 class="text-xs text-center sm:text-sm md:text-base text-[#0065CC] uppercase font-bold tracking-[5px] mb-3 sm:mb-5">Trusted by top organizations around the globe</h3>
+                  <div class="mt-13">
+                    <div class="swiper client-marquee">
+                      <div class="swiper-wrapper flex items-center">
+                        <div class="swiper-slide flex justify-center items-center">
+                          <img src="./assets/image/client-1.png" alt="Client 1" class="h-12 grayscale" />
+                        </div>
+                        <div class="swiper-slide flex justify-center items-center">
+                          <img src="./assets/image/client-2.png" alt="Client 2" class="h-12 grayscale" />
+                        </div>
+                        <div class="swiper-slide flex justify-center items-center">
+                          <img src="./assets/image/client-3.png" alt="Client 3" class="h-12 grayscale" />
+                        </div>
+                        <div class="swiper-slide flex justify-center items-center">
+                          <img src="./assets/image/client-4.png" alt="Client 4" class="h-12 grayscale" />
+                        </div>
+                        <div class="swiper-slide flex justify-center items-center">
+                          <img src="./assets/image/client-5.png" alt="Client 5" class="h-12 grayscale" />
+                        </div>
+                        <div class="swiper-slide flex justify-center items-center">
+                          <img src="./assets/image/client-6.png" alt="Client 6" class="h-12 grayscale" />
+                        </div>
+                        <div class="swiper-slide flex justify-center items-center">
+                          <img src="./assets/image/client-1.png" alt="Client 1" class="h-12 grayscale" />
+                        </div>
+                        <div class="swiper-slide flex justify-center items-center">
+                          <img src="./assets/image/client-2.png" alt="Client 2" class="h-12 grayscale" />
+                        </div>
+                        <div class="swiper-slide flex justify-center items-center">
+                          <img src="./assets/image/client-3.png" alt="Client 3" class="h-12 grayscale" />
+                        </div>
+                        <div class="swiper-slide flex justify-center items-center">
+                          <img src="./assets/image/client-4.png" alt="Client 4" class="h-12 grayscale" />
+                        </div>
+                        <div class="swiper-slide flex justify-center items-center">
+                          <img src="./assets/image/client-5.png" alt="Client 5" class="h-12 grayscale" />
+                        </div>
+                        <div class="swiper-slide flex justify-center items-center">
+                          <img src="./assets/image/client-6.png" alt="Client 6" class="h-12 grayscale" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+            </section>
+            <!-- Organizations End -->
+
+            <!-- Contact Start -->
+            <section class="relative px-6 lg:px-0 text-white" style="background-image: url('./assets/images/bg-start-today.svg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                <div class="md:w-[90%] lg:w-[80%] mx-auto 2xl:max-w-[1280px] py-16 grid lg:grid-cols-2 gap-17 items-center">
+            
+                    <!-- Text -->
+                    <div class="lg:col-span-1">
+                        <h2 class="text-2xl sm:text-4xl md:text-4xl lg:text-5xl font-semibold text-white mb-3 sm:mb-5">
+                          Ready to Transform Your Ticketing?
+                        </h2>
+                        <p class="text-sm sm:text-md lg:text-lg font-medium text-[#6E7B90] mb-2 lg:mb-10 max-w-3xl mx-auto">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.
+                        </p>
+                        <button class="bg-white w-full mt-[15px] lg:w-auto text-blue-600 px-8 py-4 cursor-pointer mt-6 rounded-full font-medium hover:bg-blue-100 transition">
+                            Book A Demo
+                        </button>
+                    </div>
+            
+                    <!-- Illustration -->
+                    <div class="hidden lg:flex lg:col-span-1 justify-center">
+                        <div class="bg-white/10 rounded-xl w-full lg:w-full h-[300px] lg:h-[380px] flex items-center justify-center text-gray-400">
+                            ILLUSTRATION
+                        </div>
+                    </div>
+        
+                </div>
+            </section>
+            <!-- Contact End -->
+        </main>
+        <!-- Main End -->
+
+    <!-- Footer Start -->
+    <footer class="bg-[#E9F4FF] pt-20 sm:pt-[127px] text-gray-700 px-8 md:px-20 relative py-12">
+      <div class="max-w-7xl mx-auto">
+          <!-- Header & Buttons -->
+          <div class="flex flex-col pb-8 border-b border-b-[#0D2346]/15 md:flex-row md:justify-between md:items-center mb-5">
+              <h2 data-aos="fade-right" data-aos-duration="1000" class="text-2xl text-center sm:text-4xl md:text-4xl lg:text-5xl font-semibold text-black mb-3 sm:mb-5">How Can We Help?</h2>
+              <div class="flex gap-2.5 flex-col lg:flex-row">
+                  <a data-aos="fade-left" data-aos-duration="1300" href="contact.html" class="text-md lg:text-lg px-9 py-4 w-full lg:w-auto cursor-pointer btn-custom-gradient text-white rounded-full font-semibold transition-all duration-200 text-center">Contact Us</a>
+                  <button data-aos="fade-left" data-aos-duration="1800" class="text-md lg:text-lg px-9 py-3 w-full lg:w-auto cursor-pointer bg-transparent border-[#0065CC] border-[2px] text-black rounded-full hover:bg-white hover:text-[#0065CC] font-semibold transition-all duration-200">Call Us</button>
+              </div>
+          </div>
+  
+          <div class="flex w-full flex-col lg:flex-row justify-between">
+              <div class=" grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 mb-8">
+                  <div>
+                      <h3 data-aos="fade-right" data-aos-duration="1000" class="font-medium text-sm mb-2">Quick Links</h3>
+                      <ul class="space-y-2 text-sm">
+                          <li data-aos="fade-right" data-aos-duration="1100"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span> About</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1200"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Why BookTix</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1300"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Pricing</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1400"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Resources</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1500"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Contact</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1600"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Get Help</a></li>
+                      </ul>
+                  </div>
+      
+                  <div>
+                      <h3 data-aos="fade-right" data-aos-duration="1000"  class="font-medium text-sm mb-2">Solutions</h3>
+                      <ul class="space-y-2 text-sm">
+                          <li data-aos="fade-right" data-aos-duration="1100"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>School Theatres</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1200"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>School Athletics</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1300"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Dance Studios</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1400"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Community Theatre</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1500"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>And More</a></li>
+                      </ul>
+                  </div>
+      
+                  <div>
+                      <h3 data-aos="fade-right" data-aos-duration="1000" class="font-medium text-sm mb-2">Comparisons</h3>
+                      <ul class="space-y-2 text-sm">
+                          <li data-aos="fade-right" data-aos-duration="1100"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>BookTix vs Ludus</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1200"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>BookTix vs Ho,meTOwn</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1300"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>BookTix vs On The Stage</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1400"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>BookTix vs Cur8</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1500"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>BookTix vs TuTuTix</a></li>
+                      </ul>
+                  </div>
+              </div>
+
+              <div class="flex flex-col">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8 mb-8">
+                      <div>
+                          <h3 class="font-medium text-sm mb-7">Social Media</h3>
+                          <div class="flex gap-3 mt-2">
+                              <a data-aos="fade-down" data-aos-duration="1100" href="#" class="rounded-full soc transition-all duration-300 linear group">
+                                  <svg width="40" height="40" class="group-hover:invert" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="40" height="40" rx="20" fill="#0D2346" fill-opacity="0.1" />
+                                    <path
+                                      d="M19.9932 12C22.171 12 22.4379 12.0005 23.2969 12.0205C24.1359 12.0672 24.7224 12.2002 25.2285 12.4004C25.7546 12.6006 26.188 12.8676 26.6475 13.3213C27.087 13.7684 27.3802 14.2025 27.5801 14.7363C27.7799 15.2503 27.9132 15.8385 27.9531 16.6729C27.9997 17.527 28 17.8009 28 19.9766C28 22.1523 27.9931 22.4196 27.9531 23.2871C27.9198 24.1282 27.7867 24.7163 27.5869 25.2236C27.3805 25.7507 27.1075 26.1977 26.6748 26.6514C26.2285 27.0919 25.7887 27.373 25.2559 27.5732C24.7497 27.7735 24.1633 27.9062 23.3242 27.9463C22.4716 27.9997 22.1911 28 20.0195 28C17.8484 28 17.5817 27.993 16.7158 27.9463C15.8767 27.9062 15.2904 27.7735 14.7842 27.5732C14.258 27.3663 13.8051 27.0925 13.3389 26.6787C12.8993 26.2315 12.6198 25.7839 12.4199 25.25C12.2201 24.7494 12.0869 24.162 12.0469 23.3145C12.0002 22.4601 12 22.1791 12 20.0098C12 17.8407 12.0004 17.5737 12.0537 16.7061C12.0937 15.8651 12.227 15.2778 12.4268 14.7705C12.6332 14.2432 12.9058 13.8022 13.332 13.335C13.7783 12.9011 14.2318 12.6211 14.7646 12.4209C15.2642 12.2207 15.8504 12.0869 16.6963 12.0469C17.5487 12.0002 17.822 12 19.9932 12ZM19.9922 13.4414C17.8609 13.4414 17.6074 13.4484 16.7617 13.4951C15.9827 13.5285 15.5628 13.6549 15.2764 13.7617C14.8967 13.9086 14.6297 14.082 14.3633 14.3623C14.0769 14.6427 13.8969 14.9104 13.7637 15.2842C13.6505 15.5712 13.5243 15.9919 13.4844 16.7725C13.4378 17.62 13.4375 17.8739 13.4375 20.0098C13.4375 22.1456 13.4446 22.3994 13.4912 23.2471C13.5245 24.0277 13.6503 24.4483 13.7568 24.7354C13.9034 25.1158 14.0767 25.3834 14.3564 25.6504C14.6362 25.9374 14.9034 26.1175 15.2764 26.251C15.5628 26.3644 15.9828 26.4912 16.7617 26.5312C17.6074 26.578 17.8609 26.5781 19.9922 26.5781C22.1236 26.5781 22.3767 26.5711 23.2227 26.5244C24.0018 26.491 24.4216 26.3646 24.708 26.2578C25.0877 26.111 25.3546 25.9366 25.6211 25.6562C25.9073 25.3761 26.0866 25.109 26.2197 24.7354C26.333 24.4483 26.46 24.028 26.5 23.2471C26.5466 22.3994 26.5469 22.1456 26.5469 20.0098C26.5469 17.8739 26.5398 17.62 26.4932 16.7725C26.4599 15.9918 26.3331 15.5712 26.2266 15.2842C26.08 14.9037 25.9067 14.6361 25.627 14.3691C25.3473 14.0823 25.0809 13.902 24.708 13.7686C24.4216 13.6551 24.002 13.5283 23.2227 13.4883C22.3767 13.4416 22.1236 13.4414 19.9922 13.4414ZM19.9941 15.8984C22.2587 15.8986 24.0965 17.7405 24.0967 20.0098C24.0967 22.2792 22.2588 24.1219 19.9941 24.1221C17.7294 24.1221 15.8906 22.2793 15.8906 20.0098C15.8908 17.7404 17.7294 15.8984 19.9941 15.8984ZM19.9922 17.3398C18.527 17.3401 17.3283 18.5415 17.3281 20.0098C17.3281 21.4781 18.5269 22.6795 19.9922 22.6797C21.4576 22.6797 22.6572 21.4783 22.6572 20.0098C22.6571 18.5414 21.4576 17.3398 19.9922 17.3398ZM24.291 14.7441C24.8238 14.7441 25.2567 15.1779 25.2568 15.7051L25.2236 15.7383C25.2236 16.2723 24.7908 16.6933 24.2646 16.6934C23.7319 16.6934 23.3322 16.2662 23.332 15.7324C23.332 15.1985 23.7582 14.7443 24.291 14.7441Z"
+                                      fill="#0D2346" />
+                                  </svg>
+                              </a>
+      
+                              <a data-aos="fade-down" data-aos-duration="1300" href="#" class="rounded-full soc transition-all duration-300 linear group">
+                                  <svg width="40" height="40" class="group-hover:invert" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="40" height="40" rx="20" fill="#0D2346" fill-opacity="0.1" />
+                                    <path
+                                      d="M24.001 12V15.2002H21.9434C21.8026 15.1829 21.6618 15.233 21.5615 15.3369C21.4612 15.4409 21.4129 15.5873 21.4297 15.7334V17.334H24.001L23.4863 20.5342H21.4297V28H18.3438V20.5342H16.8008V17.334H18.3438V15.2002C18.3438 14.8055 18.2768 12 21.6299 12H24.001Z"
+                                      fill="#0D2346" />
+                                  </svg>
+                              </a>
+
+                              <a data-aos="fade-down" data-aos-duration="1500" href="#" class="rounded-full soc transition-all duration-300 linear  group">
+                                  <svg width="40" height="40" class="group-hover:invert" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="40" height="40" rx="20" fill="#0D2346" fill-opacity="0.1" />
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                      d="M18.0469 23.1616V17.4238L23.0156 20.2929L18.0469 23.1616ZM29.1244 15.69C28.9045 14.8673 28.2565 14.2191 27.4336 13.9992C25.9421 13.5996 19.9612 13.5996 19.9612 13.5996C19.9612 13.5996 13.9805 13.5996 12.489 13.9992C11.6661 14.2191 11.0181 14.8673 10.7982 15.69C10.3984 17.1817 10.3984 20.2935 10.3984 20.2935C10.3984 20.2935 10.3984 23.4055 10.7982 24.897C11.0181 25.7197 11.6661 26.368 12.489 26.5878C13.9805 26.9875 19.9612 26.9875 19.9612 26.9875C19.9612 26.9875 25.9421 26.9875 27.4336 26.5878C28.2565 26.368 28.9045 25.7197 29.1244 24.897C29.5241 23.4055 29.5241 20.2935 29.5241 20.2935C29.5241 20.2935 29.5241 17.1817 29.1244 15.69Z"
+                                      fill="#0D2346" />
+                                  </svg>
+                              </a>
+                          </div>
+                      </div>
+      
+                      <div>
+                          <h3 class="font-medium text-sm mb-2">Contact us</h3>
+                          <p class="text-sm opacity-60">(732) 743-5849</p>
+                          <p class="text-sm opacity-60">hello@booktix.com</p>
+                      </div>
+                  </div>
+  
+                  <!-- Newsletter -->
+                  <div class="flex flex-col mt-5">
+                      <h3 data-aos="fade-down" data-aos-duration="1800" class="font-semibold text-2xl">Subscribe to our newsletter</h3>
+                      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-8 gap-4 pt-6">
+                          <div class="flex gap-2 w-full sm:w-auto relative group">
+                              <input type="email" placeholder="Email address" class="lg:min-w-[350px] border-b border-gray-300 px-4 pl-0 py-2 w-full focus:outline-none focus:ring-0 focus:ring-blue-400">
+                              <span class="absolute bottom-0 h-[1px] group-hover:min-w-[350px] w-0 btn-custom-gradient"></span>
+                              <button data-aos="zoom-in-left" data-aos-duration="2000" class="btn-custom-gradient rounded-full font-semibold text-white px-8 py-4 hover:opacity-90">Subscribe</button>
+                          </div>
+                      </div>
+                  </div>
+  
+              </div>
+          </div>
+  
+          <!-- Footer Bottom -->
+          <div class="border-t mt-5 border-gray-200 pt-4 text-sm flex flex-col md:flex-row items-center md:justify-between md:items-center gap-7 lg:gap-2">
+              <p class="opacity-60 hidden lg:block">© 2025 BookTix. All rights reserved.</p>
+              <div class="flex flex-wrap gap-2 items-center">
+                  <p class="flex items-center gap-2">
+                      <span>🇺🇸</span>
+                      <span class="opacity-60">United States</span>
+                  </p> /
+                  <p class="flex items-center gap-2">
+                      <span>🇨🇦</span>
+                      <span class="opacity-60">Canada</span>
+                  </p>
+              </div>
+
+              <div class="block lg:hidden">
+                  <svg width="138" height="30" viewBox="0 0 138 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M6.65413 25.6579H11.8421C12.7444 25.6579 13.4774 25.2632 14.0414 24.5301C14.6053 23.797 14.8872 22.782 14.8872 21.485C14.8872 20.188 14.6053 19.2293 14.0977 18.5526C13.5338 17.8759 12.8571 17.5376 12.0113 17.5376H6.65413V25.6579ZM6.65413 13.3647H10.9398C11.6165 13.3647 12.1241 12.9699 12.5752 12.2368C13.0263 11.5038 13.1955 10.6015 13.1955 9.58647C13.1955 8.57143 12.9699 7.66918 12.5752 6.99248C12.1805 6.31579 11.6165 5.97745 10.9398 5.97745H6.65413V13.3647ZM10.8271 1.8609C13.2519 1.8609 15.3383 2.48121 17.1429 3.7782C18.9474 5.07519 19.7932 6.8797 19.7932 9.30451C19.7932 10.4323 19.5113 11.4474 19.0038 12.3496C18.4962 13.1955 17.7632 13.985 16.8045 14.6617H16.2406C17.7632 14.8872 19.1165 15.5639 20.3007 16.6353C21.485 17.7068 22.0489 19.2857 22.0489 21.3158C22.0489 23.9098 21.0902 25.9962 19.2293 27.5188C17.3684 29.0414 14.6053 29.7744 10.9962 29.7744H0V1.8609H10.8271Z"
+                      fill="#0065CC" />
+                    <path
+                      d="M33.4398 12.1805C32.2556 12.1805 31.297 12.8008 30.6203 14.0977C29.9436 15.3947 29.6053 17.0301 29.6053 19.0602C29.6053 23.515 30.9022 25.7707 33.4398 25.7707C35.9774 25.7707 37.2744 23.515 37.2744 19.0602C37.2744 14.4925 35.9774 12.1805 33.4398 12.1805ZM33.4398 30C30.1128 30 27.5188 29.0414 25.7143 27.1241C23.9098 25.2068 23.0075 22.5 23.0075 19.0602C23.0075 17.5376 23.2895 16.0714 23.797 14.718C24.3045 13.3647 25.0376 12.1805 25.9398 11.1654C26.8421 10.1504 27.9135 9.4173 29.2105 8.85339C30.5075 8.28948 31.9173 8.00752 33.4962 8.00752C35.0188 8.00752 36.4286 8.28948 37.7255 8.85339C39.0225 9.4173 40.1504 10.1504 41.0526 11.1654C41.9549 12.1805 42.688 13.3083 43.1955 14.718C43.703 16.0714 43.985 17.5376 43.985 19.1165C43.985 22.4436 43.0827 25.094 41.2782 27.1241C39.3609 29.0414 36.7669 30 33.4398 30Z"
+                      fill="#0065CC" />
+                    <path
+                      d="M55.4887 12.1805C54.3045 12.1805 53.3459 12.8008 52.6692 14.0977C51.9925 15.3947 51.6541 17.0301 51.6541 19.0602C51.6541 23.515 52.9511 25.7707 55.4887 25.7707C58.0263 25.7707 59.3233 23.515 59.3233 19.0602C59.3233 14.4925 58.0263 12.1805 55.4887 12.1805ZM55.4887 30C52.1617 30 49.5677 29.0414 47.7632 27.1241C45.9587 25.2068 45.0564 22.5 45.0564 19.0602C45.0564 17.5376 45.282 16.0714 45.8459 14.718C46.3534 13.3647 47.0865 12.1805 47.9887 11.1654C48.891 10.1504 49.9624 9.4173 51.2594 8.85339C52.5564 8.28948 53.9662 8.00752 55.5451 8.00752C57.0677 8.00752 58.4775 8.28948 59.7744 8.85339C61.0714 9.4173 62.1993 10.1504 63.1015 11.1654C64.0038 12.1805 64.7368 13.3083 65.2444 14.718C65.7519 16.0714 66.0338 17.5376 66.0338 19.1165C66.0338 22.4436 65.1316 25.094 63.3271 27.1241C61.4098 29.0414 58.8158 30 55.4887 30Z"
+                      fill="#0065CC" />
+                    <path
+                      d="M75.282 21.1466L74.0977 22.4436V29.7744H67.5564V3.66541L74.2105 0V13.8722L78.3835 9.19173H86.109L79.8496 16.4662L87.0113 29.7744H80.0188L75.282 21.1466Z"
+                      fill="#0065CC" />
+                    <path d="M98.8534 29.7744H91.6917V5.97745H83.797V1.8609H106.635V5.97745H98.8534V29.7744Z" fill="#0065CC" />
+                    <path
+                      d="M108.553 8.23308H115.15V29.7744H108.553V8.23308ZM111.88 6.03384C110.808 6.03384 109.906 5.75188 109.229 5.24436C108.553 4.68045 108.214 4.06015 108.214 3.27068C108.214 2.4812 108.496 1.80451 109.117 1.2406C109.737 0.676694 110.639 0.45113 111.823 0.45113C112.838 0.45113 113.684 0.733085 114.361 1.2406C115.038 1.80451 115.376 2.42481 115.376 3.27068C115.376 4.06015 115.038 4.68045 114.305 5.24436C113.628 5.75188 112.838 6.03384 111.88 6.03384Z"
+                      fill="#0065CC" />
+                    <path
+                      d="M131.109 19.0038L137.707 29.7744H130.658L127.613 24.812L124.624 29.7744H117.575L124.173 19.0038L117.462 8.23309H124.624L127.613 13.2519L130.658 8.23309H137.82L131.109 19.0038Z"
+                      fill="#0065CC" />
+                  </svg>
+              </div>
+              <p class="opacity-60 block lg:hidden">© 2025 BookTix. All rights reserved.</p>
+          </div>
+
+          <div class="text-sm list-none flex flex-wrap flex-row justify-start lg:justify-end mt-5 md:flex-row self-end md:items-center gap-6 opacity-60">
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent"> Terms Of Service</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Refund Policy</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Privacy Policy</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Cookie Policy</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Cancellation Policy</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Support</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Copyright</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Payment Agreement</span></a></li>
+          </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+    </body>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/currency.js/2.0.4/currency.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./assets/js/script.js"></script>
+</html>

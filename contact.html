@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookTix :: About</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="style.css" rel="stylesheet" type="text/tailwindcss" />
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+    <link rel="icon" href="./assets/image/faveicon.ico">
+  </head>
+  <body>
+      <!-- Header Start -->
+      <header class="flex items-center sticky top-0 h-20 z-50 justify-between px-8 lg:px-13 xl:px-16 border-b border-b-[#0065CC] py-4 lg:py-6 bg-white shadow-md">
+          <div class="text-xl xl:text-2xl font-bold text-primary-600">
+              <a href="index.html" aria-label="BookTix Home" class="w-full block">
+                  <img src="./assets/images/logo.svg" class="w-full" alt="BookTix Logo">
+              </a>
+          </div>
+      
+          <!-- Desktop Nav -->
+          <nav class="space-x-[6px] xl:space-x-5 hidden 2xl:ml-[202px] lg:inline-flex">
+            <a href="about.html" class="text-sm xl:text-base text-nowrap text-clifford hover:bg-[#E9F3FF] border border-transparent hover:border-[#BDD6F4] hover:rounded-full font-semibold py-2 px-3 xl:px-4 xl:py-2 transition-all duration-200">About Us</a>
+              
+              <div class="relative inline-block">
+                  <div id="dropdownOverlay" class="fixed inset-0 bg-black opacity-80 z-40 hidden transition-opacity duration-200 pointer-events-auto top-20"></div>
+                  <button id="aboutusBtn" class="text-sm xl:text-base text-nowrap text-gray-900 cursor-pointer hover:bg-[#E9F3FF] border border-transparent hover:border-[#BDD6F4] hover:rounded-full font-semibold py-2 px-3 xl:px-4 xl:py-2 flex items-center gap-1 transition-all duration-200">
+                    <span>Why BookTix</span>
+                    <img src="./assets/images/chevron-menu-down.svg" alt="chevron-menu" class="w-4 xl:w-6 chevron-aboutus transition-transform duration-200" />
+                  </button>
+          
+                  <!-- Dropdown -->
+                  <div id="aboutusDropdown" class="hidden absolute top-[53px] left-1/2 -translate-x-1/2 mt-2 w-[677px] bg-white shadow-lg rounded-2xl p-12 z-50 transition-all duration-300 opacity-0 translate-y-4">
+                    <div class="mb-[18px]">
+                      <h3 class="text-xs text-[#97A3B7] font-normal uppercase">Why BookTix</h3>
+                    </div>
+          
+                    <div class="grid grid-cols-2 gap-x-[60px] gap-y-[30px]">
+                      <a href="why.html" class="flex items-start gap-4 dropdown-icon group">
+                        <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                          <span class="relative inline-block">
+                            <img src="./assets/images/school-theatre-gradient.svg" alt="Core Differentiators icon"  class="block group-hover:hidden" />
+                            <img src="./assets/images/school-theatre-white.svg" alt="Core Differentiators icon" class="hidden group-hover:block" />
+                          </span>
+                        </div>
+          
+                        <div>
+                          <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                            <span>Core Differentiators</span>
+                            <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                          </p>
+                          <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                        </div>
+                      </a>
+          
+                      <a href="why.html" class="flex items-start gap-4 dropdown-icon group">
+                        <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                          <span class="relative inline-block">
+                            <img src="./assets/images/school-athletics-gradient.svg" alt="Sell Out Shows icon" class="block group-hover:hidden" />
+                            <img src="./assets/images/school-athletics-white.svg" alt="Sell Out Shows icon" class="hidden group-hover:block" />
+                          </span>
+                        </div>
+                        <div>
+                          <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                            <span>Sell Out Shows</span>
+                            <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                          </p>
+                          <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                        </div>
+                      </a>
+          
+          
+          
+                      <a href="why.html" class="flex items-start gap-4 dropdown-icon group">
+                        <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                          <span class="relative inline-block">
+                            <img src="./assets/images/dance-studio-gradient.svg" alt="Increase Fundraising icon" class="block group-hover:hidden" />
+                            <img src="./assets/images/dance-studio-white.svg" alt="Increase Fundraising icon" class="hidden group-hover:block" />
+                          </span>
+                        </div>
+                        <div>
+                          <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                            <span>Increase Fundraising</span>
+                            <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                          </p>
+                          <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                        </div>
+                      </a>
+          
+                      <a href="why.html" class="flex items-start gap-4 dropdown-icon group">
+                        <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                          <span class="relative inline-block">
+                            <img src="./assets/images/mask-gradient.svg" alt="Grow Your Audience icon" class="block group-hover:hidden" />
+                            <img src="assets/images/mask-white.svg" alt="Grow Your Audience icon" class="hidden group-hover:block" />
+                          </span>
+                        </div>
+                        <div>
+                          <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                            <span>Grow Your Audience</span>
+                            <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                          </p>
+                          <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                        </div>
+                      </a>
+          
+          
+          
+                      <a href="why.html" class="flex items-start gap-4 dropdown-icon group">
+                        <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                          <span class="relative inline-block">
+                            <img src="./assets/images/more-gradient.svg" alt="Manage Your DB icon" class="block group-hover:hidden" />
+                            <img src="./assets/images/more-white.svg" alt="Manage Your DB icon" class="hidden group-hover:block" />
+                          </span>
+                        </div>
+                        <div>
+                          <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                            <span>Manage Your DB</span>
+                            <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                          </p>
+                          <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                        </div>
+                      </a>
+          
+          
+          
+                      <a href="why.html" class="flex items-start gap-4 dropdown-icon group">
+                        <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                          <span class="relative inline-block">
+                            <img src="./assets/images/more-gradient.svg" alt="More icon" class="block group-hover:hidden" />
+                            <img src="./assets/images/more-white.svg" alt="More icon" class="hidden group-hover:block" />
+                          </span>
+                        </div>
+                        <div>
+                          <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                            <span>More</span>
+                            <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                          </p>
+                          <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                        </div>
+                      </a>
+          
+                    </div>
+                  </div>
+          
+              </div>
+      
+              <div class="relative inline-block">
+                  <div id="dropdownOverlay" class="fixed inset-0 bg-black opacity-80 z-40 hidden transition-opacity duration-200 pointer-events-auto top-20"></div>
+                  <button id="customersBtn" class="text-sm xl:text-base text-nowrap text-gray-900 cursor-pointer hover:bg-[#E9F3FF] border border-transparent hover:border-[#BDD6F4] hover:rounded-full font-semibold py-2 px-3 xl:px-4 xl:py-2 flex items-center gap-1 transition-all duration-200">
+                      <span>Customers</span>
+                      <img src="./assets/images/chevron-menu-down.svg" alt="chevron-menu" class="w-4 xl:w-6 chevron-customers transition-transform duration-200" />
+                  </button>
+          
+                  <!-- Dropdown -->
+                  <div id="customersDropdown" class="hidden absolute top-[53px] left-1/2 -translate-x-1/2 mt-2 w-[677px] bg-white shadow-lg rounded-2xl p-12 z-50 transition-all duration-300 opacity-0 translate-y-4">
+                      <div class="mb-[18px]">
+                        <h3 class="text-xs text-[#97A3B7] font-normal uppercase">Customer</h3>
+                      </div>
+          
+                      <div class="grid grid-cols-2 gap-x-[60px] gap-y-[30px]">
+                          <a href="customer.html" class="flex items-start gap-4 dropdown-icon group">
+                              <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                  <span class="relative inline-block">
+                                      <img src="./assets/images/school-theatre-gradient.svg" alt="School Theatre icon" class="block group-hover:hidden" />
+                                      <img src="./assets/images/school-theatre-white.svg" alt="School Theatre icon"  class="hidden group-hover:block" />
+                                  </span>
+                              </div>
+              
+                              <div>
+                                  <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                      <span>School Theatre</span>
+                                      <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                  </p>
+                                  <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                              </div>
+                          </a>
+              
+              
+              
+                          <a href="customer.html" class="flex items-start gap-4 dropdown-icon group">
+                              <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                  <span class="relative inline-block">
+                                      <img src="./assets/images/mask-gradient.svg" alt="Community Theatre icon" class="block group-hover:hidden" />
+                                      <img src="./assets/images/mask-white.svg" alt="Community Theatre icon" class="hidden group-hover:block" />
+                                  </span>
+                              </div>
+                              <div>
+                                  <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                      <span>Community Theatre</span>
+                                      <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                  </p>
+                                  <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                              </div>
+                          </a>
+              
+              
+              
+                          <a href="customer.html" class="flex items-start gap-4 dropdown-icon group">
+                              <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                  <span class="relative inline-block">
+                                      <img src="./assets/images/dance-studio-gradient.svg" alt="Dance Studio icon" class="block group-hover:hidden" />
+                                      <img src="./assets/images/dance-studio-white.svg" alt="Dance Studio icon" class="hidden group-hover:block" />
+                                  </span>
+                              </div>
+                              <div>
+                                  <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                      <span>Dance Studio</span>
+                                      <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                  </p>
+                                  <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                              </div>
+                          </a>
+              
+              
+              
+                          <a href="customer.html" class="flex items-start gap-4 dropdown-icon group">
+                              <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                  <span class="relative inline-block">
+                                      <img src="./assets/images/school-athletics-gradient.svg" alt="School Athletics icon" class="block group-hover:hidden" />
+                                      <img src="./assets/images/school-athletics-white.svg" alt="School Athletics icon" class="hidden group-hover:block" />
+                                  </span>
+                              </div>
+                              <div>
+                                  <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                      <span>School Athletics</span>
+                                      <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                  </p>
+                                  <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                              </div>
+                          </a>
+              
+              
+              
+                          <a href="customer.html" class="flex items-start gap-4 dropdown-icon group">
+                              <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                  <span class="relative inline-block">
+                                      <img src="./assets/images/more-gradient.svg" alt="More icon" class="block group-hover:hidden" />
+                                      <img src="./assets/images/more-white.svg" alt="More icon" class="hidden group-hover:block" />
+                                  </span>
+                              </div>
+                              <div>
+                                  <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                      <span>More</span>
+                                      <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                  </p>
+                                  <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                              </div>
+                          </a>
+              
+                      </div>
+                  </div>
+              </div>
+      
+              <a href="pricing.html" class="text-sm xl:text-base text-nowrap text-gray-900 hover:bg-[#E9F3FF] border border-transparent hover:border-[#BDD6F4] hover:rounded-full font-semibold py-2 px-3 xl:px-4 xl:py-2 transition-all duration-200">Pricing</a>
+              <a href="resources.html" class="text-sm xl:text-base text-nowrap text-gray-900 hover:bg-[#E9F3FF] border border-transparent hover:border-[#BDD6F4] hover:rounded-full font-semibold py-2 px-3 xl:px-4 xl:py-2 transition-all duration-200">Resources</a>
+          </nav>
+      
+          <!-- Mobile Hamburger -->
+          <div>
+            <button id="openMobileNav" class="lg:hidden rounded hover:bg-gray-100 focus:outline-none inline-flex items-center justify-center"><img src="./assets/images/hamburger-menu.svg" alt="Menu" width="50" height="50"/><button>
+          </div>
+          
+          <div class="items-center hidden lg:flex space-x-2">
+              <div class="relative inline-block">
+                  <div id="dropdownHelpOverlay" class="fixed inset-0 bg-black opacity-80 z-40 hidden transition-opacity duration-200 pointer-events-auto top-20"></div>
+                  <button id="helpBtn" class="px-4 group xl:px-5 py-[11px] xl:py-3 cursor-pointer border-[#0065CC] items-center font-semibold inline-flex gap-2.5 border rounded-full hover:bg-[#E9F3FF]">
+                      <div class="text-sm xl:text-base inline-flex items-center gap-1 xl:gap-2 text-nowrap">
+                          <img src="./assets/images/get-help.svg" class="w-5 xl:w-6" alt="get-help" />
+                          <span>Get Help</span>
+                      </div>
+                      <img src="./assets/images/chevron-menu-down.svg"  alt="chevron-menu" class="chevron-help transition-transform duration-200 ms-2" />
+                  </button>
+          
+                  <!-- Dropdown -->
+                  <div id="helpDropdown" class="hidden absolute top-[57px] left-1/2 -translate-x-1/2 mt-2 w-[364px] bg-white shadow-lg rounded-xl p-12 z-50 transition-all duration-300 opacity-0 translate-y-4">
+                      <div class="mb-[18px]">
+                          <h3 class="text-xs text-[#97A3B7] font-normal uppercase">Get Help</h3>
+                      </div>
+          
+                      <div class="grid grid-cols-1 gap-y-[30px]">
+              
+              
+                          <a href="#" class="flex items-start gap-4 dropdown-icon group">
+                              <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                  <span class="relative inline-block">
+                                      <img src="./assets/images/ticket-buyers-gradient.svg" alt="Ticket Buyers Support icon" class="block group-hover:hidden" />
+                                      <img src="./assets/images/ticket-buyers-white.svg" alt="Ticket Buyers Support icon" class="hidden group-hover:block" />
+                                  </span>
+                              </div>
+                              <div>
+                                  <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                      <span>Ticket Buyers Support</span>
+                                      <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                  </p>
+                                  <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                              </div>
+                          </a>
+              
+              
+              
+                          <a href="#" class="flex items-start gap-4 dropdown-icon group">
+                              <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                  <span class="relative inline-block">
+                                      <img src="./assets/images/knowledge-center-gradient.svg" alt="Knowledge Center icon" class="block group-hover:hidden" />
+                                      <img src="./assets/images/knowledge-center-white.svg" alt="Knowledge Center icon" class="hidden group-hover:block" />
+                                  </span>
+                              </div>
+                              <div>
+                                  <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                      <span>Knowledge Center</span>
+                                      <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                  </p>
+                                  <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                              </div>
+                          </a>
+              
+                      </div>
+          
+                  </div>
+          
+              </div>
+      
+              <!-- JS moved to assets/main.js -->
+              <button class="text-sm group xl:text-base items-center transition duration-30000 linear inline-flex text-nowrap font-semibold gap-1 xl:gap-2.5 cursor-pointer ps-4 pe-3 xl:ps-5 xl:pe-4 py-3 btn-custom-gradient text-white rounded-full hover:opacity-90">
+                  <span>Let's Connect</span>
+                  <svg class="h-5 xl:h-6 transform transition-transform duration-300 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9.5 5L15.7929 11.2929C16.1834 11.6834 16.1834 12.3166 15.7929 12.7071L9.5 19" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+              </button>
+          </div>
+      
+          <div id="offCanvas" class="fixed inset-0 z-50 transform -translate-x-full transition-transform duration-300 bg-white w-full shadow-lg">
+              <div class="flex items-center justify-between p-6">
+                  <a href="index.html">
+                      <h2 class="text-2xl font-bold text-blue-700">
+                          <svg width="138" height="30" viewBox="0 0 138 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                              d="M6.65413 25.6579H11.8421C12.7444 25.6579 13.4774 25.2632 14.0414 24.5301C14.6053 23.797 14.8872 22.782 14.8872 21.485C14.8872 20.188 14.6053 19.2293 14.0977 18.5526C13.5338 17.8759 12.8571 17.5376 12.0113 17.5376H6.65413V25.6579ZM6.65413 13.3647H10.9398C11.6165 13.3647 12.1241 12.9699 12.5752 12.2368C13.0263 11.5038 13.1955 10.6015 13.1955 9.58647C13.1955 8.57143 12.9699 7.66918 12.5752 6.99248C12.1805 6.31579 11.6165 5.97745 10.9398 5.97745H6.65413V13.3647ZM10.8271 1.8609C13.2519 1.8609 15.3383 2.48121 17.1429 3.7782C18.9474 5.07519 19.7932 6.8797 19.7932 9.30451C19.7932 10.4323 19.5113 11.4474 19.0038 12.3496C18.4962 13.1955 17.7632 13.985 16.8045 14.6617H16.2406C17.7632 14.8872 19.1165 15.5639 20.3007 16.6353C21.485 17.7068 22.0489 19.2857 22.0489 21.3158C22.0489 23.9098 21.0902 25.9962 19.2293 27.5188C17.3684 29.0414 14.6053 29.7744 10.9962 29.7744H0V1.8609H10.8271Z"
+                              fill="#0065CC" />
+                            <path
+                              d="M33.4398 12.1805C32.2556 12.1805 31.297 12.8008 30.6203 14.0977C29.9436 15.3947 29.6053 17.0301 29.6053 19.0602C29.6053 23.515 30.9022 25.7707 33.4398 25.7707C35.9774 25.7707 37.2744 23.515 37.2744 19.0602C37.2744 14.4925 35.9774 12.1805 33.4398 12.1805ZM33.4398 30C30.1128 30 27.5188 29.0414 25.7143 27.1241C23.9098 25.2068 23.0075 22.5 23.0075 19.0602C23.0075 17.5376 23.2895 16.0714 23.797 14.718C24.3045 13.3647 25.0376 12.1805 25.9398 11.1654C26.8421 10.1504 27.9135 9.4173 29.2105 8.85339C30.5075 8.28948 31.9173 8.00752 33.4962 8.00752C35.0188 8.00752 36.4286 8.28948 37.7255 8.85339C39.0225 9.4173 40.1504 10.1504 41.0526 11.1654C41.9549 12.1805 42.688 13.3083 43.1955 14.718C43.703 16.0714 43.985 17.5376 43.985 19.1165C43.985 22.4436 43.0827 25.094 41.2782 27.1241C39.3609 29.0414 36.7669 30 33.4398 30Z"
+                              fill="#0065CC" />
+                            <path
+                              d="M55.4887 12.1805C54.3045 12.1805 53.3459 12.8008 52.6692 14.0977C51.9925 15.3947 51.6541 17.0301 51.6541 19.0602C51.6541 23.515 52.9511 25.7707 55.4887 25.7707C58.0263 25.7707 59.3233 23.515 59.3233 19.0602C59.3233 14.4925 58.0263 12.1805 55.4887 12.1805ZM55.4887 30C52.1617 30 49.5677 29.0414 47.7632 27.1241C45.9587 25.2068 45.0564 22.5 45.0564 19.0602C45.0564 17.5376 45.282 16.0714 45.8459 14.718C46.3534 13.3647 47.0865 12.1805 47.9887 11.1654C48.891 10.1504 49.9624 9.4173 51.2594 8.85339C52.5564 8.28948 53.9662 8.00752 55.5451 8.00752C57.0677 8.00752 58.4775 8.28948 59.7744 8.85339C61.0714 9.4173 62.1993 10.1504 63.1015 11.1654C64.0038 12.1805 64.7368 13.3083 65.2444 14.718C65.7519 16.0714 66.0338 17.5376 66.0338 19.1165C66.0338 22.4436 65.1316 25.094 63.3271 27.1241C61.4098 29.0414 58.8158 30 55.4887 30Z"
+                              fill="#0065CC" />
+                            <path
+                              d="M75.282 21.1466L74.0977 22.4436V29.7744H67.5564V3.66541L74.2105 0V13.8722L78.3835 9.19173H86.109L79.8496 16.4662L87.0113 29.7744H80.0188L75.282 21.1466Z"
+                              fill="#0065CC" />
+                            <path d="M98.8534 29.7744H91.6917V5.97745H83.797V1.8609H106.635V5.97745H98.8534V29.7744Z"
+                              fill="#0065CC" />
+                            <path
+                              d="M108.553 8.23308H115.15V29.7744H108.553V8.23308ZM111.88 6.03384C110.808 6.03384 109.906 5.75188 109.229 5.24436C108.553 4.68045 108.214 4.06015 108.214 3.27068C108.214 2.4812 108.496 1.80451 109.117 1.2406C109.737 0.676694 110.639 0.45113 111.823 0.45113C112.838 0.45113 113.684 0.733085 114.361 1.2406C115.038 1.80451 115.376 2.42481 115.376 3.27068C115.376 4.06015 115.038 4.68045 114.305 5.24436C113.628 5.75188 112.838 6.03384 111.88 6.03384Z"
+                              fill="#0065CC" />
+                            <path
+                              d="M131.109 19.0038L137.707 29.7744H130.658L127.613 24.812L124.624 29.7744H117.575L124.173 19.0038L117.462 8.23309H124.624L127.613 13.2519L130.658 8.23309H137.82L131.109 19.0038Z"
+                              fill="#0065CC" />
+                          </svg>
+                      </h2>
+                  </a>
+                  <button id="closeMenu" class="text-gray-500 text-2xl">
+                      <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="50" height="50" rx="25" fill="url(#paint0_linear_7742_389)" />
+                        <rect width="50" height="50" rx="25" fill="#E9F4FF" />
+                        <path d="M21 21L29 29" stroke="#0D2346" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M29 21L21 29" stroke="#0D2346" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <defs>
+                          <linearGradient id="paint0_linear_7742_389" x1="10.017" y1="78.7009" x2="60.4715" y2="68.2005"
+                            gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#3097FF" />
+                            <stop offset="0.272078" stop-color="#0065CC" />
+                            <stop offset="1" stop-color="#5D00F3" />
+                          </linearGradient>
+                        </defs>
+                      </svg>
+                  </button>
+              </div>
+      
+              <nav class="p-6 pt-0 space-y-2">
+                  <a href="about.html" class="block text-lg font-semibold py-2 border-b border-b-[#0D2346]/20">About Us</a>
+                  <a href="why.html" class="flex justify-between items-center w-full py-2 border-b border-b-[#0D2346]/20">
+                      <span class="text-lg font-semibold">Why BookTix</span>
+                      <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg" class="transition-transform">
+                        <path d="M19 9.5L12.7071 15.7929C12.3166 16.1834 11.6834 16.1834 11.2929 15.7929L5 9.5" stroke="#0065CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                  </a>
+      
+                  
+                  <div class="border-b border-b-[#0D2346]/20">
+                      <button id="dropdownBtn" class="flex justify-between items-center w-full py-2 border-b border-b-[#0D2346]/20">
+                          <span class="text-lg font-semibold">Customers</span>
+                          <svg id="dropdownIcon" width="24" height="25" viewBox="0 0 24 25" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" class="transition-transform">
+                            <path d="M19 9.5L12.7071 15.7929C12.3166 16.1834 11.6834 16.1834 11.2929 15.7929L5 9.5" stroke="#0065CC"
+                              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                          </svg>
+                      </button>
+                      
+                      <div id="dropdownMenu" class="hidden mt-2 space-y-2 pl-2">
+                          <a href="customer.html" class="flex items-center gap-2">
+                              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                  d="M12.5 4.16666V5.83332M12.5 9.16666V10.8333M12.5 14.1667V15.8333M4.16667 4.16666H15.8333C16.2754 4.16666 16.6993 4.34225 17.0118 4.65481C17.3244 4.96737 17.5 5.3913 17.5 5.83332V8.33332C17.058 8.33332 16.634 8.50892 16.3215 8.82148C16.0089 9.13404 15.8333 9.55796 15.8333 9.99999C15.8333 10.442 16.0089 10.8659 16.3215 11.1785C16.634 11.4911 17.058 11.6667 17.5 11.6667V14.1667C17.5 14.6087 17.3244 15.0326 17.0118 15.3452C16.6993 15.6577 16.2754 15.8333 15.8333 15.8333H4.16667C3.72464 15.8333 3.30072 15.6577 2.98816 15.3452C2.67559 15.0326 2.5 14.6087 2.5 14.1667V11.6667C2.94203 11.6667 3.36595 11.4911 3.67851 11.1785C3.99107 10.8659 4.16667 10.442 4.16667 9.99999C4.16667 9.55796 3.99107 9.13404 3.67851 8.82148C3.36595 8.50892 2.94203 8.33332 2.5 8.33332V5.83332C2.5 5.3913 2.67559 4.96737 2.98816 4.65481C3.30072 4.34225 3.72464 4.16666 4.16667 4.16666Z"
+                                  stroke="url(#paint0_linear_7742_411)" stroke-width="1.5" stroke-linecap="round"
+                                  stroke-linejoin="round" />
+                                <defs>
+                                  <linearGradient id="paint0_linear_7742_411" x1="5.5051" y1="22.5302" x2="20.2419" y2="18.587"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#3097FF" />
+                                    <stop offset="0.272078" stop-color="#0065CC" />
+                                    <stop offset="1" stop-color="#5D00F3" />
+                                  </linearGradient>
+                                </defs>
+                              </svg>
+                              <span>School Theatre</span>
+                          </a>
+              
+                          <a href="customer.html" class="flex items-center gap-2">
+                              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                  d="M2.5 10C2.5 10.9849 2.69399 11.9602 3.0709 12.8701C3.44781 13.7801 4.00026 14.6069 4.6967 15.3033C5.39314 15.9997 6.21993 16.5522 7.12987 16.9291C8.03982 17.306 9.01509 17.5 10 17.5C10.9849 17.5 11.9602 17.306 12.8701 16.9291C13.7801 16.5522 14.6069 15.9997 15.3033 15.3033C15.9997 14.6069 16.5522 13.7801 16.9291 12.8701C17.306 11.9602 17.5 10.9849 17.5 10C17.5 9.01509 17.306 8.03982 16.9291 7.12987C16.5522 6.21993 15.9997 5.39314 15.3033 4.6967C14.6069 4.00026 13.7801 3.44781 12.8701 3.0709C11.9602 2.69399 10.9849 2.5 10 2.5C9.01509 2.5 8.03982 2.69399 7.12987 3.0709C6.21993 3.44781 5.39314 4.00026 4.6967 4.6967C4.00026 5.39314 3.44781 6.21993 3.0709 7.12987C2.69399 8.03982 2.5 9.01509 2.5 10Z"
+                                  stroke="url(#paint0_linear_7742_415)" stroke-width="1.5" stroke-linecap="round"
+                                  stroke-linejoin="round" />
+                                <path
+                                  d="M9.99996 5.83333L13.9666 8.70833M9.99996 5.83333L6.03329 8.70833M9.99996 5.83333V2.5M13.9666 8.70833L12.5 13.3333M13.9666 8.70833L17.0833 7.5M12.5 13.3333H7.49996L6.03329 8.70833M12.5 13.3333L14.5833 15.8333M6.03329 8.70833L2.91663 7.5M7.54996 13.375L5.41663 15.8333"
+                                  stroke="url(#paint1_linear_7742_415)" stroke-width="1.5" stroke-linecap="round"
+                                  stroke-linejoin="round" />
+                                <defs>
+                                  <linearGradient id="paint0_linear_7742_415" x1="5.5051" y1="26.1103" x2="20.6415" y2="22.9602"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#3097FF" />
+                                    <stop offset="0.272078" stop-color="#0065CC" />
+                                    <stop offset="1" stop-color="#5D00F3" />
+                                  </linearGradient>
+                                  <linearGradient id="paint1_linear_7742_415" x1="5.75477" y1="23.4869" x2="19.9741" y2="20.3427"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#3097FF" />
+                                    <stop offset="0.272078" stop-color="#0065CC" />
+                                    <stop offset="1" stop-color="#5D00F3" />
+                                  </linearGradient>
+                                </defs>
+                              </svg>
+                              <span>School Athletics</span>
+                          </a>
+              
+                          <a href="customer.html" class="flex items-center gap-2">
+                              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                  d="M10.65 9.97499C10.225 7.11666 9.05003 1.66666 6.27502 1.66666C3.50002 1.66666 2.33336 7.11666 1.90002 9.97499C1.72502 11.1833 1.66669 12.4083 1.80002 13.625C2.08336 16.1583 2.95836 17.3667 3.55836 17.9167C3.86669 18.1917 4.25836 18.3333 4.66669 18.3333H7.89169C8.30003 18.3333 8.69169 18.1917 9.00003 17.9167C9.58336 17.3667 10.4584 16.1583 10.7584 13.625C10.9 12.4083 10.8334 11.1833 10.65 9.97499ZM6.27502 3.33332C6.57503 3.22499 7.15836 3.94166 7.72503 5.25832L3.81669 8.60832C4.50836 5.21666 5.78336 3.15832 6.27502 3.33332ZM8.12503 10.8333H4.42502C4.25955 10.8292 4.09941 10.7739 3.96669 10.675L8.33336 6.94166C8.57503 7.79166 8.80003 8.74999 8.95836 9.85832C9.03336 10.3667 8.64169 10.8333 8.12503 10.8333ZM18.15 9.97499C17.725 7.11666 16.55 1.66666 13.775 1.66666C12.5334 1.66666 11.6167 2.76666 10.9417 4.23332C11.25 5.03332 11.5334 5.94999 11.775 6.97499L16.0917 10.675C15.9584 10.7667 15.8084 10.8333 15.625 10.8333H12.4334C12.5334 11.8917 12.525 12.875 12.4084 13.825C12.1834 15.725 11.6667 17.0417 11.1 17.9417C11.4 18.2 11.775 18.3333 12.1667 18.3333H15.3917C15.8 18.3333 16.1917 18.1917 16.5 17.9167C17.0834 17.3667 17.9584 16.1583 18.2584 13.625C18.4 12.4083 18.3334 11.1833 18.15 9.97499ZM12.3334 5.25832C12.9167 3.94166 13.4834 3.22499 13.775 3.33332C14.275 3.15832 15.5417 5.21666 16.25 8.60832L12.3334 5.25832Z"
+                                  fill="url(#paint0_linear_7742_421)" />
+                                <defs>
+                                  <linearGradient id="paint0_linear_7742_421" x1="5.05412" y1="27.9003" x2="21.8178" y2="24.4238"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#3097FF" />
+                                    <stop offset="0.272078" stop-color="#0065CC" />
+                                    <stop offset="1" stop-color="#5D00F3" />
+                                  </linearGradient>
+                                </defs>
+                              </svg>
+                              <span>Dance Studios</span>
+                          </a>
+              
+                          <a href="customer.html" class="flex items-center gap-2">
+                              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <g clip-path="url(#clip0_7742_425)">
+                                  <path
+                                    d="M14.5 8.24999C13.8333 8.91666 12.8333 8.91666 12.1667 8.24999M8.41666 5.91666C7.5 5.99999 6.41666 6.41666 5 7.16666C2.08333 8.83332 1.08333 10.4167 1.91667 11.8333C5.66666 18.3333 9.83333 18.8333 11.25 18C12 17.5833 12.8333 16.25 12.8333 14.0833"
+                                    stroke="url(#paint0_linear_7742_425)" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                  <path d="M7.58337 13.75C7.83337 12.8333 8.75004 12.3333 9.58337 12.5833"
+                                    stroke="url(#paint1_linear_7742_425)" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                  <path
+                                    d="M8.33329 9.16666H8.34163M11.6666 4.99999H11.675M15 4.99999H15.0083M5.41663 10.9167H5.42496M18.3333 4.16666C18.3333 11.6667 15 14.1667 13.3333 14.1667C11.6666 14.1667 8.33329 11.6667 8.33329 4.16666C8.33329 2.49999 9.99996 1.66666 13.3333 1.66666C18.3333 1.66666 18.3333 2.49999 18.3333 4.16666Z"
+                                    stroke="url(#paint2_linear_7742_425)" stroke-width="1.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                </g>
+                                <defs>
+                                  <linearGradient id="paint0_linear_7742_425" x1="4.21121" y1="25.419" x2="17.1525" y2="22.6222"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#3097FF" />
+                                    <stop offset="0.272078" stop-color="#0065CC" />
+                                    <stop offset="1" stop-color="#5D00F3" />
+                                  </linearGradient>
+                                  <linearGradient id="paint1_linear_7742_425" x1="7.98405" y1="14.4565" x2="9.87355" y2="13.8175"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#3097FF" />
+                                    <stop offset="0.272078" stop-color="#0065CC" />
+                                    <stop offset="1" stop-color="#5D00F3" />
+                                  </linearGradient>
+                                  <linearGradient id="paint2_linear_7742_425" x1="8.00435" y1="21.3419" x2="21.0019" y2="18.5467"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#3097FF" />
+                                    <stop offset="0.272078" stop-color="#0065CC" />
+                                    <stop offset="1" stop-color="#5D00F3" />
+                                  </linearGradient>
+                                  <clipPath id="clip0_7742_425">
+                                    <rect width="20" height="20" fill="white" />
+                                  </clipPath>
+                                </defs>
+                              </svg>
+                              <span>Community Theatre</span>
+                          </a>
+              
+              
+                          <a href="customer.html" class="flex items-center gap-2 mb-6">
+                              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                  d="M6.66671 5.83333C6.66671 6.71739 7.0179 7.56523 7.64302 8.19036C8.26814 8.81548 9.11599 9.16667 10 9.16667C10.8841 9.16667 11.7319 8.81548 12.3571 8.19036C12.9822 7.56523 13.3334 6.71739 13.3334 5.83333C13.3334 4.94928 12.9822 4.10143 12.3571 3.47631C11.7319 2.85119 10.8841 2.5 10 2.5C9.11599 2.5 8.26814 2.85119 7.64302 3.47631C7.0179 4.10143 6.66671 4.94928 6.66671 5.83333ZM2.08337 14.1667C2.08337 15.0507 2.43456 15.8986 3.05968 16.5237C3.68481 17.1488 4.53265 17.5 5.41671 17.5C6.30076 17.5 7.14861 17.1488 7.77373 16.5237C8.39885 15.8986 8.75004 15.0507 8.75004 14.1667C8.75004 13.2826 8.39885 12.4348 7.77373 11.8096C7.14861 11.1845 6.30076 10.8333 5.41671 10.8333C4.53265 10.8333 3.68481 11.1845 3.05968 11.8096C2.43456 12.4348 2.08337 13.2826 2.08337 14.1667ZM11.25 14.1667C11.25 15.0507 11.6012 15.8986 12.2264 16.5237C12.8515 17.1488 13.6993 17.5 14.5834 17.5C15.4674 17.5 16.3153 17.1488 16.9404 16.5237C17.5655 15.8986 17.9167 15.0507 17.9167 14.1667C17.9167 13.2826 17.5655 12.4348 16.9404 11.8096C16.3153 11.1845 15.4674 10.8333 14.5834 10.8333C13.6993 10.8333 12.8515 11.1845 12.2264 11.8096C11.6012 12.4348 11.25 13.2826 11.25 14.1667Z"
+                                  stroke="url(#paint0_linear_7742_432)" stroke-width="1.5" stroke-linecap="round"
+                                  stroke-linejoin="round" />
+                                <defs>
+                                  <linearGradient id="paint0_linear_7742_432" x1="5.25542" y1="26.1103" x2="21.1573" y2="22.617"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#3097FF" />
+                                    <stop offset="0.272078" stop-color="#0065CC" />
+                                    <stop offset="1" stop-color="#5D00F3" />
+                                  </linearGradient>
+                                </defs>
+                              </svg>
+                              <span>More</span>
+                          </a>
+                      </div>
+                  </div>
+      
+                  <a href="pricing.html" class="block py-2 border-b border-b-[#0D2346]/20 text-lg font-semibold">Pricing</a>
+                  <a href="resources.html" class="block py-2 border-b border-b-[#0D2346]/20 text-lg font-semibold">Resources</a>
+      
+      
+                  <button id="btnmodalhelp" class="mt-8 cursor-pointer justify-center border-primary-600 items-center font-semibold px-7 py-4 flex w-full gap-2.5 border rounded-full hover:bg-gray-100">
+                      <div class="inline-flex items-center gap-1">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                              d="M19 11H17C15.8954 11 15 11.8954 15 13V15C15 16.1046 15.8954 17 17 17H19M19 11V17M19 11V9.5C19 5.91015 16.0899 3 12.5 3H11.5C7.91015 3 5 5.91015 5 9.5V11M19 17L18.4558 18.6325C18.1836 19.4491 17.4193 20 16.5585 20H13M5 11H7C8.10457 11 9 11.8954 9 13V15C9 16.1046 8.10457 17 7 17H5V11Z"
+                              stroke="#0065CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                          </svg>
+                          <span>Get Help</span>
+                      </div>
+                  </button>
+      
+                  
+                  <div id="modalHelpOverlay" class="hidden fixed inset-0 bg-black/60 bg-opacity-40 z-50 transition-all duration-300"></div>
+      
+                  
+                  <div id="modalHelp" class="hidden fixed inset-0 flex items-center justify-center z-50 transition-all duration-300 opacity-0 translate-y-4">
+                      <div class="relative w-[364px] bg-white shadow-lg rounded-xl p-12">
+                          <button id="closeModalHelp" class="absolute top-4 right-4 text-gray-400 hover:text-gray-700 text-2xl" aria-label="Close">
+                              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 6L18 18" stroke="#97A3B7" stroke-width="2" stroke-linecap="round" />
+                                <path d="M18 6L6 18" stroke="#97A3B7" stroke-width="2" stroke-linecap="round" />
+                              </svg>
+                          </button>
+              
+                          <div class="mb-[18px]">
+                            <h3 class="text-xs text-[#97A3B7] font-normal uppercase">Get Help</h3>
+                          </div>
+                          <div class="grid grid-cols-1 gap-y-[30px]">
+                  
+                  
+                              <a href="#" class="flex items-start gap-4 dropdown-icon group">
+                                  <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                      <span class="relative inline-block">
+                                          <img src="./assets/images/ticket-buyers-gradient.svg" alt="Ticket Buyers Support icon" class="block group-hover:hidden" />
+                                          <img src="./assets/images/ticket-buyers-white.svg" alt="Ticket Buyers Support icon" class="hidden group-hover:block" />
+                                      </span>
+                                  </div>
+                                  <div>
+                                      <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                          <span>Ticket Buyers Support</span>
+                                          <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                      </p>
+                                      <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                                  </div>
+                              </a>
+                  
+                  
+                  
+                              <a href="#" class="flex items-start gap-4 dropdown-icon group">
+                                  <div class="dropdown-icon-gradient h-12 w-12 flex justify-center items-center rounded-lg transition-colors duration-200 group-hover:bg-white group-hover:bg-none">
+                                      <span class="relative inline-block">
+                                          <img src="./assets/images/knowledge-center-gradient.svg" alt="Knowledge Center icon" class="block group-hover:hidden" />
+                                          <img src="./assets/images/knowledge-center-white.svg" alt="Knowledge Center icon" class="hidden group-hover:block" />
+                                      </span>
+                                  </div>
+                                  <div>
+                                      <p class="font-semibold text-gray-900 inline-flex gap-1 items-center">
+                                          <span>Knowledge Center</span>
+                                          <img src="./assets/images/chevron-customer-right.svg" alt="chevron right" class="hidden group-hover:inline-block w-4 h-4" />
+                                      </p>
+                                      <p class="text-gray-400 group-hover:text-text-base text-sm">Lorem ipsum dolor sit amet</p>
+                                  </div>
+                              </a>
+                  
+                          </div>
+                      </div>
+                  </div>
+          
+                  <button class="flex w-full justify-center font-semibold gap-2.5 cursor-pointer px-7 py-4 btn-custom-gradient text-white rounded-full hover:opacity-90">
+                      <span>Let's Connect</span>
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9.5 5L15.7929 11.2929C16.1834 11.6834 16.1834 12.3166 15.7929 12.7071L9.5 19" stroke="white"
+                          stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                  </button>
+      
+              </nav>
+          </div>
+      
+      </header>
+      <!-- Header End -->
+
+      <!-- Main Start -->
+      <main>
+            <section class="bg-gradient-to-r from-[#1F0B72] via-[#3C0D9B] to-[#7800BC] py-16" style="background-image: url('./assets/image/bg-contact.png'); background-size: cover; background-position: bottom;">
+                <div class="max-w-7xl mx-auto px-6 flex flex-col lg:grid lg:grid-cols-2 gap-10">
+              
+                  <!-- Left Column -->
+                  <div class="text-white">
+                    <h2 data-aos="fade-down" data-aos-duration="1000" class="text-4xl md:text-5xl lg:text-7xl pt-2 font-bold leading-[50px] md:leading-[70px] lg:leading-[88px] leading-16 mb-4">
+                      <span class="bg-line">Get In Touch</span> With<br> Our Support Team
+                    </h2>
+                    <p data-aos="fade-up" data-aos-duration="1200" class="text-md md:text-lg lg:text-xl mb-[37px] opacity-70 pt-1 lg:text-xl">
+                      We're here to assist you with any questions or concerns.
+                      Reach out to us easily through the form.
+                    </p>
+              
+                    <ul class="space-y-5 text-md sm:text-xl">
+                      <li data-aos="fade-left" data-aos-duration="1400" class="flex items-center gap-3">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M27.5511 25.028C27.5511 25.028 26.0062 26.5453 25.6276 26.9902C25.0109 27.6483 24.2843 27.9591 23.3317 27.9591C23.2401 27.9591 23.1424 27.9591 23.0508 27.953C21.2372 27.8372 19.5519 27.1303 18.2879 26.527C14.8318 24.8573 11.7969 22.4868 9.27506 19.4826C7.19282 16.9781 5.80059 14.6624 4.87855 12.1762C4.31066 10.6588 4.10305 9.47661 4.19464 8.36145C4.25571 7.64848 4.53049 7.05738 5.03731 6.5516L7.11954 4.47361C7.41875 4.1933 7.73628 4.04095 8.0477 4.04095C8.43239 4.04095 8.74381 4.27252 8.93921 4.46752C8.94532 4.47361 8.95142 4.47971 8.95753 4.4858C9.33001 4.83315 9.68417 5.19268 10.0567 5.57659C10.246 5.77159 10.4414 5.96659 10.6368 6.16769L12.3038 7.83129C12.951 8.47723 12.951 9.07442 12.3038 9.72036C12.1267 9.89708 11.9557 10.0738 11.7786 10.2444C11.2657 10.7685 11.6686 10.3664 11.1374 10.8417C11.1252 10.8539 11.113 10.86 11.1069 10.8722C10.5817 11.3962 10.6794 11.9081 10.7893 12.2555C10.7954 12.2737 10.8015 12.292 10.8076 12.3103C11.2412 13.3584 11.8518 14.3456 12.78 15.5217L12.7861 15.5278C14.4714 17.5997 16.2483 19.2146 18.2084 20.4516C18.4588 20.61 18.7153 20.738 18.9595 20.8599C19.1793 20.9696 19.3869 21.0732 19.564 21.1829C19.5885 21.195 19.6129 21.2133 19.6373 21.2255C19.8449 21.3291 20.0403 21.3779 20.2418 21.3779C20.7486 21.3779 21.0662 21.061 21.17 20.9574L22.3669 19.7629C22.5745 19.5557 22.9042 19.3059 23.2889 19.3059C23.6675 19.3059 23.9789 19.5435 24.1682 19.7507C24.1743 19.7568 24.1743 19.7568 24.1804 19.7629L27.545 23.1206C28.1739 23.7422 27.5511 25.028 27.5511 25.028Z" stroke="#3D9DFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+              
+                        (732) 743-5849
+                      </li>
+                      <li data-aos="fade-right" data-aos-duration="1600" class="flex items-center gap-3">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M5.5 8.24512L16 16.9265L27.25 8.24512M12.8745 16.0001L5.5 24.0294M26.5 23.3718L19.1245 16.0001M7 25.3334C5.34315 25.3334 4 23.92 4 22.1765V9.82355C4 8.08006 5.34315 6.66669 7 6.66669H25C26.6569 6.66669 28 8.08006 28 9.82355V22.1765C28 23.92 26.6569 25.3334 25 25.3334H7Z" stroke="#3D9DFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+              
+                        hello@booktix.com
+                      </li>
+                      <li data-aos="fade-left" data-aos-duration="1800" class="flex items-center gap-3">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M10.6581 26.0452C12.3022 26.921 14.1371 27.3776 16 27.3744C22.2823 27.3744 27.375 22.2818 27.375 15.9997C27.375 9.71759 22.2823 4.62496 16 4.62496C9.71776 4.62496 4.62501 9.71759 4.62501 15.9997C4.62501 17.9334 5.1071 19.7523 5.95643 21.3447C6.15459 21.7157 6.20119 22.1491 6.08643 22.5537L4.7496 27.252L9.44909 25.9163C9.85359 25.8012 10.287 25.8474 10.6581 26.0452ZM16 28.9994C13.8703 29.0024 11.7727 28.48 9.89326 27.4784L4.72576 28.9485C4.49379 29.0144 4.24844 29.0171 4.01505 28.9564C3.78166 28.8958 3.5687 28.7739 3.39818 28.6034C3.22767 28.4329 3.10578 28.2199 3.04511 27.9865C2.98444 27.7531 2.9872 27.5078 3.0531 27.2758L4.5221 22.1085C3.51978 20.2285 2.99696 18.1302 3.00001 15.9997C3.00001 8.82061 8.82076 3 16 3C23.1793 3 29 8.82061 29 15.9997C29 23.1788 23.1793 28.9994 16 28.9994ZM11.125 13.5622C11.125 13.3468 11.2106 13.1401 11.363 12.9877C11.5154 12.8354 11.722 12.7498 11.9375 12.7498H20.0625C20.278 12.7498 20.4847 12.8354 20.637 12.9877C20.7894 13.1401 20.875 13.3468 20.875 13.5622C20.875 13.7777 20.7894 13.9844 20.637 14.1368C20.4847 14.2891 20.278 14.3747 20.0625 14.3747H11.9375C11.722 14.3747 11.5154 14.2891 11.363 14.1368C11.2106 13.9844 11.125 13.7777 11.125 13.5622ZM11.125 18.4371C11.125 18.2216 11.2106 18.015 11.363 17.8626C11.5154 17.7103 11.722 17.6247 11.9375 17.6247H16.8125C17.028 17.6247 17.2347 17.7103 17.387 17.8626C17.5394 18.015 17.625 18.2216 17.625 18.4371C17.625 18.6526 17.5394 18.8593 17.387 19.0116C17.2347 19.164 17.028 19.2496 16.8125 19.2496H11.9375C11.722 19.2496 11.5154 19.164 11.363 19.0116C11.2106 18.8593 11.125 18.6526 11.125 18.4371Z" fill="#3D9DFF"/>
+                        </svg>
+              
+                        Live Chat
+                      </li>
+                    </ul>
+                  </div>
+              
+                  <!-- Right Column / Form -->
+                  <div class="bg-white rounded-2xl p-8 shadow-lg text-gray-800">
+                    <h3 class="text-3xl font-semibold mb-6">Contact Us</h3>
+              
+                    <!-- Choose Topic -->
+                    <div class="mb-4">
+                      <label class="block font-medium text-[#23539C] mb-3 text-base">Choose Topic*</label>
+                      <div class="flex flex-col md:flex-row gap-6 mb-2">
+                        <label class="flex items-center gap-2">
+                          <input type="radio" name="topic" checked class="peer text-blue-600 focus:ring-blue-500">
+                          <span class="text-gray-400 peer-checked:text-gray-900">Ticket Buyers</span>
+                        </label>
+                        <label class="flex items-center gap-2">
+                          <input type="radio" name="topic" class="peer text-blue-600 focus:ring-blue-500">
+                          <span class="text-gray-400 peer-checked:text-gray-900">Ticket Sellers</span>
+                        </label>
+                        <label class="flex items-center gap-2">
+                          <input type="radio" name="topic" class="peer text-blue-600 focus:ring-blue-500">
+                          <span class="text-gray-400 peer-checked:text-gray-900">General Questions</span>
+                        </label>
+                      </div>
+                      <p class="text-base text-gray-500">
+                        If you're having problems purchasing tickets or have a charge from BookTix you don't recognize, please complete the form below and someone from our team will get back to you as soon as possible.
+                      </p>
+                    </div>
+              
+                    <!-- Form -->
+                    <form class="space-y-4">
+                      <label class="block">
+                        <span class="block text-base font-semibold text-[#23539C] mb-1">How Can We Help?*<span class="text-red-500">*</span></span>
+                        <select class="w-full rounded-full border border-gray-300 px-5 p-3 text-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                          <option class="text-[#8E8E8E]">How Can We Help?*</option>
+                        </select>
+                      </label>
+              
+                      <div class="flex-col lg:flex-row flex lg:grid lg:grid-cols-2 gap-4">
+                        <label class="block">
+                          <span class="block text-base font-semibold text-[#23539C] mb-1">First Name<span class="text-red-500">*</span></span>
+                          <input type="text" placeholder="First Name*" class="rounded-full border border-gray-300 px-4 p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </label>
+                        <label class="block">
+                          <span class="block text-base font-semibold text-[#23539C] mb-1">Last Name<span class="text-red-500">*</span></span>
+                          <input type="text" placeholder="Last Name*" class="rounded-full border border-gray-300 px-4 p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </label>
+                      </div>
+              
+                      <div class="flex-col lg:flex-row flex lg:grid lg:grid-cols-2 gap-4">
+                        <label class="block">
+                          <span class="block text-base font-semibold text-[#23539C] mb-1">Email<span class="text-red-500">*</span></span>
+                          <input type="email" placeholder="Email*" class="rounded-full border border-gray-300 px-4 p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </label>
+                        <label class="block">
+                          <span class="block text-base font-semibold text-[#23539C] mb-1">Phone Number<span class="text-red-500">*</span></span>
+                          <input type="text" placeholder="Phone Number*" class="rounded-full border border-gray-300 px-4 p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </label>
+                      </div>
+              
+                      <label class="block">
+                        <span class="block text-base font-semibold text-[#23539C] mb-1">Name Of School/Organization<span class="text-red-500">*</span></span>
+                        <input type="text" placeholder="Name Of School/Organization*" class="rounded-full border border-gray-300 px-4 p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500">
+                      </label>
+                      <label class="block">
+                        <span class="block text-base font-semibold text-[#23539C] mb-1">Name Of Show/Event<span class="text-red-500">*</span></span>
+                        <input type="text" placeholder="Name Of Show/Event*" class="rounded-full border border-gray-300 px-4 p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500">
+                      </label>
+              
+                      <div class="flex-col lg:flex-row flex lg:grid lg:grid-cols-2 gap-4">
+                        <label class="block">
+                          <span class="block text-base font-semibold text-[#23539C] mb-1">Date</span>
+                          <input type="date" class="rounded-full border border-gray-300 px-4 p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </label>
+                        <label class="block">
+                          <span class="block text-base font-semibold text-[#23539C] mb-1">Amount of Charge<span class="text-red-500">*</span></span>
+                          <input type="text" placeholder="Amount of Charge*" class="rounded-full border border-gray-300 px-4 p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </label>
+                      </div>
+              
+                      <label class="block">
+                        <span class="block text-base font-semibold text-[#23539C] mb-1">Question or Issue</span>
+                        <textarea placeholder="Question or Issue" rows="4" class="border border-gray-300 rounded-xl p-3 w-full focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                      </label>
+              
+                      <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center">
+                        <label class="flex items-start gap-2 text-sm">
+                          <input type="checkbox" class="mt-1">
+                          <span>I agree to the <a href="#" class="text-blue-600 underline">Privacy Policy</a> and <a href="#" class="text-blue-600 underline">Terms and Conditions</a>
+                          </span>
+                        </label>
+              
+                        <button type="submit" class="w-full mt-6 lg:mt-0 lg:w-fit px-9 btn-custom-gradient rounded-full text-white font-semibold py-3 hover:opacity-90 transition">
+                          Submit
+                        </button>
+                      </div>
+                    </form>
+                  </div>
+              
+                </div>
+            </section>
+      </main>
+      <!-- Main End -->
+
+    <!-- Footer Start -->
+    <footer class="bg-[#E9F4FF] pt-20 sm:pt-[127px] text-gray-700 px-8 md:px-20 relative py-12">
+      <div class="max-w-7xl mx-auto">
+          <!-- Header & Buttons -->
+          <div class="flex flex-col pb-8 border-b border-b-[#0D2346]/15 md:flex-row md:justify-between md:items-center mb-5">
+              <h2 data-aos="fade-right" data-aos-duration="1000" class="text-2xl text-center sm:text-4xl md:text-4xl lg:text-5xl font-semibold text-black mb-3 sm:mb-5">How Can We Help?</h2>
+              <div class="flex gap-2.5 flex-col lg:flex-row">
+                  <a data-aos="fade-left" data-aos-duration="1300" href="contact.html" class="text-md lg:text-lg px-9 py-4 w-full lg:w-auto cursor-pointer btn-custom-gradient text-white rounded-full font-semibold transition-all duration-200 text-center">Contact Us</a>
+                  <button data-aos="fade-left" data-aos-duration="1800" class="text-md lg:text-lg px-9 py-3 w-full lg:w-auto cursor-pointer bg-transparent border-[#0065CC] border-[2px] text-black rounded-full hover:bg-white hover:text-[#0065CC] font-semibold transition-all duration-200">Call Us</button>
+              </div>
+          </div>
+  
+          <div class="flex w-full flex-col lg:flex-row justify-between">
+              <div class=" grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 mb-8">
+                  <div>
+                      <h3 data-aos="fade-right" data-aos-duration="1000" class="font-medium text-sm mb-2">Quick Links</h3>
+                      <ul class="space-y-2 text-sm">
+                          <li data-aos="fade-right" data-aos-duration="1100"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span> About</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1200"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Why BookTix</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1300"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Pricing</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1400"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Resources</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1500"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Contact</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1600"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Get Help</a></li>
+                      </ul>
+                  </div>
+      
+                  <div>
+                      <h3 data-aos="fade-right" data-aos-duration="1000"  class="font-medium text-sm mb-2">Solutions</h3>
+                      <ul class="space-y-2 text-sm">
+                          <li data-aos="fade-right" data-aos-duration="1100"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>School Theatres</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1200"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>School Athletics</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1300"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Dance Studios</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1400"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>Community Theatre</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1500"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>And More</a></li>
+                      </ul>
+                  </div>
+      
+                  <div>
+                      <h3 data-aos="fade-right" data-aos-duration="1000" class="font-medium text-sm mb-2">Comparisons</h3>
+                      <ul class="space-y-2 text-sm">
+                          <li data-aos="fade-right" data-aos-duration="1100"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>BookTix vs Ludus</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1200"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>BookTix vs Ho,meTOwn</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1300"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>BookTix vs On The Stage</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1400"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>BookTix vs Cur8</a></li>
+                          <li data-aos="fade-right" data-aos-duration="1500"><a href="#" class="text-footer group transition-all duration-300 linear hover:ps-2"><span class="hidden group-hover:inline-block opacity-0 group-hover:opacity-100 transition-all duration-300 linear"><i class="fa-solid fa-plus"></i></span>BookTix vs TuTuTix</a></li>
+                      </ul>
+                  </div>
+              </div>
+
+              <div class="flex flex-col">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8 mb-8">
+                      <div>
+                          <h3 class="font-medium text-sm mb-7">Social Media</h3>
+                          <div class="flex gap-3 mt-2">
+                              <a data-aos="fade-down" data-aos-duration="1100" href="#" class="rounded-full soc transition-all duration-300 linear group">
+                                  <svg width="40" height="40" class="group-hover:invert" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="40" height="40" rx="20" fill="#0D2346" fill-opacity="0.1" />
+                                    <path
+                                      d="M19.9932 12C22.171 12 22.4379 12.0005 23.2969 12.0205C24.1359 12.0672 24.7224 12.2002 25.2285 12.4004C25.7546 12.6006 26.188 12.8676 26.6475 13.3213C27.087 13.7684 27.3802 14.2025 27.5801 14.7363C27.7799 15.2503 27.9132 15.8385 27.9531 16.6729C27.9997 17.527 28 17.8009 28 19.9766C28 22.1523 27.9931 22.4196 27.9531 23.2871C27.9198 24.1282 27.7867 24.7163 27.5869 25.2236C27.3805 25.7507 27.1075 26.1977 26.6748 26.6514C26.2285 27.0919 25.7887 27.373 25.2559 27.5732C24.7497 27.7735 24.1633 27.9062 23.3242 27.9463C22.4716 27.9997 22.1911 28 20.0195 28C17.8484 28 17.5817 27.993 16.7158 27.9463C15.8767 27.9062 15.2904 27.7735 14.7842 27.5732C14.258 27.3663 13.8051 27.0925 13.3389 26.6787C12.8993 26.2315 12.6198 25.7839 12.4199 25.25C12.2201 24.7494 12.0869 24.162 12.0469 23.3145C12.0002 22.4601 12 22.1791 12 20.0098C12 17.8407 12.0004 17.5737 12.0537 16.7061C12.0937 15.8651 12.227 15.2778 12.4268 14.7705C12.6332 14.2432 12.9058 13.8022 13.332 13.335C13.7783 12.9011 14.2318 12.6211 14.7646 12.4209C15.2642 12.2207 15.8504 12.0869 16.6963 12.0469C17.5487 12.0002 17.822 12 19.9932 12ZM19.9922 13.4414C17.8609 13.4414 17.6074 13.4484 16.7617 13.4951C15.9827 13.5285 15.5628 13.6549 15.2764 13.7617C14.8967 13.9086 14.6297 14.082 14.3633 14.3623C14.0769 14.6427 13.8969 14.9104 13.7637 15.2842C13.6505 15.5712 13.5243 15.9919 13.4844 16.7725C13.4378 17.62 13.4375 17.8739 13.4375 20.0098C13.4375 22.1456 13.4446 22.3994 13.4912 23.2471C13.5245 24.0277 13.6503 24.4483 13.7568 24.7354C13.9034 25.1158 14.0767 25.3834 14.3564 25.6504C14.6362 25.9374 14.9034 26.1175 15.2764 26.251C15.5628 26.3644 15.9828 26.4912 16.7617 26.5312C17.6074 26.578 17.8609 26.5781 19.9922 26.5781C22.1236 26.5781 22.3767 26.5711 23.2227 26.5244C24.0018 26.491 24.4216 26.3646 24.708 26.2578C25.0877 26.111 25.3546 25.9366 25.6211 25.6562C25.9073 25.3761 26.0866 25.109 26.2197 24.7354C26.333 24.4483 26.46 24.028 26.5 23.2471C26.5466 22.3994 26.5469 22.1456 26.5469 20.0098C26.5469 17.8739 26.5398 17.62 26.4932 16.7725C26.4599 15.9918 26.3331 15.5712 26.2266 15.2842C26.08 14.9037 25.9067 14.6361 25.627 14.3691C25.3473 14.0823 25.0809 13.902 24.708 13.7686C24.4216 13.6551 24.002 13.5283 23.2227 13.4883C22.3767 13.4416 22.1236 13.4414 19.9922 13.4414ZM19.9941 15.8984C22.2587 15.8986 24.0965 17.7405 24.0967 20.0098C24.0967 22.2792 22.2588 24.1219 19.9941 24.1221C17.7294 24.1221 15.8906 22.2793 15.8906 20.0098C15.8908 17.7404 17.7294 15.8984 19.9941 15.8984ZM19.9922 17.3398C18.527 17.3401 17.3283 18.5415 17.3281 20.0098C17.3281 21.4781 18.5269 22.6795 19.9922 22.6797C21.4576 22.6797 22.6572 21.4783 22.6572 20.0098C22.6571 18.5414 21.4576 17.3398 19.9922 17.3398ZM24.291 14.7441C24.8238 14.7441 25.2567 15.1779 25.2568 15.7051L25.2236 15.7383C25.2236 16.2723 24.7908 16.6933 24.2646 16.6934C23.7319 16.6934 23.3322 16.2662 23.332 15.7324C23.332 15.1985 23.7582 14.7443 24.291 14.7441Z"
+                                      fill="#0D2346" />
+                                  </svg>
+                              </a>
+      
+                              <a data-aos="fade-down" data-aos-duration="1300" href="#" class="rounded-full soc transition-all duration-300 linear group">
+                                  <svg width="40" height="40" class="group-hover:invert" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="40" height="40" rx="20" fill="#0D2346" fill-opacity="0.1" />
+                                    <path
+                                      d="M24.001 12V15.2002H21.9434C21.8026 15.1829 21.6618 15.233 21.5615 15.3369C21.4612 15.4409 21.4129 15.5873 21.4297 15.7334V17.334H24.001L23.4863 20.5342H21.4297V28H18.3438V20.5342H16.8008V17.334H18.3438V15.2002C18.3438 14.8055 18.2768 12 21.6299 12H24.001Z"
+                                      fill="#0D2346" />
+                                  </svg>
+                              </a>
+
+                              <a data-aos="fade-down" data-aos-duration="1500" href="#" class="rounded-full soc transition-all duration-300 linear  group">
+                                  <svg width="40" height="40" class="group-hover:invert" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="40" height="40" rx="20" fill="#0D2346" fill-opacity="0.1" />
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                      d="M18.0469 23.1616V17.4238L23.0156 20.2929L18.0469 23.1616ZM29.1244 15.69C28.9045 14.8673 28.2565 14.2191 27.4336 13.9992C25.9421 13.5996 19.9612 13.5996 19.9612 13.5996C19.9612 13.5996 13.9805 13.5996 12.489 13.9992C11.6661 14.2191 11.0181 14.8673 10.7982 15.69C10.3984 17.1817 10.3984 20.2935 10.3984 20.2935C10.3984 20.2935 10.3984 23.4055 10.7982 24.897C11.0181 25.7197 11.6661 26.368 12.489 26.5878C13.9805 26.9875 19.9612 26.9875 19.9612 26.9875C19.9612 26.9875 25.9421 26.9875 27.4336 26.5878C28.2565 26.368 28.9045 25.7197 29.1244 24.897C29.5241 23.4055 29.5241 20.2935 29.5241 20.2935C29.5241 20.2935 29.5241 17.1817 29.1244 15.69Z"
+                                      fill="#0D2346" />
+                                  </svg>
+                              </a>
+                          </div>
+                      </div>
+      
+                      <div>
+                          <h3 class="font-medium text-sm mb-2">Contact us</h3>
+                          <p class="text-sm opacity-60">(732) 743-5849</p>
+                          <p class="text-sm opacity-60">hello@booktix.com</p>
+                      </div>
+                  </div>
+  
+                  <!-- Newsletter -->
+                  <div class="flex flex-col mt-5">
+                      <h3 data-aos="fade-down" data-aos-duration="1800" class="font-semibold text-2xl">Subscribe to our newsletter</h3>
+                      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-8 gap-4 pt-6">
+                          <div class="flex gap-2 w-full sm:w-auto relative group">
+                              <input type="email" placeholder="Email address" class="lg:min-w-[350px] border-b border-gray-300 px-4 pl-0 py-2 w-full focus:outline-none focus:ring-0 focus:ring-blue-400">
+                              <span class="absolute bottom-0 h-[1px] group-hover:min-w-[350px] w-0 btn-custom-gradient"></span>
+                              <button data-aos="zoom-in-left" data-aos-duration="2000" class="btn-custom-gradient rounded-full font-semibold text-white px-8 py-4 hover:opacity-90">Subscribe</button>
+                          </div>
+                      </div>
+                  </div>
+  
+              </div>
+          </div>
+  
+          <!-- Footer Bottom -->
+          <div class="border-t mt-5 border-gray-200 pt-4 text-sm flex flex-col md:flex-row items-center md:justify-between md:items-center gap-7 lg:gap-2">
+              <p class="opacity-60 hidden lg:block">© 2025 BookTix. All rights reserved.</p>
+              <div class="flex flex-wrap gap-2 items-center">
+                  <p class="flex items-center gap-2">
+                      <span>🇺🇸</span>
+                      <span class="opacity-60">United States</span>
+                  </p> /
+                  <p class="flex items-center gap-2">
+                      <span>🇨🇦</span>
+                      <span class="opacity-60">Canada</span>
+                  </p>
+              </div>
+
+              <div class="block lg:hidden">
+                  <svg width="138" height="30" viewBox="0 0 138 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M6.65413 25.6579H11.8421C12.7444 25.6579 13.4774 25.2632 14.0414 24.5301C14.6053 23.797 14.8872 22.782 14.8872 21.485C14.8872 20.188 14.6053 19.2293 14.0977 18.5526C13.5338 17.8759 12.8571 17.5376 12.0113 17.5376H6.65413V25.6579ZM6.65413 13.3647H10.9398C11.6165 13.3647 12.1241 12.9699 12.5752 12.2368C13.0263 11.5038 13.1955 10.6015 13.1955 9.58647C13.1955 8.57143 12.9699 7.66918 12.5752 6.99248C12.1805 6.31579 11.6165 5.97745 10.9398 5.97745H6.65413V13.3647ZM10.8271 1.8609C13.2519 1.8609 15.3383 2.48121 17.1429 3.7782C18.9474 5.07519 19.7932 6.8797 19.7932 9.30451C19.7932 10.4323 19.5113 11.4474 19.0038 12.3496C18.4962 13.1955 17.7632 13.985 16.8045 14.6617H16.2406C17.7632 14.8872 19.1165 15.5639 20.3007 16.6353C21.485 17.7068 22.0489 19.2857 22.0489 21.3158C22.0489 23.9098 21.0902 25.9962 19.2293 27.5188C17.3684 29.0414 14.6053 29.7744 10.9962 29.7744H0V1.8609H10.8271Z"
+                      fill="#0065CC" />
+                    <path
+                      d="M33.4398 12.1805C32.2556 12.1805 31.297 12.8008 30.6203 14.0977C29.9436 15.3947 29.6053 17.0301 29.6053 19.0602C29.6053 23.515 30.9022 25.7707 33.4398 25.7707C35.9774 25.7707 37.2744 23.515 37.2744 19.0602C37.2744 14.4925 35.9774 12.1805 33.4398 12.1805ZM33.4398 30C30.1128 30 27.5188 29.0414 25.7143 27.1241C23.9098 25.2068 23.0075 22.5 23.0075 19.0602C23.0075 17.5376 23.2895 16.0714 23.797 14.718C24.3045 13.3647 25.0376 12.1805 25.9398 11.1654C26.8421 10.1504 27.9135 9.4173 29.2105 8.85339C30.5075 8.28948 31.9173 8.00752 33.4962 8.00752C35.0188 8.00752 36.4286 8.28948 37.7255 8.85339C39.0225 9.4173 40.1504 10.1504 41.0526 11.1654C41.9549 12.1805 42.688 13.3083 43.1955 14.718C43.703 16.0714 43.985 17.5376 43.985 19.1165C43.985 22.4436 43.0827 25.094 41.2782 27.1241C39.3609 29.0414 36.7669 30 33.4398 30Z"
+                      fill="#0065CC" />
+                    <path
+                      d="M55.4887 12.1805C54.3045 12.1805 53.3459 12.8008 52.6692 14.0977C51.9925 15.3947 51.6541 17.0301 51.6541 19.0602C51.6541 23.515 52.9511 25.7707 55.4887 25.7707C58.0263 25.7707 59.3233 23.515 59.3233 19.0602C59.3233 14.4925 58.0263 12.1805 55.4887 12.1805ZM55.4887 30C52.1617 30 49.5677 29.0414 47.7632 27.1241C45.9587 25.2068 45.0564 22.5 45.0564 19.0602C45.0564 17.5376 45.282 16.0714 45.8459 14.718C46.3534 13.3647 47.0865 12.1805 47.9887 11.1654C48.891 10.1504 49.9624 9.4173 51.2594 8.85339C52.5564 8.28948 53.9662 8.00752 55.5451 8.00752C57.0677 8.00752 58.4775 8.28948 59.7744 8.85339C61.0714 9.4173 62.1993 10.1504 63.1015 11.1654C64.0038 12.1805 64.7368 13.3083 65.2444 14.718C65.7519 16.0714 66.0338 17.5376 66.0338 19.1165C66.0338 22.4436 65.1316 25.094 63.3271 27.1241C61.4098 29.0414 58.8158 30 55.4887 30Z"
+                      fill="#0065CC" />
+                    <path
+                      d="M75.282 21.1466L74.0977 22.4436V29.7744H67.5564V3.66541L74.2105 0V13.8722L78.3835 9.19173H86.109L79.8496 16.4662L87.0113 29.7744H80.0188L75.282 21.1466Z"
+                      fill="#0065CC" />
+                    <path d="M98.8534 29.7744H91.6917V5.97745H83.797V1.8609H106.635V5.97745H98.8534V29.7744Z" fill="#0065CC" />
+                    <path
+                      d="M108.553 8.23308H115.15V29.7744H108.553V8.23308ZM111.88 6.03384C110.808 6.03384 109.906 5.75188 109.229 5.24436C108.553 4.68045 108.214 4.06015 108.214 3.27068C108.214 2.4812 108.496 1.80451 109.117 1.2406C109.737 0.676694 110.639 0.45113 111.823 0.45113C112.838 0.45113 113.684 0.733085 114.361 1.2406C115.038 1.80451 115.376 2.42481 115.376 3.27068C115.376 4.06015 115.038 4.68045 114.305 5.24436C113.628 5.75188 112.838 6.03384 111.88 6.03384Z"
+                      fill="#0065CC" />
+                    <path
+                      d="M131.109 19.0038L137.707 29.7744H130.658L127.613 24.812L124.624 29.7744H117.575L124.173 19.0038L117.462 8.23309H124.624L127.613 13.2519L130.658 8.23309H137.82L131.109 19.0038Z"
+                      fill="#0065CC" />
+                  </svg>
+              </div>
+              <p class="opacity-60 block lg:hidden">© 2025 BookTix. All rights reserved.</p>
+          </div>
+
+          <div class="text-sm list-none flex flex-wrap flex-row justify-start lg:justify-end mt-5 md:flex-row self-end md:items-center gap-6 opacity-60">
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent"> Terms Of Service</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Refund Policy</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Privacy Policy</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Cookie Policy</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Cancellation Policy</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Support</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Copyright</span></a></li>
+              <li><a href="#" class="bg-[#e8f3ff] group"><span class="gradient-text text-gray-700 group-hover:text-transparent">Payment Agreement</span></a></li>
+          </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+  </body>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/currency.js/2.0.4/currency.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="./assets/js/script.js"></script>
+</html>
